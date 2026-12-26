@@ -1,0 +1,1001 @@
+﻿序号,大类,分类,子类,名称,链接,简介,地区,热度,链接状态
+1,AI 产品与网站,对话助手与 AI 搜索,通用助手,ChatGPT,https://chatgpt.com/,OpenAI 的对话助手，全球用户最多的 AI 产品,海外,,链接已验证
+2,AI 产品与网站,对话助手与 AI 搜索,通用助手,Claude,https://claude.ai/,Anthropic 的对话助手，擅长长文档与结构化写作,海外,,站点在线（有人机验证）
+3,AI 产品与网站,对话助手与 AI 搜索,通用助手,Gemini,https://gemini.google.com/,Google 的多模态 AI 助手，深度整合搜索与办公,海外,,链接已验证
+4,AI 产品与网站,对话助手与 AI 搜索,通用助手,Grok,https://grok.com/,xAI 的对话助手，接入 X 实时信息且限制较少,海外,,链接已验证
+5,AI 产品与网站,对话助手与 AI 搜索,通用助手,Meta AI,https://www.meta.ai/,Meta 的 AI 助手，集成于 Facebook、Instagram 与 WhatsApp,海外,,站点在线（有人机验证）
+6,AI 产品与网站,对话助手与 AI 搜索,通用助手,Microsoft Copilot,https://copilot.com/,微软的 AI 助手，基于 OpenAI 模型并可联网搜索,海外,,链接已验证
+7,AI 产品与网站,对话助手与 AI 搜索,通用助手,Le Chat,https://chat.mistral.ai/,Mistral 的对话助手，响应极快，有开放权重模型加持,海外,,站点在线（有人机验证）
+8,AI 产品与网站,对话助手与 AI 搜索,通用助手,Poe,https://poe.com/,Quora 推出的多模型聚合平台，一个应用聊遍各大模型,海外,,站点在线（有人机验证）
+9,AI 产品与网站,对话助手与 AI 搜索,通用助手,DeepSeek,https://chat.deepseek.com/,深度求索的对话助手，以开源推理模型 R1 闻名全球,中国,,链接已验证
+10,AI 产品与网站,对话助手与 AI 搜索,通用助手,Kimi,https://www.kimi.com/,月之暗面的 AI 助手，以超长上下文与深度研究见长,中国,,链接已验证
+11,AI 产品与网站,对话助手与 AI 搜索,通用助手,豆包,https://www.doubao.com/,字节跳动的国民级 AI 助手,中国,,链接已验证
+12,AI 产品与网站,对话助手与 AI 搜索,通用助手,千问,https://www.qianwen.com/,阿里巴巴的 AI 助手（原通义千问）,中国,,链接已验证
+13,AI 产品与网站,对话助手与 AI 搜索,通用助手,Qwen Chat,https://chat.qwen.ai/,阿里 Qwen 的对话站点，可体验最新开源模型,中国,,链接已验证
+14,AI 产品与网站,对话助手与 AI 搜索,通用助手,文心助手（原文心一言）,https://chat.baidu.com/,百度的大模型对话助手（文心大模型）,中国,,链接已验证
+15,AI 产品与网站,对话助手与 AI 搜索,通用助手,智谱清言,https://chatglm.cn/,智谱 AI 的对话助手，基于 GLM 大模型,中国,,链接已验证
+16,AI 产品与网站,对话助手与 AI 搜索,通用助手,Z.ai,https://chat.z.ai/,智谱面向海外的大模型对话助手,中国,,链接已验证
+17,AI 产品与网站,对话助手与 AI 搜索,通用助手,腾讯元宝,https://yuanbao.tencent.com/,腾讯的 AI 助手，深度整合微信公众号内容,中国,,链接已验证
+18,AI 产品与网站,对话助手与 AI 搜索,通用助手,讯飞星火,https://xinghuo.xfyun.cn/,科大讯飞的星火大模型对话助手，语音能力突出,中国,,链接已验证
+19,AI 产品与网站,对话助手与 AI 搜索,通用助手,MiniMax Code,https://agent.minimax.io/,MiniMax 的编程智能体,中国,,链接已验证
+20,AI 产品与网站,对话助手与 AI 搜索,通用助手,商量 SenseChat,https://chat.sensetime.com/,商汤科技的大模型对话助手,中国,,链接已验证
+21,AI 产品与网站,对话助手与 AI 搜索,通用助手,百小医（原百小应）,https://yi.baichuan-ai.com/,百川智能的 AI 健康顾问,中国,,链接已验证
+22,AI 产品与网站,对话助手与 AI 搜索,通用助手,混元,https://hunyuan.tencent.com/,腾讯混元大模型的官方入口,中国,,链接已验证
+23,AI 产品与网站,对话助手与 AI 搜索,通用助手,WPS 灵犀,https://lingxi.kdocs.cn/,金山 WPS 的 AI 办公助手,中国,,链接已验证
+24,AI 产品与网站,对话助手与 AI 搜索,通用助手,Manus,https://manus.im/,通用 AI 智能体，自动拆解并执行复杂任务,中国,,链接已验证
+25,AI 产品与网站,对话助手与 AI 搜索,通用助手,Flowith,https://flowith.io/,画布式 AI 创作与智能体空间,中国,,链接已验证
+26,AI 产品与网站,对话助手与 AI 搜索,AI搜索,Perplexity,https://www.perplexity.ai/,以“答案+引用”取代链接列表的 AI 搜索引擎,海外,,站点在线（有人机验证）
+27,AI 产品与网站,对话助手与 AI 搜索,AI搜索,Phind,https://www.phind.com/,面向开发者的 AI 搜索，技术问答与代码示例见长,海外,,站点在线（有人机验证）
+28,AI 产品与网站,对话助手与 AI 搜索,AI搜索,You.com,https://you.com/,可选择多种大模型、重视隐私的 AI 搜索助手,海外,,链接已验证
+29,AI 产品与网站,对话助手与 AI 搜索,AI搜索,Kagi,https://kagi.com/,付费无广告搜索引擎，内置 Kagi 助手与 FastGPT,海外,,链接已验证
+30,AI 产品与网站,对话助手与 AI 搜索,AI搜索,Exa,https://exa.ai/,用神经网络理解语义的“AI 时代搜索引擎”,海外,,链接已验证
+31,AI 产品与网站,对话助手与 AI 搜索,AI搜索,Genspark,https://www.genspark.ai/,用 AI 智能体生成 Sparkpage 并自动完成研究任务,海外,,站点在线（有人机验证）
+32,AI 产品与网站,对话助手与 AI 搜索,AI搜索,iAsk,https://iask.ai/,即时给出可靠答案与来源的 AI 问答搜索引擎,海外,,链接已验证
+33,AI 产品与网站,对话助手与 AI 搜索,AI搜索,Felo,https://felo.ai/,支持多语言、自动翻译搜索结果的 AI 搜索,海外,,链接已验证
+34,AI 产品与网站,对话助手与 AI 搜索,AI搜索,Devv,https://devv.ai/,面向程序员的新一代 AI 搜索引擎,海外,,链接已验证
+35,AI 产品与网站,对话助手与 AI 搜索,AI搜索,Tavily,https://www.tavily.com/,专为 AI 智能体设计的搜索 API,海外,,链接已验证
+36,AI 产品与网站,对话助手与 AI 搜索,AI搜索,天工,https://www.tiangong.cn/,昆仑万维的 AI 搜索与对话助手,中国,,链接已验证
+37,AI 产品与网站,对话助手与 AI 搜索,AI搜索,纳米 AI,https://www.n.cn/,360 的纳米 AI 搜索，多模型聚合直答,中国,,链接已验证
+38,AI 产品与网站,对话助手与 AI 搜索,AI搜索,秘塔 AI 搜索,https://metaso.cn/,没有广告、直达结果的 AI 搜索，支持深度研究,中国,,链接已验证
+39,AI 产品与网站,对话助手与 AI 搜索,AI搜索,知乎直答,https://zhida.zhihu.com/,知乎推出的 AI 搜索，基于知乎优质内容作答,中国,,链接已验证
+40,AI 产品与网站,对话助手与 AI 搜索,AI搜索,夸克,https://quark.cn/,阿里的 AI 搜索与学习助手,中国,,链接已验证
+41,AI 产品与网站,对话助手与 AI 搜索,AI搜索,万智,https://www.wanzhi.com/,万智：企业级智能体平台（原万知）,中国,,链接已验证
+42,AI 产品与网站,对话助手与 AI 搜索,角色陪伴,Pi,https://pi.ai/,Inflection 打造的高情商个人 AI 伴侣,海外,,站点在线（有人机验证）
+43,AI 产品与网站,对话助手与 AI 搜索,角色陪伴,Character.AI,https://character.ai/,与动漫、名人、原创角色自由对话的 AI 角色平台,海外,,站点在线（有人机验证）
+44,AI 产品与网站,对话助手与 AI 搜索,角色陪伴,Replika,https://replika.com/,老牌 AI 陪伴应用，可养成专属的“AI 朋友”,海外,,链接已验证
+45,AI 产品与网站,对话助手与 AI 搜索,角色陪伴,Nomi,https://nomi.ai/,记忆力出色的 AI 陪伴应用，角色关系可持续发展,海外,,链接已验证
+46,AI 产品与网站,对话助手与 AI 搜索,角色陪伴,Talkie,https://www.talkie-ai.com/,MiniMax 面向海外的 AI 角色对话应用,海外,,站点在线（有人机验证）
+47,AI 产品与网站,对话助手与 AI 搜索,角色陪伴,AI Dungeon,https://aidungeon.com/,首款 AI 文字冒险游戏，剧情由 AI 无限生成,海外,,链接已验证
+48,AI 产品与网站,对话助手与 AI 搜索,模型竞技场,Arena（原 LMArena）,https://arena.ai/,盲测投票给大模型排名的 AI 竞技场,海外,,站点在线（有人机验证）
+49,AI 产品与网站,对话助手与 AI 搜索,知识问答,Gemini Notebook（原 NotebookLM）,https://notebook.google.com/,Google 的 AI 笔记与研究助手，可基于资料生成播客,海外,,链接已验证
+50,AI 产品与网站,对话助手与 AI 搜索,聊天客户端,TypingMind,https://www.typingmind.com/,自带 API Key 的多模型聊天前端,海外,,链接已验证
+51,AI 产品与网站,对话助手与 AI 搜索,聊天客户端,Chatbox,https://chatboxai.app/,跨平台 AI 聊天桌面客户端,中国,,链接已验证
+52,AI 产品与网站,对话助手与 AI 搜索,本地运行,LM Studio,https://lmstudio.ai/,在自己电脑上运行开源大模型的桌面应用,海外,,链接已验证
+53,AI 产品与网站,对话助手与 AI 搜索,AI浏览器,Dia,https://www.diabrowser.com/,The Browser Company 推出的 AI 原生浏览器,海外,,链接已验证
+54,AI 产品与网站,对话助手与 AI 搜索,浏览器助手,Sider,https://sider.ai/,侧边栏 AI 助手，聚合多个大模型,海外,,站点在线（有人机验证）
+55,AI 产品与网站,对话助手与 AI 搜索,浏览器助手,MaxAI,https://www.maxai.me/,网页划词即可 AI 翻译、总结、改写,海外,,链接已验证
+56,AI 产品与网站,对话助手与 AI 搜索,浏览器助手,HARPA AI,https://harpa.ai/,浏览器里的 AI 自动化智能体,海外,,链接已验证
+57,AI 产品与网站,对话助手与 AI 搜索,浏览器助手,Monica,https://monica.im/,集对话、写作、搜索于一体的出海 AI 助手,中国,,链接已验证
+58,AI 产品与网站,图像与设计,文生图,Midjourney,https://www.midjourney.com/,以艺术质感著称的文生图标杆,海外,,站点在线（有人机验证）
+59,AI 产品与网站,图像与设计,文生图,Ideogram,https://ideogram.ai/,擅长在图中渲染准确文字的文生图工具,海外,,链接已验证
+60,AI 产品与网站,图像与设计,文生图,Leonardo AI,https://leonardo.ai/,游戏与设计资产导向的 AI 绘画平台，风格模型丰富,海外,,站点在线（有人机验证）
+61,AI 产品与网站,图像与设计,文生图,Krea,https://www.krea.ai/,实时生成、边画边出的 AI 创意画布,海外,,链接已验证
+62,AI 产品与网站,图像与设计,文生图,Freepik AI,https://www.freepik.com/ai,Freepik 旗下 AI 生图、视频与放大套件,海外,,站点在线（有人机验证）
+63,AI 产品与网站,图像与设计,文生图,Adobe Firefly,https://firefly.adobe.com/,Adobe 的商用友好生成模型，深度集成 Photoshop,海外,,链接已验证
+64,AI 产品与网站,图像与设计,文生图,Playground,https://playgroundai.com/,支持图文混合编辑的设计型 AI 创作工具,海外,,链接已验证
+65,AI 产品与网站,图像与设计,文生图,NightCafe,https://creator.nightcafe.studio/,老牌 AI 艺术社区，聚合多种模型并可参加挑战,海外,,链接已验证
+66,AI 产品与网站,图像与设计,文生图,OpenArt,https://openart.ai/,模型丰富、可训练专属风格的 AI 绘画平台,海外,,链接已验证
+67,AI 产品与网站,图像与设计,文生图,即梦 AI,https://jimeng.jianying.com/,字节的 AI 图片与视频创作平台,中国,,链接已验证
+68,AI 产品与网站,图像与设计,文生图,LibLibAI,https://www.liblib.art/,国内大型 AI 绘画模型分享与出图社区,中国,,链接已验证
+69,AI 产品与网站,图像与设计,文生图,吐司 Tusi,https://tusi.cn/,在线运行 SD 与 Flux 模型的 AI 绘画社区,中国,,链接已验证
+70,AI 产品与网站,图像与设计,文生图,通义万相,https://tongyi.aliyun.com/wanxiang/,阿里的 AI 绘画与视频生成模型,中国,,链接已验证
+71,AI 产品与网站,图像与设计,文生图,可图 Kolors,https://kolors.kuaishou.com/,快手的大参数文生图模型,中国,,链接已验证
+72,AI 产品与网站,图像与设计,文生图,文心一格,https://yige.baidu.com/,百度出品的 AI 艺术创意平台,中国,,站点在线（有人机验证）
+73,AI 产品与网站,图像与设计,文生图,美图 WHEE,https://www.whee.com/,美图的 AI 视觉创作与模型社区,中国,,链接已验证
+74,AI 产品与网站,图像与设计,文生图,无界 AI,https://www.wujieai.com/,无界 AI：AI 绘画出图与企业 AI 协作工作区,中国,,链接已验证
+75,AI 产品与网站,图像与设计,设计工具,Recraft,https://www.recraft.ai/,可生成与编辑矢量图的品牌设计 AI 工具,海外,,链接已验证
+76,AI 产品与网站,图像与设计,设计工具,Canva,https://www.canva.com/,在线设计平台，内置 Magic Studio AI 设计套件,海外,,站点在线（有人机验证）
+77,AI 产品与网站,图像与设计,设计工具,Microsoft Designer,https://designer.microsoft.com/,微软的 AI 图形设计工具，一句话出海报,海外,,链接已验证
+78,AI 产品与网站,图像与设计,设计工具,Adobe Express,https://www.adobe.com/express/,Adobe 的轻量在线设计工具，内置 AI 功能,海外,,站点在线（有人机验证）
+79,AI 产品与网站,图像与设计,设计工具,Looka,https://looka.com/,AI 在线生成 Logo 与品牌视觉,海外,,站点在线（有人机验证）
+80,AI 产品与网站,图像与设计,设计工具,Vizcom,https://www.vizcom.com/,工业设计师的 AI 手绘渲染工具,海外,,链接已验证
+81,AI 产品与网站,图像与设计,设计工具,Uizard,https://uizard.io/,把草图或文字描述变成 UI 设计稿,海外,,链接已验证
+82,AI 产品与网站,图像与设计,设计工具,美图设计室,https://www.designkit.com/,美图旗下的 AI 商品图与设计工具,中国,,链接已验证
+83,AI 产品与网站,图像与设计,设计工具,堆友,https://d.design/,阿里推出的 AI 设计与 3D 素材平台,中国,,链接已验证
+84,AI 产品与网站,图像与设计,设计工具,即时设计,https://js.design/,国产在线 UI 设计工具，内置 AI 设计,中国,,链接已验证
+85,AI 产品与网站,图像与设计,设计工具,MasterGo,https://mastergo.com/,内置 AI 的在线 UI 设计工具,中国,,链接已验证
+86,AI 产品与网站,图像与设计,设计工具,Motiff 妙多,https://motiff.com/,AI 驱动的 UI 设计工具,海外,,链接已验证
+87,AI 产品与网站,图像与设计,设计工具,Pixso,https://pixso.cn/,国产一体化设计协作工具，内置 AI,中国,,链接已验证
+88,AI 产品与网站,图像与设计,设计工具,稿定设计,https://www.gaoding.com/,稿定设计的 AI 电商图与海报生成,中国,,链接已验证
+89,AI 产品与网站,图像与设计,设计工具,创客贴,https://www.chuangkit.com/,在线设计平台创客贴的 AI 设计,中国,,链接已验证
+90,AI 产品与网站,图像与设计,设计工具,可画 Canva,https://www.canva.cn/,Canva 中国版“可画”,中国,,站点在线（有人机验证）
+91,AI 产品与网站,图像与设计,图像增强,Magnific,https://magnific.com/,给图片“加细节”的 AI 放大工具,海外,,站点在线（有人机验证）
+92,AI 产品与网站,图像与设计,图像增强,Topaz Labs,https://www.topazlabs.com/,老牌 AI 图像降噪、锐化与放大工具,海外,,链接已验证
+93,AI 产品与网站,图像与设计,图像增强,Let's Enhance,https://letsenhance.io/,在线 AI 无损放大与画质增强,海外,,链接已验证
+94,AI 产品与网站,图像与设计,图像增强,Remini,https://remini.ai/,老照片一键变高清的修图应用,海外,,链接已验证
+95,AI 产品与网站,图像与设计,写真生成,PhotoAI,https://photoai.com/,上传自拍生成专业写真的 AI 摄影,海外,,链接已验证
+96,AI 产品与网站,图像与设计,写真生成,HeadshotPro,https://www.headshotpro.com/,AI 生成职业头像与商务写真,海外,,链接已验证
+97,AI 产品与网站,图像与设计,写真生成,Aragon,https://www.aragon.ai/,用数张照片生成逼真职业头像,海外,,链接已验证
+98,AI 产品与网站,图像与设计,电商图,Photoroom,https://www.photoroom.com/,商品图去背景、换场景的 AI 修图工具,海外,,链接已验证
+99,AI 产品与网站,图像与设计,室内设计,InteriorAI,https://interiorai.com/,上传房间照片，AI 生成多种风格装修方案,海外,,链接已验证
+100,AI 产品与网站,视频与数字人,视频生成,Luma AI,https://lumalabs.ai/,Luma：以视频生成 Dream Machine 起家，现主打创意智能体,海外,,链接已验证
+101,AI 产品与网站,视频与数字人,视频生成,Sora,https://sora.com/,OpenAI 的文生视频产品，画面真实感强,海外,,站点在线（有人机验证）
+102,AI 产品与网站,视频与数字人,视频生成,Runway,https://runway.com/,影视级 AI 视频生成与编辑工具,海外,,链接已验证
+103,AI 产品与网站,视频与数字人,视频生成,Pika,https://pika.art/,轻量有趣的 AI 视频生成，自带创意特效,海外,,链接已验证
+104,AI 产品与网站,视频与数字人,视频生成,Haiper,https://haiper.ai/,免费易用的 AI 视频生成,海外,,链接已验证
+105,AI 产品与网站,视频与数字人,视频生成,LTX Studio,https://ltx.io/studio,Lightricks 的 AI 影视制作全流程工作台,海外,,链接已验证
+106,AI 产品与网站,视频与数字人,视频生成,Genmo,https://www.genmo.ai/,Genmo：曾推出开源视频模型 Mochi，现转向机器人基础模型,海外,,链接已验证
+107,AI 产品与网站,视频与数字人,视频生成,可灵 AI,https://klingai.com/,快手出品的 AI 视频生成模型,中国,,链接已验证
+108,AI 产品与网站,视频与数字人,视频生成,海螺 AI,https://hailuoai.video/,MiniMax 海螺 AI：视频与图像生成,中国,,链接已验证
+109,AI 产品与网站,视频与数字人,视频生成,Vidu,https://www.vidu.cn/,生数科技的 AI 视频生成，支持角色一致性,中国,,链接已验证
+110,AI 产品与网站,视频与数字人,视频生成,PixVerse,https://pixverse.ai/,爱诗科技的 AI 视频生成，特效模板丰富,中国,,链接已验证
+111,AI 产品与网站,视频与数字人,视频编辑,CapCut,https://www.capcut.com/,字节剪映海外版，内置 AI 剪辑与成片功能,海外,,链接已验证
+112,AI 产品与网站,视频与数字人,视频编辑,Descript,https://www.descript.com/,像改文档一样改视频，支持 AI 去口癖与配音,海外,,链接已验证
+113,AI 产品与网站,视频与数字人,视频编辑,Opus Clip,https://www.opus.pro/,AI 把长视频自动切成病毒式短视频,海外,,链接已验证
+114,AI 产品与网站,视频与数字人,视频编辑,InVideo,https://invideo.io/,用文字脚本生成完整视频,海外,,链接已验证
+115,AI 产品与网站,视频与数字人,视频编辑,Filmora,https://filmora.wondershare.com/,万兴喵影海外版，内置丰富 AI 功能,海外,,链接已验证
+116,AI 产品与网站,视频与数字人,视频编辑,VEED,https://www.veed.io/,在线视频编辑，自动字幕与 AI 配音,海外,,链接已验证
+117,AI 产品与网站,视频与数字人,视频编辑,Kapwing,https://www.kapwing.com/,在线协作视频编辑器，内置 AI 工具,海外,,链接已验证
+118,AI 产品与网站,视频与数字人,视频编辑,Fliki,https://fliki.ai/,文本转视频，配以逼真 AI 配音,海外,,链接已验证
+119,AI 产品与网站,视频与数字人,视频编辑,Pictory,https://pictory.ai/,把文章、长视频自动改成短视频,海外,,链接已验证
+120,AI 产品与网站,视频与数字人,视频编辑,Captions,https://www.captions.ai/,AI 加字幕、配音与修正眼神的视频应用,海外,,链接已验证
+121,AI 产品与网站,视频与数字人,视频编辑,剪映,https://www.capcut.cn/,字节的视频剪辑工具，AI 功能密集,中国,,链接已验证
+122,AI 产品与网站,视频与数字人,视频编辑,度加,https://aigc.baidu.com/,百度旗下 AI 内容创作工具,中国,,链接已验证
+123,AI 产品与网站,视频与数字人,数字人,HeyGen,https://www.heygen.com/,数字人视频与视频翻译，口型精准,海外,,链接已验证
+124,AI 产品与网站,视频与数字人,数字人,Synthesia,https://www.synthesia.io/,企业级 AI 数字人视频平台,海外,,链接已验证
+125,AI 产品与网站,视频与数字人,数字人,D-ID,https://www.d-id.com/,让静态照片“开口说话”的数字人先驱,海外,,链接已验证
+126,AI 产品与网站,视频与数字人,数字人,Colossyan,https://www.colossyan.com/,面向企业培训的 AI 数字人视频,海外,,链接已验证
+127,AI 产品与网站,视频与数字人,数字人,Tavus,https://www.tavus.io/,可实时对话的 AI 视频数字人,海外,,链接已验证
+128,AI 产品与网站,视频与数字人,数字人,Vidnoz,https://www.vidnoz.com/,免费 AI 数字人视频生成,海外,,链接已验证
+129,AI 产品与网站,视频与数字人,数字人,闪剪,https://shanjian.tv/,数字人克隆与口播视频快捷生成,中国,,链接已验证
+130,AI 产品与网站,视频与数字人,数字人,来画,https://www.laihua.com/,动画与数字人视频创作平台,中国,,链接已验证
+131,AI 产品与网站,3D 与游戏,3D生成,Spline,https://spline.design/,可嵌入网页的 3D 设计工具，支持 AI 建模,海外,,链接已验证
+132,AI 产品与网站,3D 与游戏,3D生成,Meshy,https://www.meshy.ai/,文本或图片生成带贴图的 3D 模型,海外,,站点在线（有人机验证）
+133,AI 产品与网站,3D 与游戏,3D生成,Tripo,https://www.tripo3d.ai/,秒级从图片生成 3D 模型,海外,,站点在线（有人机验证）
+134,AI 产品与网站,3D 与游戏,3D生成,Rodin,https://hyper3d.ai/,高质量图生 3D 的生成工具,海外,,链接已验证
+135,AI 产品与网站,3D 与游戏,3D生成,Sloyd,https://sloyd.ai/,参数化实时生成 3D 游戏资产,海外,,链接已验证
+136,AI 产品与网站,3D 与游戏,3D生成,Polycam,https://poly.cam/,用手机拍摄即可扫描生成 3D 模型,海外,,链接已验证
+137,AI 产品与网站,3D 与游戏,游戏资产,Scenario,https://www.scenario.com/,为游戏训练专属风格的美术资产生成,海外,,站点在线（有人机验证）
+138,AI 产品与网站,3D 与游戏,游戏NPC,Inworld,https://www.inworld.ai/,Inworld：为游戏与应用打造有性格的 AI 角色,海外,,链接已验证
+139,AI 产品与网站,3D 与游戏,游戏创作,Rosebud,https://rosebud.ai/,一句话描述即可生成可玩的小游戏,海外,,链接已验证
+140,AI 产品与网站,音频、音乐与语音,音乐生成,Suno,https://suno.com/,输入歌词或主题一键生成完整歌曲,海外,,链接已验证
+141,AI 产品与网站,音频、音乐与语音,音乐生成,Udio,https://www.udio.com/,高品质 AI 音乐生成，人声表现出色,海外,,链接已验证
+142,AI 产品与网站,音频、音乐与语音,音乐生成,AIVA,https://www.aiva.ai/,老牌 AI 作曲助手，擅长影视配乐,海外,,链接已验证
+143,AI 产品与网站,音频、音乐与语音,音乐生成,Soundraw,https://soundraw.io/,可按情绪、节奏自定义的免版权音乐生成,海外,,链接已验证
+144,AI 产品与网站,音频、音乐与语音,音乐生成,Boomy,https://boomy.com/,几秒生成歌曲并可发布到流媒体,海外,,链接已验证
+145,AI 产品与网站,音频、音乐与语音,音乐生成,Beatoven.ai,https://www.beatoven.ai/,为视频、播客生成免版权背景音乐,海外,,链接已验证
+146,AI 产品与网站,音频、音乐与语音,音乐生成,Mubert,https://mubert.com/,实时生成适配场景的免版税音乐,海外,,链接已验证
+147,AI 产品与网站,音频、音乐与语音,音乐生成,Google Flow Music（原 Riffusion）,https://www.flowmusic.app/,谷歌的 AI 音乐生成与写歌工具（Riffusion 团队打造）,海外,,链接已验证
+148,AI 产品与网站,音频、音乐与语音,音乐生成,Stable Audio,https://stableaudio.com/,Stability AI 的音乐与音效生成,海外,,链接已验证
+149,AI 产品与网站,音频、音乐与语音,音乐生成,Treblo（原 Sonauto）,https://treblo.com/,免费快速的 AI 写歌工具,海外,,链接已验证
+150,AI 产品与网站,音频、音乐与语音,音乐生成,Endel,https://endel.io/,根据场景生成专注、放松的功能性音乐,海外,,链接已验证
+151,AI 产品与网站,音频、音乐与语音,音乐生成,海绵音乐,https://www.haimian.com/,字节推出的 AI 音乐生成,中国,,链接已验证
+152,AI 产品与网站,音频、音乐与语音,音乐生成,天工 SkyMusic,https://music.tiangong.cn/,昆仑万维的 AI 音乐生成模型,中国,,链接已验证
+153,AI 产品与网站,音频、音乐与语音,音乐生成,网易天音,https://tianyin.music.163.com/,网易的一站式 AI 音乐创作平台,中国,,链接已验证
+154,AI 产品与网站,音频、音乐与语音,语音合成,ElevenLabs,https://elevenlabs.io/,语音合成与克隆的行业标杆，多语种逼真自然,海外,,链接已验证
+155,AI 产品与网站,音频、音乐与语音,语音合成,Murf,https://murf.ai/,面向商业配音的 AI 语音生成工作室,海外,,链接已验证
+156,AI 产品与网站,音频、音乐与语音,语音合成,Resemble AI,https://www.resemble.ai/,Resemble AI：语音合成、多模态深度伪造检测与水印,海外,,链接已验证
+157,AI 产品与网站,音频、音乐与语音,语音合成,WellSaid,https://wellsaid.io/,企业级英文 AI 配音,海外,,链接已验证
+158,AI 产品与网站,音频、音乐与语音,语音合成,Speechify,https://speechify.com/,把文本朗读出来的 AI 阅读助手,海外,,链接已验证
+159,AI 产品与网站,音频、音乐与语音,语音合成,Respeecher,https://www.respeecher.com/,影视级 AI 声音转换,海外,,链接已验证
+160,AI 产品与网站,音频、音乐与语音,语音合成,讯飞智作,https://peiyin.xunfei.cn/,科大讯飞的 AI 虚拟主播与配音平台,中国,,链接已验证
+161,AI 产品与网站,音频、音乐与语音,语音合成,魔音工坊,https://moyin.com/,出门问问的 AI 智能配音，支持多情绪多方言,中国,,链接已验证
+162,AI 产品与网站,音频、音乐与语音,语音合成,MiniMax Audio,https://www.minimax.io/audio,MiniMax 的语音合成、声音克隆与音乐生成,中国,,链接已验证
+163,AI 产品与网站,音频、音乐与语音,语音对话,Hume AI,https://www.hume.ai/,Hume AI：以共情语音智能体起家，专注语音 AI 的评估与优化,海外,,链接已验证
+164,AI 产品与网站,音频、音乐与语音,语音对话,Sesame,https://www.sesame.com/,以自然对话语音 Demo 出圈的语音 AI 公司,海外,,链接已验证
+165,AI 产品与网站,音频、音乐与语音,语音对话,Kyutai,https://kyutai.org/,法国开源 AI 实验室 Kyutai，以实时语音对话模型 Moshi 闻名,海外,,链接已验证
+166,AI 产品与网站,音频、音乐与语音,歌声合成,Kits.ai,https://www.kits.ai/,AI 声音克隆、乐器与母带工具箱,海外,,链接已验证
+167,AI 产品与网站,音频、音乐与语音,歌声合成,ACE Studio,https://acestudio.cn/,AI 歌手：输入旋律与歌词生成逼真歌声,中国,,链接已验证
+168,AI 产品与网站,音频、音乐与语音,人声分离,LALAL.AI,https://www.lalal.ai/,AI 提取人声与伴奏的分轨工具,海外,,链接已验证
+169,AI 产品与网站,音频、音乐与语音,人声分离,Moises,https://moises.ai/,乐手练歌工具，可分离音轨并变调,海外,,链接已验证
+170,AI 产品与网站,音频、音乐与语音,降噪,Krisp,https://krisp.ai/,Krisp：实时 AI 降噪与语音 AI,海外,,链接已验证
+171,AI 产品与网站,音频、音乐与语音,变声,Altered,https://www.altered.ai/,实时 AI 变声与声音编辑,海外,,链接已验证
+172,AI 产品与网站,音频、音乐与语音,会议转录,Otter.ai,https://otter.ai/,会议实时转录与 AI 总结,海外,,链接已验证
+173,AI 产品与网站,音频、音乐与语音,会议转录,Fireflies,https://fireflies.ai/,自动加入会议并记录纪要,海外,,链接已验证
+174,AI 产品与网站,音频、音乐与语音,会议转录,Fathom,https://www.fathom.ai/,免费的 AI 会议纪要工具,海外,,链接已验证
+175,AI 产品与网站,音频、音乐与语音,会议转录,tl;dv,https://tldv.io/,录制、转录并高亮会议要点,海外,,链接已验证
+176,AI 产品与网站,音频、音乐与语音,会议转录,Notta,https://www.notta.ai/,支持多语言的 AI 会议转录与总结,海外,,链接已验证
+177,AI 产品与网站,音频、音乐与语音,会议转录,讯飞听见,https://www.iflyrec.com/,讯飞的录音转文字与会议纪要,中国,,链接已验证
+178,AI 产品与网站,音频、音乐与语音,会议转录,通义听悟,https://tingwu.aliyun.com/,阿里的 AI 音视频转写与总结助手,中国,,链接已验证
+179,AI 产品与网站,音频、音乐与语音,会议转录,飞书妙记,https://www.feishu.cn/product/minutes,飞书会议的智能纪要工具,中国,,链接已验证
+180,AI 产品与网站,音频、音乐与语音,会议转录,腾讯会议,https://meeting.tencent.com/,内置 AI 小助手的视频会议软件,中国,,链接已验证
+181,AI 产品与网站,音频、音乐与语音,播客制作,Riverside,https://riverside.com/,播客与视频录制，内置 AI 转录与剪辑,海外,,链接已验证
+182,AI 产品与网站,音频、音乐与语音,播客制作,Async（原 Podcastle）,https://async.com/,让个人像团队一样高效做视频的 AI 工作室,海外,,链接已验证
+183,AI 产品与网站,音频、音乐与语音,播客制作,Wondercraft,https://www.wondercraft.ai/,用 AI 把文字变成播客节目,海外,,链接已验证
+184,AI 产品与网站,音频、音乐与语音,视频配音,Dubverse,https://dubverse.ai/,AI 给视频配音并翻译成多语言,海外,,链接已验证
+185,AI 产品与网站,趣味玩法与 AI 检测,趣味玩法,"Quick, Draw!",https://quickdraw.withgoogle.com/,谷歌的“你画我猜”，神经网络猜你的涂鸦,海外,,链接已验证
+186,AI 产品与网站,趣味玩法与 AI 检测,趣味玩法,AutoDraw,https://www.autodraw.com/,把随手涂鸦自动变成漂亮图标,海外,,链接已验证
+187,AI 产品与网站,趣味玩法与 AI 检测,趣味玩法,This Person Does Not Exist,https://thispersondoesnotexist.com/,每次刷新生成一张并不存在的人脸,海外,,链接已验证
+188,AI 产品与网站,趣味玩法与 AI 检测,趣味玩法,Which Face Is Real,https://www.whichfaceisreal.com/,辨别真人与 AI 人脸的小游戏,海外,,链接已验证
+189,AI 产品与网站,趣味玩法与 AI 检测,趣味玩法,FaceApp,https://www.faceapp.com/,换年龄、换发型的经典 AI 修脸应用,海外,,链接已验证
+190,AI 产品与网站,趣味玩法与 AI 检测,趣味玩法,Akinator,https://en.akinator.com/,“网页精灵”通过提问猜出你心里的人物,海外,,站点在线（有人机验证）
+191,AI 产品与网站,趣味玩法与 AI 检测,AI检测,AI or Not,https://www.aiornot.com/,上传图片或音频判断是否由 AI 生成,海外,,链接已验证
+192,AI 产品与网站,趣味玩法与 AI 检测,AI检测,GPTZero,https://gptzero.me/,知名的 AI 文本检测工具,海外,,链接已验证
+193,AI 产品与网站,AI 编程与智能体,AI编程,Cursor,https://cursor.com/,以 AI 为核心的代码编辑器，Agent 模式可自主修改代码,海外,,链接已验证
+194,AI 产品与网站,AI 编程与智能体,AI编程,GitHub Copilot,https://github.com/features/copilot,GitHub 官方 AI 编程助手，覆盖 IDE 与命令行,海外,,链接已验证
+195,AI 产品与网站,AI 编程与智能体,AI编程,Zed,https://zed.dev/,高性能协作代码编辑器，内置 AI 功能,海外,,链接已验证
+196,AI 产品与网站,AI 编程与智能体,AI编程,Warp,https://www.warp.dev/,Warp：智能体化的终端与云软件工厂,海外,,链接已验证
+197,AI 产品与网站,AI 编程与智能体,AI编程,JetBrains Air,https://www.jetbrains.com/ai/,JetBrains Air：用智能体构建软件的统一系统,海外,,链接已验证
+198,AI 产品与网站,AI 编程与智能体,AI编程,Amazon Q Developer,https://aws.amazon.com/q/developer/,AWS 的 AI 编程助手,海外,,链接已验证
+199,AI 产品与网站,AI 编程与智能体,AI编程,Cline,https://cline.bot/,Cline：开源的 VS Code 自主编程智能体（已加入 Replit）,海外,,链接已验证
+200,AI 产品与网站,AI 编程与智能体,AI编程,Continue,https://continue.dev/,Continue：开源 IDE 智能体（已被 Cursor 收购）,海外,,链接已验证
+201,AI 产品与网站,AI 编程与智能体,AI编程,Aider,https://aider.chat/,终端里的 AI 结对编程工具,海外,,链接已验证
+202,AI 产品与网站,AI 编程与智能体,AI编程,Google Jules,https://jules.google.com/,Google 的异步编程智能体,海外,,链接已验证
+203,AI 产品与网站,AI 编程与智能体,AI编程,Trae,https://www.trae.ai/,字节推出的 AI 原生 IDE（国际版）,中国,,链接已验证
+204,AI 产品与网站,AI 编程与智能体,AI编程,Multica,https://multica.ai/,面向编程智能体的团队协作工作区（原 Devv）,海外,,链接已验证
+205,AI 产品与网站,AI 编程与智能体,AI编程,通义灵码,https://lingma.aliyun.com/,阿里的 AI 编程助手，基于 Qwen-Coder,中国,,链接已验证
+206,AI 产品与网站,AI 编程与智能体,AI编程,文心快码 Comate,https://comate.baidu.com/,百度的 AI 编程助手,中国,,链接已验证
+207,AI 产品与网站,AI 编程与智能体,AI编程,CodeGeeX,https://codegeex.cn/,智谱推出的 AI 编程助手,中国,,链接已验证
+208,AI 产品与网站,AI 编程与智能体,AI编程,Youware,https://www.youware.com/,Youware：用自然语言搭建网页的 vibe coding 平台,中国,,站点在线（有人机验证）
+209,AI 产品与网站,AI 编程与智能体,应用生成,Replit,https://replit.com/,浏览器里的 AI 编程平台，Agent 可直接造应用,海外,,站点在线（有人机验证）
+210,AI 产品与网站,AI 编程与智能体,应用生成,v0,https://v0.app/,Vercel 的生成式 UI 工具，一句话生成前端界面,海外,,链接已验证
+211,AI 产品与网站,AI 编程与智能体,应用生成,Bolt,https://bolt.new/,StackBlitz 推出的浏览器内 AI 全栈应用生成器,海外,,链接已验证
+212,AI 产品与网站,AI 编程与智能体,应用生成,Lovable,https://lovable.dev/,对话式生成并部署全栈网页应用,海外,,站点在线（有人机验证）
+213,AI 产品与网站,AI 编程与智能体,应用生成,Base44,https://base44.com/,自然语言生成全栈应用的“氛围编程”平台,海外,,链接已验证
+214,AI 产品与网站,AI 编程与智能体,应用生成,Same,https://same.new/,从截图或提示词生成网页应用,海外,,站点在线（有人机验证）
+215,AI 产品与网站,AI 编程与智能体,设计转代码,Google Stitch,https://stitch.google.com/,Google 的 AI UI 设计与前端代码生成,海外,,链接已验证
+216,AI 产品与网站,AI 编程与智能体,设计转代码,Locofy,https://locofy.ai/,把设计稿转成前端代码,海外,,链接已验证
+217,AI 产品与网站,AI 编程与智能体,设计转代码,Onlook,https://onlook.com/,可视化编辑 React 界面的开源设计工具,海外,,链接已验证
+218,AI 产品与网站,AI 编程与智能体,代码审查,CodeRabbit,https://www.coderabbit.ai/,AI 自动审查 PR 并给出修改建议,海外,,链接已验证
+219,AI 产品与网站,AI 编程与智能体,代码审查,Qodo,https://www.qodo.ai/,原 CodiumAI，AI 生成测试与代码审查,海外,,链接已验证
+220,AI 产品与网站,AI 编程与智能体,代码审查,Sourcery,https://sourcery.ai/,AI 即时重构与审查代码,海外,,链接已验证
+221,AI 产品与网站,AI 编程与智能体,代码审查,Graphite,https://graphite.com/,AI 代码审查与合并队列工具,海外,,链接已验证
+222,AI 产品与网站,AI 编程与智能体,代码审查,Greptile,https://greptile.com/,理解整个代码库的 AI 代码审查机器人,海外,,链接已验证
+223,AI 产品与网站,AI 编程与智能体,智能体,Devin,https://devin.ai/,Cognition 推出的全自主 AI 软件工程师,海外,,链接已验证
+224,AI 产品与网站,AI 编程与智能体,智能体,Lindy,https://www.lindy.ai/,无代码创建 AI 员工处理邮件、日程等,海外,,链接已验证
+225,AI 产品与网站,AI 编程与智能体,智能体,Relevance AI,https://relevanceai.com/,搭建 AI 员工团队的企业智能体平台,海外,,链接已验证
+226,AI 产品与网站,AI 编程与智能体,智能体,MindStudio,https://www.mindstudio.ai/,无代码搭建 AI 智能体与应用,海外,,链接已验证
+227,AI 产品与网站,AI 编程与智能体,智能体,Stack AI,https://www.stack-ai.com/,企业级 LLM 应用与智能体构建平台,海外,,链接已验证
+228,AI 产品与网站,AI 编程与智能体,智能体,Voiceflow,https://www.voiceflow.com/,对话式 AI 智能体搭建平台,海外,,链接已验证
+229,AI 产品与网站,AI 编程与智能体,智能体,Botpress,https://botpress.com/,基于 LLM 的聊天机器人与智能体平台,海外,,链接已验证
+230,AI 产品与网站,AI 编程与智能体,智能体,Gumloop,https://www.gumloop.com/,用节点画布搭建 AI 自动化流程,海外,,链接已验证
+231,AI 产品与网站,AI 编程与智能体,智能体,Dust,https://dust.tt/,企业内安全使用 AI 智能体的平台,海外,,链接已验证
+232,AI 产品与网站,AI 编程与智能体,智能体,Chatbase,https://www.chatbase.com/,用自己的数据训练聊天机器人,海外,,链接已验证
+233,AI 产品与网站,AI 编程与智能体,智能体,扣子 Coze,https://www.coze.cn/,字节旗下的 AI 智能体与办公助手平台（现更名 TRAE 轻量版）,中国,,链接已验证
+234,AI 产品与网站,AI 编程与智能体,智能体,Dify,https://dify.ai/,开源的 LLM 应用开发平台，可视化编排工作流,中国,,链接已验证
+235,AI 产品与网站,AI 编程与智能体,智能体,腾讯元器,https://yuanqi.tencent.com/,腾讯的智能体创作平台,中国,,链接已验证
+236,AI 产品与网站,AI 编程与智能体,自动化工作流,Zapier,https://zapier.com/,连接数千应用的自动化平台，内置 AI 智能体,海外,,链接已验证
+237,AI 产品与网站,AI 编程与智能体,自动化工作流,n8n,https://n8n.io/,可自托管的工作流自动化，支持 AI 节点,海外,,链接已验证
+238,AI 产品与网站,AI 编程与智能体,自动化工作流,Make,https://www.make.com/,可视化自动化工作流平台,海外,,链接已验证
+239,AI 产品与网站,AI 编程与智能体,自动化工作流,影刀 RPA,https://www.yingdao.com/,国产 RPA 与 AI 智能体自动化,中国,,链接已验证
+240,AI 产品与网站,AI 编程与智能体,自动化工作流,来也科技,https://www.laiye.com/,RPA 与智能体流程自动化,中国,,链接已验证
+241,AI 产品与网站,AI 编程与智能体,客服,Intercom Fin,https://fin.ai/,Intercom 的 AI 客服智能体 Fin,海外,,链接已验证
+242,AI 产品与网站,AI 编程与智能体,客服,Decagon,https://decagon.ai/,面向企业的 AI 客服智能体,海外,,链接已验证
+243,AI 产品与网站,AI 编程与智能体,客服,Sierra,https://sierra.ai/,对话式 AI 客服平台,海外,,链接已验证
+244,AI 产品与网站,AI 编程与智能体,客服,Ada,https://www.ada.cx/,AI 客服自动化平台,海外,,站点在线（有人机验证）
+245,AI 产品与网站,开发平台与可观测,开发平台,Vercel,https://vercel.com/,v0 背后的前端云平台,海外,,链接已验证
+246,AI 产品与网站,开发平台与可观测,开发平台,Supabase,https://supabase.com/,开源后端即服务，AI 应用常用的数据库,海外,,链接已验证
+247,AI 产品与网站,开发平台与可观测,开发平台,Streamlit,https://streamlit.io/,用 Python 快速搭建数据与 AI 应用界面,海外,,链接已验证
+248,AI 产品与网站,开发平台与可观测,开发平台,Gradio,https://www.gradio.app/,快速为模型创建交互式演示界面,海外,,链接已验证
+249,AI 产品与网站,开发平台与可观测,开发平台,LangChain,https://www.langchain.com/,LangChain 的官方平台（LangSmith 与 LangGraph）,海外,,链接已验证
+250,AI 产品与网站,开发平台与可观测,开发平台,MLflow,https://mlflow.org/,开源的机器学习生命周期管理,海外,,链接已验证
+251,AI 产品与网站,开发平台与可观测,开发平台,Braintrust,https://braintrust.dev/,Braintrust：从评测起家，现主打 AI 可观测智能体,海外,,链接已验证
+252,AI 产品与网站,开发平台与可观测,开发平台,Modal,https://modal.com/,Serverless GPU 计算与模型部署,海外,,链接已验证
+253,AI 产品与网站,开发平台与可观测,开发工具,Firecrawl,https://www.firecrawl.dev/,把网页转成 LLM 友好 Markdown 的抓取 API,海外,,链接已验证
+254,AI 产品与网站,开发平台与可观测,开发工具,Promptfoo,https://promptfoo.dev/,开源的 LLM 提示词测试与红队评估,海外,,链接已验证
+255,AI 产品与网站,开发平台与可观测,开发工具,Composio,https://composio.dev/,让智能体接入数百种工具的集成 API,海外,,链接已验证
+256,AI 产品与网站,开发平台与可观测,可观测,Langfuse,https://langfuse.com/,开源 LLM 可观测与追踪平台,海外,,链接已验证
+257,AI 产品与网站,开发平台与可观测,可观测,Helicone,https://www.helicone.ai/,开源的 LLM 监控代理,海外,,链接已验证
+258,AI 产品与网站,开发平台与可观测,可观测,Weights & Biases,https://wandb.ai/,机器学习实验跟踪与模型评估平台,海外,,链接已验证
+259,AI 产品与网站,办公、写作与翻译,办公助手,钉钉,https://www.dingtalk.com/,内置 AI 助理与智能体创建功能,中国,,链接已验证
+260,AI 产品与网站,办公、写作与翻译,办公助手,Notion,https://www.notion.com/,内置 Notion AI 的笔记与协作工具,海外,,链接已验证
+261,AI 产品与网站,办公、写作与翻译,办公助手,Microsoft 365 Copilot,https://www.microsoft.com/microsoft-365/copilot,微软 Office 全家桶内置的 AI 副驾驶,海外,,链接已验证
+262,AI 产品与网站,办公、写作与翻译,办公助手,Google Workspace,https://workspace.google.com/,谷歌办公套件，内置 Gemini,海外,,链接已验证
+263,AI 产品与网站,办公、写作与翻译,办公助手,WPS AI,https://ai.wps.cn/,WPS 的 AI 写作、PPT 与表格助手,中国,,链接已验证
+264,AI 产品与网站,办公、写作与翻译,办公助手,百度文库,https://wenku.baidu.com/,百度文库的 AI 阅读、写作与 PPT 生成,中国,,链接已验证
+265,AI 产品与网站,办公、写作与翻译,写作校对,Grammarly,https://www.grammarly.com/,AI 语法检查与写作润色,海外,,链接已验证
+266,AI 产品与网站,办公、写作与翻译,写作校对,秘塔写作猫,https://xiezuocat.com/,中文写作 AI 助手：校对、改写、润色,中国,,链接已验证
+267,AI 产品与网站,办公、写作与翻译,写作改写,QuillBot,https://quillbot.com/,AI 改写、总结与查重工具,海外,,站点在线（有人机验证）
+268,AI 产品与网站,办公、写作与翻译,写作改写,Wordtune,https://www.wordtune.com/,用 AI 重写句子的语气与长度,海外,,链接已验证
+269,AI 产品与网站,办公、写作与翻译,写作助手,Hyperwrite,https://hyperwriteai.com/,AI 写作助手与智能体,海外,,链接已验证
+270,AI 产品与网站,办公、写作与翻译,写作助手,笔灵 AI 写作,https://ibiling.cn/,面向中文场景的 AI 写作平台,中国,,链接已验证
+271,AI 产品与网站,办公、写作与翻译,创意写作,Sudowrite,https://www.sudowrite.com/,面向小说作者的 AI 写作伙伴,海外,,链接已验证
+272,AI 产品与网站,办公、写作与翻译,创意写作,NovelAI,https://novelai.net/,AI 辅助的动漫风小说创作与绘图,海外,,链接已验证
+273,AI 产品与网站,办公、写作与翻译,翻译,DeepL,https://www.deepl.com/,以译文自然著称的 AI 翻译,海外,,链接已验证
+274,AI 产品与网站,办公、写作与翻译,翻译,彩云小译,https://fanyi.caiyunapp.com/,彩云科技的 AI 翻译，支持中英对照阅读,中国,,链接已验证
+275,AI 产品与网站,办公、写作与翻译,翻译,腾讯翻译君,https://fanyi.qq.com/,腾讯的 AI 翻译,中国,,链接已验证
+276,AI 产品与网站,办公、写作与翻译,翻译,百度翻译,https://fanyi.baidu.com/,百度翻译，支持大模型改写与文档翻译,中国,,链接已验证
+277,AI 产品与网站,办公、写作与翻译,翻译,有道翻译,https://fanyi.youdao.com/,网易有道的 AI 翻译,中国,,链接已验证
+278,AI 产品与网站,办公、写作与翻译,翻译,沉浸式翻译,https://immersivetranslate.com/,双语对照的网页与 PDF 翻译扩展,中国,,链接已验证
+279,AI 产品与网站,办公、写作与翻译,PPT演示,Gamma,https://gamma.app/,一句话生成精美幻灯片、文档与网页,海外,,站点在线（有人机验证）
+280,AI 产品与网站,办公、写作与翻译,PPT演示,Beautiful.ai,https://www.beautiful.ai/,自动排版的 AI 演示文稿,海外,,链接已验证
+281,AI 产品与网站,办公、写作与翻译,PPT演示,Plus AI,https://plusai.com/,在 Google Slides 与 PowerPoint 内生成幻灯片,海外,,链接已验证
+282,AI 产品与网站,办公、写作与翻译,PPT演示,Presentations.ai,https://www.presentations.ai/,对话式生成演示文稿,海外,,链接已验证
+283,AI 产品与网站,办公、写作与翻译,PPT演示,SlidesAI,https://www.slidesai.io/,把文本变成 Google Slides 幻灯片,海外,,链接已验证
+284,AI 产品与网站,办公、写作与翻译,PPT演示,Pitch,https://pitch.com/,协作式演示工具，内置 AI,海外,,链接已验证
+285,AI 产品与网站,办公、写作与翻译,PPT演示,讯飞智文,https://zhiwen.xfyun.cn/,讯飞的 AI PPT 生成工具,中国,,链接已验证
+286,AI 产品与网站,办公、写作与翻译,图表生成,Napkin AI,https://www.napkin.ai/,把文字变成信息图与示意图,海外,,链接已验证
+287,AI 产品与网站,办公、写作与翻译,笔记文档,Craft,https://www.craft.do/,内置 AI 助手的现代化文档工具,海外,,链接已验证
+288,AI 产品与网站,办公、写作与翻译,笔记文档,Mem,https://mem.ai/,AI 驱动的自组织笔记,海外,,链接已验证
+289,AI 产品与网站,办公、写作与翻译,笔记文档,Tana,https://tana.inc/,AI 原生的知识工作操作系统,海外,,链接已验证
+290,AI 产品与网站,办公、写作与翻译,日程管理,Motion,https://www.usemotion.com/,AI 自动安排日程与任务,海外,,链接已验证
+291,AI 产品与网站,办公、写作与翻译,日程管理,Reclaim,https://reclaim.ai/,AI 日程助手,海外,,链接已验证
+292,AI 产品与网站,办公、写作与翻译,邮件助手,Superhuman,https://superhuman.com/,AI 驱动的高速邮件客户端,海外,,链接已验证
+293,AI 产品与网站,办公、写作与翻译,邮件助手,Shortwave,https://www.shortwave.com/,Gmail 的 AI 邮件助手,海外,,链接已验证
+294,AI 产品与网站,办公、写作与翻译,思维导图,Miro,https://miro.com/,在线白板协作，内置 AI 与智能体,海外,,链接已验证
+295,AI 产品与网站,办公、写作与翻译,思维导图,boardmix 博思白板,https://boardmix.cn/,集思维导图、流程图与 AI 绘图的白板,中国,,链接已验证
+296,AI 产品与网站,办公、写作与翻译,思维导图,ProcessOn,https://www.processon.com/,在线思维导图与流程图，支持 AI 生成,中国,,链接已验证
+297,AI 产品与网站,办公、写作与翻译,思维导图,XMind,https://app.xmind.com/,思维导图工具 XMind 的 AI 版,中国,,链接已验证
+298,AI 产品与网站,办公、写作与翻译,协作办公,Taskade,https://www.taskade.com/,集笔记、思维导图与 AI 智能体于一体的协作工具,海外,,链接已验证
+299,AI 产品与网站,办公、写作与翻译,协作办公,ClickUp,https://clickup.com/,内置 Brain AI 的项目管理工具,海外,,链接已验证
+300,AI 产品与网站,营销与广告,营销文案,Jasper,https://www.jasper.ai/,Jasper：让 AI 智能体承担营销工作,海外,,链接已验证
+301,AI 产品与网站,营销与广告,营销文案,Copy.ai,https://www.copy.ai/,Copy.ai：面向 GTM 的 AI 营销智能体,海外,,链接已验证
+302,AI 产品与网站,营销与广告,营销文案,Writesonic,https://writesonic.com/,Writesonic：面向 AI 搜索可见性的内容平台,海外,,链接已验证
+303,AI 产品与网站,营销与广告,SEO优化,Surfer,https://surfer.ai/,Surfer：让品牌在 AI 搜索中被引用的可见度平台,海外,,链接已验证
+304,AI 产品与网站,营销与广告,SEO优化,Frase,https://www.frase.io/,Frase：面向 AI 搜索的智能体 CMS 与建站平台,海外,,链接已验证
+305,AI 产品与网站,营销与广告,广告创意,AdCreative.ai,https://www.adcreative.ai/,AI 生成广告素材并预测效果,海外,,链接已验证
+306,AI 产品与网站,营销与广告,营销,HubSpot,https://www.hubspot.com/,内置 Breeze AI 的营销与 CRM 平台,海外,,链接已验证
+307,AI 产品与网站,教育与口语学习,教育学习,Khanmigo,https://www.khanmigo.ai/,可汗学院的 AI 学习导师,海外,,链接已验证
+308,AI 产品与网站,教育与口语学习,教育学习,Duolingo,https://www.duolingo.com/,多邻国的语言学习平台，内置 AI 对话,海外,,链接已验证
+309,AI 产品与网站,教育与口语学习,教育学习,Quizlet,https://quizlet.com/,AI 驱动的闪卡与测验学习平台,海外,,站点在线（有人机验证）
+310,AI 产品与网站,教育与口语学习,教育学习,Photomath,https://photomath.com/,拍照解题的数学学习应用,海外,,链接已验证
+311,AI 产品与网站,教育与口语学习,教育学习,Gauth,https://www.gauth.com/,AI 拍照解题与作业辅导,海外,,站点在线（有人机验证）
+312,AI 产品与网站,教育与口语学习,教育学习,Question.AI,https://www.questionai.com/,AI 答题与作业助手,海外,,链接已验证
+313,AI 产品与网站,教育与口语学习,教育学习,Brainly,https://brainly.com/,学生问答社区，内置 AI 助手,海外,,站点在线（有人机验证）
+314,AI 产品与网站,教育与口语学习,教育学习,Synthesis,https://www.synthesis.com/,由 SpaceX 学校衍生的 AI 导师,海外,,链接已验证
+315,AI 产品与网站,教育与口语学习,教育学习,作业帮,https://www.zuoyebang.com/,内置 AI 老师的拍照搜题与作业辅导,中国,,链接已验证
+316,AI 产品与网站,教育与口语学习,教育学习,猿辅导,https://www.yuanfudao.com/,猿辅导的 AI 学习产品,中国,,链接已验证
+317,AI 产品与网站,教育与口语学习,教育学习,MathGPT,https://mathgpt.com/,好未来推出的数学大模型,中国,,链接已验证
+318,AI 产品与网站,教育与口语学习,口语陪练,有道 Hi Echo,https://hiecho.youdao.com/,网易有道的 AI 英语口语陪练,中国,,链接已验证
+319,AI 产品与网站,教育与口语学习,口语陪练,ELSA Speak,https://elsaspeak.com/,AI 识别发音并纠错的英语口语教练,海外,,链接已验证
+320,AI 产品与网站,教育与口语学习,口语陪练,Speak,https://www.speak.com/,AI 驱动的英语口语陪练应用,海外,,链接已验证
+321,AI 产品与网站,教育与口语学习,口语陪练,Praktika,https://praktika.ai/,与 AI 虚拟外教实时对话练口语,海外,,链接已验证
+322,AI 产品与网站,教育与口语学习,口语陪练,流利说,https://www.liulishuo.com/,AI 英语口语学习应用,中国,,链接已验证
+323,AI 产品与网站,科研与数据分析,科研文献,Elicit,https://elicit.com/,用 AI 检索、综述学术论文,海外,,链接已验证
+324,AI 产品与网站,科研与数据分析,科研文献,Consensus,https://consensus.app/,基于论文证据的 AI 学术搜索,海外,,链接已验证
+325,AI 产品与网站,科研与数据分析,科研文献,SciSpace,https://scispace.com/,AI 读论文与文献综述工具,海外,,链接已验证
+326,AI 产品与网站,科研与数据分析,科研文献,Semantic Scholar,https://www.semanticscholar.org/,AI2 的 AI 驱动学术搜索引擎,海外,,链接已验证
+327,AI 产品与网站,科研与数据分析,科研文献,ResearchRabbit,https://www.researchrabbit.ai/,可视化学术论文关系的发现工具,海外,,链接已验证
+328,AI 产品与网站,科研与数据分析,科研文献,Connected Papers,https://www.connectedpapers.com/,以图谱方式探索相关论文,海外,,链接已验证
+329,AI 产品与网站,科研与数据分析,科研文献,Scite,https://scite.ai/,通过引用陈述判断论文可信度,海外,,链接已验证
+330,AI 产品与网站,科研与数据分析,科研文献,Undermind,https://www.undermind.ai/,深度检索的 AI 学术搜索,海外,,链接已验证
+331,AI 产品与网站,科研与数据分析,科研文献,alphaXiv,https://www.alphaxiv.org/,arXiv 论文的公开讨论与 AI 解读,海外,,链接已验证
+332,AI 产品与网站,科研与数据分析,科研文献,AMiner,https://www.aminer.cn/,清华团队的学术大数据与 AI 挖掘平台,中国,,链接已验证
+333,AI 产品与网站,科研与数据分析,科研文献,arXiv,https://arxiv.org/,全球最大的预印本论文库,海外,,链接已验证
+334,AI 产品与网站,科研与数据分析,科研文献,HF Daily Papers,https://huggingface.co/papers,社区投票的热门 AI 论文,海外,,链接已验证
+335,AI 产品与网站,科研与数据分析,数据分析,Julius,https://julius.ai/,与数据对话的 AI 数据分析工具,海外,,站点在线（有人机验证）
+336,AI 产品与网站,模型平台与算力,开放平台,OpenAI,https://openai.com/,OpenAI 官网：API、模型与产品入口,海外,,链接已验证
+337,AI 产品与网站,模型平台与算力,开放平台,Anthropic,https://www.anthropic.com/,Claude 背后的公司，提供 API 与开发者控制台,海外,,链接已验证
+338,AI 产品与网站,模型平台与算力,开放平台,Google AI Studio,https://aistudio.google.com/,谷歌的在线模型试验台，可直接调用 Gemini,海外,,链接已验证
+339,AI 产品与网站,模型平台与算力,开放平台,Google Vertex AI,https://cloud.google.com/vertex-ai,谷歌云的 AI 开发平台 Vertex AI,海外,,链接已验证
+340,AI 产品与网站,模型平台与算力,开放平台,Azure AI Foundry,https://ai.azure.com/,微软 Azure 的 AI 开发与模型目录平台,海外,,链接已验证
+341,AI 产品与网站,模型平台与算力,开放平台,Amazon Bedrock,https://aws.amazon.com/bedrock/,AWS 的一站式大模型调用平台,海外,,链接已验证
+342,AI 产品与网站,模型平台与算力,开放平台,Mistral AI,https://mistral.ai/,Mistral AI：开放权重模型与云平台,海外,,链接已验证
+343,AI 产品与网站,模型平台与算力,开放平台,xAI,https://x.ai/,xAI：Grok 模型与 API,海外,,站点在线（有人机验证）
+344,AI 产品与网站,模型平台与算力,开放平台,Cohere,https://cohere.com/,面向企业的多语言与 RAG 模型,海外,,链接已验证
+345,AI 产品与网站,模型平台与算力,开放平台,AI21 Labs,https://www.ai21.com/,AI21 Labs 的大模型 API 平台,海外,,链接已验证
+346,AI 产品与网站,模型平台与算力,开放平台,Meta Llama,https://dev.meta.ai/,Meta Llama 开放模型的官方站点,海外,,站点在线（有人机验证）
+347,AI 产品与网站,模型平台与算力,开放平台,阿里云百炼,https://www.aliyun.com/product/bailian,阿里云的大模型服务平台，可调用通义全系模型,中国,,链接已验证
+348,AI 产品与网站,模型平台与算力,开放平台,火山方舟,https://www.volcengine.com/product/ark,字节火山引擎的大模型服务平台,中国,,链接已验证
+349,AI 产品与网站,模型平台与算力,开放平台,百度千帆,https://cloud.baidu.com/product/qianfan.html,百度的模型开发与调用平台,中国,,链接已验证
+350,AI 产品与网站,模型平台与算力,开放平台,腾讯云 TokenHub,https://cloud.tencent.com/product/hunyuan,腾讯云的大模型服务平台 TokenHub,中国,,链接已验证
+351,AI 产品与网站,模型平台与算力,开放平台,智谱开放平台,https://open.bigmodel.cn/,智谱 GLM 系列 API 平台,中国,,链接已验证
+352,AI 产品与网站,模型平台与算力,开放平台,Kimi 开放平台,https://platform.kimi.com/,Kimi 的模型 API 平台,中国,,链接已验证
+353,AI 产品与网站,模型平台与算力,开放平台,MiniMax 开放平台,https://platform.minimax.cn/,MiniMax 的文本、语音与视频 API,中国,,链接已验证
+354,AI 产品与网站,模型平台与算力,开放平台,DeepSeek 开放平台,https://platform.deepseek.com/,DeepSeek 的 API 平台,中国,,链接已验证
+355,AI 产品与网站,模型平台与算力,开放平台,商汤日日新,https://platform.sensenova.cn/,商汤的日日新大模型体系,中国,,链接已验证
+356,AI 产品与网站,模型平台与算力,开放平台,阶跃星辰开放平台,https://platform.stepfun.com/,阶跃星辰的模型 API 平台,中国,,链接已验证
+357,AI 产品与网站,模型平台与算力,模型社区,Hugging Face,https://huggingface.co/,全球最大的 AI 模型与数据集开源社区,海外,,链接已验证
+358,AI 产品与网站,模型平台与算力,模型社区,魔搭 ModelScope,https://modelscope.cn/,阿里与社区共建的模型开源社区,中国,,链接已验证
+359,AI 产品与网站,模型平台与算力,模型社区,始智AI wisemodel,https://www.wisemodel.cn/,中国的模型开源社区,中国,,链接已验证
+360,AI 产品与网站,模型平台与算力,模型托管,Replicate,https://replicate.com/,在云端一键运行开源模型的平台,海外,,链接已验证
+361,AI 产品与网站,模型平台与算力,推理算力,Together AI,https://www.together.ai/,开放模型的推理与微调云平台,海外,,链接已验证
+362,AI 产品与网站,模型平台与算力,推理算力,Fireworks AI,https://fireworks.ai/,高速开放模型推理服务,海外,,链接已验证
+363,AI 产品与网站,模型平台与算力,推理算力,Groq,https://groq.com/,以 LPU 芯片提供极速推理,海外,,链接已验证
+364,AI 产品与网站,模型平台与算力,推理算力,Cerebras,https://www.cerebras.ai/,晶圆级芯片驱动的超快推理,海外,,链接已验证
+365,AI 产品与网站,模型平台与算力,推理算力,SambaNova,https://sambanova.ai/,RDU 架构的快速推理云,海外,,链接已验证
+366,AI 产品与网站,模型平台与算力,推理算力,DeepInfra,https://deepinfra.com/,低成本开源模型推理 API,海外,,链接已验证
+367,AI 产品与网站,模型平台与算力,推理算力,fal.ai,https://fal.ai/,专注生成式媒体的高速推理平台,海外,,链接已验证
+368,AI 产品与网站,模型平台与算力,推理算力,Baseten,https://www.baseten.co/,模型部署与推理基础设施,海外,,链接已验证
+369,AI 产品与网站,模型平台与算力,推理算力,RunPod,https://www.runpod.io/,按需 GPU 云与无服务器推理,海外,,链接已验证
+370,AI 产品与网站,模型平台与算力,推理算力,Nebius,https://nebius.com/,欧洲的 AI 云与推理服务,海外,,链接已验证
+371,AI 产品与网站,模型平台与算力,推理算力,Lambda,https://lambda.com/,GPU 云与模型推理 API,海外,,链接已验证
+372,AI 产品与网站,模型平台与算力,推理算力,Novita AI,https://novita.ai/,低成本模型 API 与 GPU 云,海外,,链接已验证
+373,AI 产品与网站,模型平台与算力,推理算力,Hyperbolic,https://www.hyperbolic.ai/,开放 GPU 市场与推理 API,海外,,链接已验证
+374,AI 产品与网站,模型平台与算力,推理算力,硅基流动,https://www.siliconflow.cn/,国内知名的模型推理与托管聚合平台,中国,,链接已验证
+375,AI 产品与网站,模型平台与算力,推理算力,PPIO 派欧云,https://ppio.com/,分布式 GPU 云与模型推理 API,中国,,链接已验证
+376,AI 产品与网站,模型平台与算力,推理算力,无问芯穹,https://www.infinigence-ai.com/,清华团队的异构算力与推理平台,中国,,链接已验证
+377,AI 产品与网站,模型平台与算力,模型网关,OpenRouter,https://openrouter.ai/,一个 API 调用数百个大模型的路由层,海外,,链接已验证
+378,AI 产品与网站,模型平台与算力,模型榜单,Artificial Analysis,https://artificialanalysis.ai/,独立对比各大模型的性能、价格与速度,海外,,链接已验证
+379,AI 产品与网站,模型平台与算力,模型榜单,LiveBench,https://livebench.ai/,持续更新题目的防污染大模型基准,海外,,链接已验证
+380,AI 产品与网站,模型平台与算力,模型榜单,Scale AI Leaderboard,https://labs.scale.com/leaderboard,Scale AI 的模型评测榜,海外,,链接已验证
+381,AI 产品与网站,模型平台与算力,模型榜单,SWE-bench,https://www.swebench.com/,真实 GitHub issue 上的软件工程智能体基准,海外,,链接已验证
+382,AI 产品与网站,模型平台与算力,模型榜单,OpenCompass 司南,https://rank.opencompass.org.cn/,上海 AI Lab 的大模型评测体系与榜单,中国,,链接已验证
+383,AI 产品与网站,模型平台与算力,模型榜单,SuperCLUE,https://www.superclueai.com/,中文大模型通用能力评测基准,中国,,链接已验证
+384,AI 产品与网站,模型平台与算力,研究机构,Google DeepMind,https://deepmind.google/,Google DeepMind 官网：Gemini 等研究,海外,,链接已验证
+385,AI 产品与网站,模型平台与算力,研究机构,Stanford HAI,https://hai.stanford.edu/,斯坦福以人为本人工智能研究院,海外,,链接已验证
+386,AI 产品与网站,模型平台与算力,研究机构,Allen Institute for AI,https://allenai.org/,AI2：Semantic Scholar 与 OLMo 的研发机构,海外,,链接已验证
+387,AI 产品与网站,模型平台与算力,研究机构,EleutherAI,https://www.eleuther.ai/,开源大模型研究的先驱社区,海外,,链接已验证
+388,AI 产品与网站,模型平台与算力,研究机构,LAION,https://laion.ai/,开放数据集与模型的非营利组织,海外,,链接已验证
+389,AI 产品与网站,模型平台与算力,研究机构,智源研究院 BAAI,https://www.baai.ac.cn/,北京智源：BGE 等模型的出品方,中国,,链接已验证
+390,AI 产品与网站,模型平台与算力,研究机构,上海人工智能实验室,https://www.shlab.org.cn/,书生·浦语、OpenCompass 的研发机构,中国,,链接已验证
+391,AI 产品与网站,模型平台与算力,行业研究,Epoch AI,https://epoch.ai/,跟踪 AI 算力与发展趋势的研究机构,海外,,链接已验证
+392,AI 产品与网站,学习、社区与资讯,学习课程,DeepLearning.AI,https://www.deeplearning.ai/,吴恩达创办的 AI 教育平台,海外,,链接已验证
+393,AI 产品与网站,学习、社区与资讯,学习课程,Coursera,https://www.coursera.org/,大型在线课程平台，AI 课程丰富,海外,,链接已验证
+394,AI 产品与网站,学习、社区与资讯,学习课程,fast.ai,https://www.fast.ai/,面向实践者的免费深度学习课程,海外,,链接已验证
+395,AI 产品与网站,学习、社区与资讯,学习课程,Hugging Face Learn,https://huggingface.co/learn,HF 的免费 AI 课程（NLP、Agent、音频）,海外,,链接已验证
+396,AI 产品与网站,学习、社区与资讯,学习课程,Google ML Crash Course,https://developers.google.com/machine-learning/crash-course,谷歌的机器学习速成课程,海外,,链接已验证
+397,AI 产品与网站,学习、社区与资讯,学习课程,ML Zoomcamp,https://mlbookcamp.com/,免费的机器学习工程训练营,海外,,链接已验证
+398,AI 产品与网站,学习、社区与资讯,学习课程,Made With ML,https://madewithml.com/,实战导向的 MLOps 课程,海外,,链接已验证
+399,AI 产品与网站,学习、社区与资讯,学习课程,3Blue1Brown,https://www.3blue1brown.com/,以可视化动画讲解数学与神经网络,海外,,链接已验证
+400,AI 产品与网站,学习、社区与资讯,学习课程,动手学深度学习,https://zh.d2l.ai/,李沐等人的《动手学深度学习》免费在线书,中国,,链接已验证
+401,AI 产品与网站,学习、社区与资讯,学习社区,Kaggle,https://www.kaggle.com/,数据科学与机器学习竞赛平台,海外,,链接已验证
+402,AI 产品与网站,学习、社区与资讯,学习社区,飞桨 AI Studio,https://aistudio.baidu.com/,百度的 AI 开发与实训平台,中国,,链接已验证
+403,AI 产品与网站,学习、社区与资讯,学习社区,阿里天池,https://tianchi.aliyun.com/,阿里的数据科学与 AI 竞赛平台,中国,,链接已验证
+404,AI 产品与网站,学习、社区与资讯,学习社区,书生·浦语,https://internlm.intern-ai.org.cn/,上海 AI Lab 的大模型开放社区与课程,中国,,链接已验证
+405,AI 产品与网站,学习、社区与资讯,学习社区,DataWhale,https://www.datawhale.cn/,开源的数据科学与 AI 学习社区,中国,,链接已验证
+406,AI 产品与网站,学习、社区与资讯,学习社区,和鲸社区,https://www.heywhale.com/,数据科学与 AI 实践社区,中国,,链接已验证
+407,AI 产品与网站,学习、社区与资讯,学习社区,极市平台,https://www.cvmart.net/,计算机视觉开发者社区,中国,,链接已验证
+408,AI 产品与网站,学习、社区与资讯,学习资料,Distill,https://distill.pub/,高质量的交互式机器学习研究刊物,海外,,链接已验证
+409,AI 产品与网站,学习、社区与资讯,学习资料,Jay Alammar's Blog,https://jalammar.github.io/,以图解方式讲解 Transformer 等模型,海外,,链接已验证
+410,AI 产品与网站,学习、社区与资讯,学习资料,Lil'Log,https://lilianweng.github.io/,深入浅出的 AI 技术博客,海外,,链接已验证
+411,AI 产品与网站,学习、社区与资讯,学习资料,Prompt Engineering Guide,https://www.promptingguide.ai/,DAIR.AI 的提示词工程指南,海外,,链接已验证
+412,AI 产品与网站,学习、社区与资讯,学习资料,Learn Prompting,https://www.learnprompting.org/,免费开源的提示词工程课程,海外,,链接已验证
+413,AI 产品与网站,学习、社区与资讯,学习资料,OpenAI Cookbook,https://developers.openai.com/cookbook,OpenAI 的官方示例与教程,海外,,链接已验证
+414,AI 产品与网站,学习、社区与资讯,资讯媒体,The Batch,https://www.deeplearning.ai/the-batch/,吴恩达的每周 AI 资讯通讯,海外,,链接已验证
+415,AI 产品与网站,学习、社区与资讯,资讯媒体,Import AI,https://importai.substack.com/,Jack Clark 的 AI 周报,海外,,链接已验证
+416,AI 产品与网站,学习、社区与资讯,资讯媒体,Latent Space,https://www.latent.space/,面向 AI 工程师的 Substack,海外,,链接已验证
+417,AI 产品与网站,学习、社区与资讯,资讯媒体,Simon Willison's Weblog,https://simonwillison.net/,持续记录 LLM 应用的开发者博客,海外,,链接已验证
+418,AI 产品与网站,学习、社区与资讯,资讯媒体,One Useful Thing,https://www.oneusefulthing.org/,沃顿教授谈 AI 与工作的 Newsletter,海外,,链接已验证
+419,AI 产品与网站,学习、社区与资讯,资讯媒体,TechCrunch AI,https://techcrunch.com/category/artificial-intelligence/,科技媒体的 AI 频道,海外,,链接已验证
+420,AI 产品与网站,学习、社区与资讯,资讯媒体,The Verge AI,https://www.theverge.com/ai-artificial-intelligence,科技媒体的 AI 报道,海外,,链接已验证
+421,AI 产品与网站,学习、社区与资讯,资讯媒体,InfoQ 中文站,https://www.infoq.cn/,面向架构师的技术媒体，AI 报道深入,中国,,链接已验证
+422,AI 产品与网站,学习、社区与资讯,资讯媒体,机器之心,https://www.jiqizhixin.com/,国内知名的 AI 媒体,中国,,链接已验证
+423,AI 产品与网站,学习、社区与资讯,资讯媒体,量子位,https://www.qbitai.com/,关注 AI 与前沿科技的科技媒体,中国,,链接已验证
+424,AI 产品与网站,学习、社区与资讯,开发者社区,Hacker News,https://news.ycombinator.com/,程序员新闻社区，AI 是最热话题之一,海外,,链接已验证
+425,AI 产品与网站,学习、社区与资讯,开发者社区,开源中国,https://www.oschina.net/,国内知名开源技术社区,中国,,链接已验证
+426,AI 产品与网站,学习、社区与资讯,开发者社区,CSDN,https://www.csdn.net/,国内大型开发者社区，AI 内容丰富,中国,,链接已验证
+427,AI 产品与网站,学习、社区与资讯,开发者社区,掘金,https://juejin.cn/,字节旗下的技术社区,中国,,链接已验证
+428,AI 产品与网站,学习、社区与资讯,工具导航,There's An AI For That,https://theresanaiforthat.com/,收录数万款 AI 工具的导航站,海外,,站点在线（有人机验证）
+429,AI 产品与网站,学习、社区与资讯,工具导航,Futurepedia,https://www.futurepedia.io/,按分类整理的 AI 工具目录,海外,,链接已验证
+430,AI 产品与网站,学习、社区与资讯,工具导航,Toolify,https://www.toolify.ai/,按流量排名的 AI 工具目录,海外,,站点在线（有人机验证）
+431,AI 产品与网站,学习、社区与资讯,工具导航,Product Hunt,https://www.producthunt.com/,新产品发布社区，AI 产品集中地,海外,,站点在线（有人机验证）
+432,AI 产品与网站,学习、社区与资讯,工具导航,AI 工具集,https://ai-bot.cn/,国内知名的 AI 工具导航站,中国,,链接已验证
+433,AI 产品与网站,学习、社区与资讯,工具导航,AIHub,https://www.aihub.cn/,国内 AI 工具导航,中国,,链接已验证
+434,AI 产品与网站,学习、社区与资讯,工具导航,优设 AI 导航,https://ai.uisdc.com/,优设旗下的 AI 工具导航,中国,,链接已验证
+435,GitHub 开源项目,大模型运行与推理,大模型运行与推理,ollama/ollama,https://github.com/ollama/ollama,一行命令在本机运行 Qwen、DeepSeek、Kimi 等大模型的事实标准工具,,★ 191k,GitHub API 已核实
+436,GitHub 开源项目,大模型运行与推理,大模型运行与推理,open-webui/open-webui,https://github.com/open-webui/open-webui,功能丰富的自托管 AI 平台，支持 Ollama 与 OpenAI 兼容接口,,★ 162k,GitHub API 已核实
+437,GitHub 开源项目,大模型运行与推理,大模型运行与推理,ggml-org/llama.cpp,https://github.com/ggml-org/llama.cpp,纯 C/C++ 实现的大模型推理引擎，本地部署与 GGUF 生态的基石,,★ 140k,GitHub API 已核实
+438,GitHub 开源项目,大模型运行与推理,大模型运行与推理,vllm-project/vllm,https://github.com/vllm-project/vllm,高吞吐、高显存利用率的大模型推理与服务引擎,,★ 99k,GitHub API 已核实
+439,GitHub 开源项目,大模型运行与推理,大模型运行与推理,ChatGPTNextWeb/NextChat,https://github.com/ChatGPTNextWeb/NextChat,一键部署的跨平台 ChatGPT 聊天应用,,★ 88k,GitHub API 已核实
+440,GitHub 开源项目,大模型运行与推理,大模型运行与推理,lobehub/lobehub,https://github.com/lobehub/lobehub,LobeHub：开源的多模型聊天与 AI 工作区,,★ 86k,GitHub API 已核实
+441,GitHub 开源项目,大模型运行与推理,大模型运行与推理,nomic-ai/gpt4all,https://github.com/nomic-ai/gpt4all,在任意消费级设备上本地运行大模型的桌面应用,,★ 77k,GitHub API 已核实
+442,GitHub 开源项目,大模型运行与推理,大模型运行与推理,Mintplex-Labs/anything-llm,https://github.com/Mintplex-Labs/anything-llm,一体化 AI 桌面应用：本地文档对话、智能体与多模型聊天,,★ 69k,GitHub API 已核实
+443,GitHub 开源项目,大模型运行与推理,大模型运行与推理,zylon-ai/private-gpt,https://github.com/zylon-ai/private-gpt,完全本地、私密的 AI 应用层：RAG、工具与智能体,,★ 57k,GitHub API 已核实
+444,GitHub 开源项目,大模型运行与推理,大模型运行与推理,CherryHQ/cherry-studio,https://github.com/CherryHQ/cherry-studio,樱桃工作室：多模型聊天与 AI 工作流的开源客户端,,★ 54k,GitHub API 已核实
+445,GitHub 开源项目,大模型运行与推理,大模型运行与推理,mudler/LocalAI,https://github.com/mudler/LocalAI,自托管的 OpenAI 兼容 API，可跑语言、语音、图像与视频模型,,★ 51k,GitHub API 已核实
+446,GitHub 开源项目,大模型运行与推理,大模型运行与推理,HKUDS/nanobot,https://github.com/HKUDS/nanobot,港大出品：轻量级的开源个人智能体,,★ 51k,GitHub API 已核实
+447,GitHub 开源项目,大模型运行与推理,大模型运行与推理,AstrBotDevs/AstrBot,https://github.com/AstrBotDevs/AstrBot,在 QQ、微信、飞书等聊天平台里搭建 AI 智能体,,★ 48k,GitHub API 已核实
+448,GitHub 开源项目,大模型运行与推理,大模型运行与推理,LibreChat-AI/LibreChat,https://github.com/LibreChat-AI/LibreChat,可自托管的多模型聊天平台，统一接入 OpenAI、Claude、Gemini,,★ 48k,GitHub API 已核实
+449,GitHub 开源项目,大模型运行与推理,大模型运行与推理,zhayujie/CowAgent,https://github.com/zhayujie/CowAgent,从微信机器人进化而来的开源个人 AI 助手与智能体框架,,★ 48k,GitHub API 已核实
+450,GitHub 开源项目,大模型运行与推理,大模型运行与推理,oobabooga/textgen,https://github.com/oobabooga/textgen,老牌的文本生成 WebUI，支持众多模型与扩展,,★ 47k,GitHub API 已核实
+451,GitHub 开源项目,大模型运行与推理,大模型运行与推理,janhq/jan,https://github.com/janhq/jan,完全离线运行的开源 ChatGPT 替代桌面端,,★ 46k,GitHub API 已核实
+452,GitHub 开源项目,大模型运行与推理,大模型运行与推理,ray-project/ray,https://github.com/ray-project/ray,分布式 AI 计算引擎，训练与推理集群的事实标准,,★ 44k,GitHub API 已核实
+453,GitHub 开源项目,大模型运行与推理,大模型运行与推理,lyogavin/airllm,https://github.com/lyogavin/airllm,逐层加载模型，让小显存显卡也能跑超大模型,,★ 44k,GitHub API 已核实
+454,GitHub 开源项目,大模型运行与推理,大模型运行与推理,AlexsJones/llmfit,https://github.com/AlexsJones/llmfit,一条命令查出数百个模型中哪个能在你的硬件上跑,,★ 41k,GitHub API 已核实
+455,GitHub 开源项目,大模型运行与推理,大模型运行与推理,sgl-project/sglang,https://github.com/sgl-project/sglang,面向大模型与多模态模型的高速推理引擎，复杂任务吞吐出色,,★ 40k,GitHub API 已核实
+456,GitHub 开源项目,大模型运行与推理,大模型运行与推理,78/xiaozhi-esp32,https://github.com/78/xiaozhi-esp32,跑在 ESP32 小硬件上的 MCP 聊天机器人，开源 AI 硬件爆款,,★ 35k,GitHub API 已核实
+457,GitHub 开源项目,大模型运行与推理,大模型运行与推理,ml-explore/mlx,https://github.com/ml-explore/mlx,苹果为 Apple 芯片打造的数组计算与机器学习框架,,★ 29k,GitHub API 已核实
+458,GitHub 开源项目,大模型运行与推理,大模型运行与推理,mozilla-ai/llamafile,https://github.com/mozilla-ai/llamafile,把大模型打包成单个可执行文件，双击即用,,★ 26k,GitHub API 已核实
+459,GitHub 开源项目,大模型运行与推理,大模型运行与推理,mlc-ai/mlc-llm,https://github.com/mlc-ai/mlc-llm,用模型编译把大模型部署到手机与边缘设备的通用引擎,,★ 23k,GitHub API 已核实
+460,GitHub 开源项目,大模型运行与推理,大模型运行与推理,lss233/kirara-ai,https://github.com/lss233/kirara-ai,可 DIY 的多模态 AI 聊天机器人，接入微信、QQ、Telegram,,★ 19k,GitHub API 已核实
+461,GitHub 开源项目,大模型运行与推理,大模型运行与推理,mlc-ai/web-llm,https://github.com/mlc-ai/web-llm,在浏览器里借助 WebGPU 直接运行大模型的推理引擎,,★ 19k,GitHub API 已核实
+462,GitHub 开源项目,大模型运行与推理,大模型运行与推理,meta-llama/llama-cookbook,https://github.com/meta-llama/llama-cookbook,Meta 官方的 Llama 使用教程与示例代码,,★ 18k,GitHub API 已核实
+463,GitHub 开源项目,大模型运行与推理,大模型运行与推理,Open-LLM-VTuber/Open-LLM-VTuber,https://github.com/Open-LLM-VTuber/Open-LLM-VTuber,可语音对话、带 Live2D 形象的本地虚拟主播,,★ 15k,GitHub API 已核实
+464,GitHub 开源项目,大模型运行与推理,大模型运行与推理,NVIDIA/TensorRT-LLM,https://github.com/NVIDIA/TensorRT-LLM,英伟达的高性能大模型推理与优化库,,★ 15k,GitHub API 已核实
+465,GitHub 开源项目,大模型运行与推理,大模型运行与推理,openvinotoolkit/openvino,https://github.com/openvinotoolkit/openvino,英特尔开源的模型优化与部署工具套件,,★ 13k,GitHub API 已核实
+466,GitHub 开源项目,大模型运行与推理,大模型运行与推理,simonw/llm,https://github.com/simonw/llm,在命令行里访问各种大模型的轻量工具,,★ 12k,GitHub API 已核实
+467,GitHub 开源项目,大模型运行与推理,大模型运行与推理,LMCache/LMCache,https://github.com/LMCache/LMCache,为大模型提供极速 KV 缓存的中间层,,★ 12k,GitHub API 已核实
+468,GitHub 开源项目,大模型运行与推理,大模型运行与推理,TheR1D/shell_gpt,https://github.com/TheR1D/shell_gpt,在终端里直接向大模型提问的命令行助手,,★ 12k,GitHub API 已核实
+469,GitHub 开源项目,大模型运行与推理,大模型运行与推理,skypilot-org/skypilot,https://github.com/skypilot-org/skypilot,跨云、跨集群统一调度 GPU 算力的平台,,★ 11k,GitHub API 已核实
+470,GitHub 开源项目,大模型运行与推理,大模型运行与推理,sigoden/aichat,https://github.com/sigoden/aichat,一体化 LLM 命令行：聊天、RAG、Shell 命令与智能体,,★ 10k,GitHub API 已核实
+471,GitHub 开源项目,大模型运行与推理,大模型运行与推理,OpenRLHF/OpenRLHF,https://github.com/OpenRLHF/OpenRLHF,基于 Ray 的高性能 RLHF 与智能体强化学习框架,,★ 10k,GitHub API 已核实
+472,GitHub 开源项目,大模型运行与推理,大模型运行与推理,ai-dynamo/dynamo,https://github.com/ai-dynamo/dynamo,英伟达的数据中心级分布式推理服务框架,,★ 8k,GitHub API 已核实
+473,GitHub 开源项目,大模型运行与推理,大模型运行与推理,deepseek-ai/open-infra-index,https://github.com/deepseek-ai/open-infra-index,DeepSeek 开源的 AI 基础设施工具与技术解读合集（Open Infra Index）,,★ 8k,GitHub API 已核实
+474,GitHub 开源项目,大模型运行与推理,大模型运行与推理,kvcache-ai/Mooncake,https://github.com/kvcache-ai/Mooncake,月之暗面开源的以 KV 缓存为中心的推理架构,,★ 7k,GitHub API 已核实
+475,GitHub 开源项目,智能体框架与产品,智能体框架与产品,openclaw/openclaw,https://github.com/openclaw/openclaw,2026 年爆火的个人 AI 智能体：在你的设备上“真的把事办了”,,★ 396k,GitHub API 已核实
+476,GitHub 开源项目,智能体框架与产品,智能体框架与产品,obra/superpowers,https://github.com/obra/superpowers,让编程智能体遵循规范开发流程的技能框架与方法论,,★ 343k,GitHub API 已核实
+477,GitHub 开源项目,智能体框架与产品,智能体框架与产品,deepseek-ai/deepseek-harness,https://github.com/deepseek-ai/deepseek-harness,深度求索开源的智能体框架：“万物皆插件”,,★ 300k,GitHub API 已核实
+478,GitHub 开源项目,智能体框架与产品,智能体框架与产品,NousResearch/hermes-agent,https://github.com/NousResearch/hermes-agent,Nous Research 的开源个人智能体，会随使用不断成长,,★ 276k,GitHub API 已核实
+479,GitHub 开源项目,智能体框架与产品,智能体框架与产品,Significant-Gravitas/AutoGPT,https://github.com/Significant-Gravitas/AutoGPT,让大模型自主拆解并执行任务的先驱项目,,★ 188k,GitHub API 已核实
+480,GitHub 开源项目,智能体框架与产品,智能体框架与产品,anthropics/claude-code,https://github.com/anthropics/claude-code,Anthropic 官方的终端编程智能体,,★ 160k,GitHub API 已核实
+481,GitHub 开源项目,智能体框架与产品,智能体框架与产品,langflow-ai/langflow,https://github.com/langflow-ai/langflow,可视化拖拽搭建智能体与工作流的开源平台,,★ 157k,GitHub API 已核实
+482,GitHub 开源项目,智能体框架与产品,智能体框架与产品,paperclipai/paperclip,https://github.com/paperclipai/paperclip,在一个应用里管理工作中所有智能体的开源工具,,★ 124k,GitHub API 已核实
+483,GitHub 开源项目,智能体框架与产品,智能体框架与产品,Panniantong/Agent-Reach,https://github.com/Panniantong/Agent-Reach,让 AI 智能体能“看见”整个互联网：读取与搜索各大平台,,★ 123k,GitHub API 已核实
+484,GitHub 开源项目,智能体框架与产品,智能体框架与产品,google-gemini/gemini-cli,https://github.com/google-gemini/gemini-cli,把 Gemini 带进终端的开源命令行智能体,,★ 110k,GitHub API 已核实
+485,GitHub 开源项目,智能体框架与产品,智能体框架与产品,hugohe3/ppt-master,https://github.com/hugohe3/ppt-master,AI 把文档或主题变成原生可编辑的 PowerPoint,,★ 86k,GitHub API 已核实
+486,GitHub 开源项目,智能体框架与产品,智能体框架与产品,bytedance/deer-flow,https://github.com/bytedance/deer-flow,字节开源的长程任务超级智能体，能研究、编码与创作,,★ 86k,GitHub API 已核实
+487,GitHub 开源项目,智能体框架与产品,智能体框架与产品,microsoft/ai-agents-for-beginners,https://github.com/microsoft/ai-agents-for-beginners,微软出品：18 课入门 AI 智能体开发,,★ 84k,GitHub API 已核实
+488,GitHub 开源项目,智能体框架与产品,智能体框架与产品,FoundationAgents/MetaGPT,https://github.com/FoundationAgents/MetaGPT,多智能体框架：像软件公司一样分工写代码,,★ 71k,GitHub API 已核实
+489,GitHub 开源项目,智能体框架与产品,智能体框架与产品,crewAIInc/crewAI,https://github.com/crewAIInc/crewAI,用角色分工的“AI 员工团队”协作完成任务的框架,,★ 62k,GitHub API 已核实
+490,GitHub 开源项目,智能体框架与产品,智能体框架与产品,aaif-goose/goose,https://github.com/aaif-goose/goose,可扩展的开源智能体，能安装、执行、编写任何任务,,★ 58k,GitHub API 已核实
+491,GitHub 开源项目,智能体框架与产品,智能体框架与产品,danielmiessler/Fabric,https://github.com/danielmiessler/Fabric,用“模式”增强人类能力的开源 AI 框架,,★ 45k,GitHub API 已核实
+492,GitHub 开源项目,智能体框架与产品,智能体框架与产品,agno-agi/agno,https://github.com/agno-agi/agno,原 Phidata：高速构建多模态智能体的框架,,★ 43k,GitHub API 已核实
+493,GitHub 开源项目,智能体框架与产品,智能体框架与产品,666ghj/BettaFish,https://github.com/666ghj/BettaFish,微舆：人人可用的多智能体舆情分析助手,,★ 42k,GitHub API 已核实
+494,GitHub 开源项目,智能体框架与产品,智能体框架与产品,agentscope-ai/agentscope,https://github.com/agentscope-ai/agentscope,阿里开源的多智能体框架，可观测、可信任,,★ 38k,GitHub API 已核实
+495,GitHub 开源项目,智能体框架与产品,智能体框架与产品,Pythagora-io/gpt-pilot,https://github.com/Pythagora-io/gpt-pilot,最早的“AI 开发者”之一：从需求到代码自主开发,,★ 33k,GitHub API 已核实
+496,GitHub 开源项目,智能体框架与产品,智能体框架与产品,openai/openai-agents-python,https://github.com/openai/openai-agents-python,OpenAI 官方的轻量多智能体工作流框架,,★ 31k,GitHub API 已核实
+497,GitHub 开源项目,智能体框架与产品,智能体框架与产品,mastra-ai/mastra,https://github.com/mastra-ai/mastra,TypeScript 的 AI 应用与智能体框架,,★ 30k,GitHub API 已核实
+498,GitHub 开源项目,智能体框架与产品,智能体框架与产品,1Panel-dev/MaxKB,https://github.com/1Panel-dev/MaxKB,基于大模型的企业级知识库问答系统,,★ 23k,GitHub API 已核实
+499,GitHub 开源项目,智能体框架与产品,智能体框架与产品,pydantic/pydantic-ai,https://github.com/pydantic/pydantic-ai,Pydantic 出品的智能体框架,,★ 21k,GitHub API 已核实
+500,GitHub 开源项目,智能体框架与产品,智能体框架与产品,coze-dev/coze-studio,https://github.com/coze-dev/coze-studio,扣子开源版：可视化 AI 智能体开发平台,,★ 21k,GitHub API 已核实
+501,GitHub 开源项目,智能体框架与产品,智能体框架与产品,agent0ai/agent-zero,https://github.com/agent0ai/agent-zero,会自我学习、可扩展的个人智能体框架,,★ 20k,GitHub API 已核实
+502,GitHub 开源项目,智能体框架与产品,智能体框架与产品,elizaOS/eliza,https://github.com/elizaOS/eliza,开源的智能体操作系统,,★ 20k,GitHub API 已核实
+503,GitHub 开源项目,智能体框架与产品,智能体框架与产品,pipecat-ai/pipecat,https://github.com/pipecat-ai/pipecat,开源的语音智能体框架（实时对话与多模态）,,★ 18k,GitHub API 已核实
+504,GitHub 开源项目,智能体框架与产品,智能体框架与产品,camel-ai/camel,https://github.com/camel-ai/camel,CAMEL：首个多智能体框架，现为 OWL,,★ 18k,GitHub API 已核实
+505,GitHub 开源项目,智能体框架与产品,智能体框架与产品,microsoft/RD-Agent,https://github.com/microsoft/RD-Agent,微软：让智能体自主做研发（量化与数据挖掘）,,★ 15k,GitHub API 已核实
+506,GitHub 开源项目,智能体框架与产品,智能体框架与产品,cloudwego/eino,https://github.com/cloudwego/eino,字节开源的 Go 语言大模型应用开发框架,,★ 13k,GitHub API 已核实
+507,GitHub 开源项目,智能体框架与产品,智能体框架与产品,simular-ai/Agent-S,https://github.com/simular-ai/Agent-S,开源的电脑操作智能体,,★ 13k,GitHub API 已核实
+508,GitHub 开源项目,智能体框架与产品,智能体框架与产品,ShishirPatil/gorilla,https://github.com/ShishirPatil/gorilla,伯克利出品：训练与评测大模型调用函数与工具的能力,,★ 13k,GitHub API 已核实
+509,GitHub 开源项目,智能体框架与产品,智能体框架与产品,dataelement/bisheng,https://github.com/dataelement/bisheng,毕昇：面向企业的开源智能体开发与运营平台,,★ 12k,GitHub API 已核实
+510,GitHub 开源项目,智能体框架与产品,智能体框架与产品,baptisteArno/typebot.io,https://github.com/baptisteArno/typebot.io,Typebot：可自托管的对话机器人搭建工具,,★ 10k,GitHub API 已核实
+511,GitHub 开源项目,智能体框架与产品,智能体框架与产品,microsoft/UFO,https://github.com/microsoft/UFO,让大模型像人一样操作 Windows 应用的智能体框架,,★ 10k,GitHub API 已核实
+512,GitHub 开源项目,智能体框架与产品,智能体框架与产品,microsoft/magentic-ui,https://github.com/microsoft/magentic-ui,微软的实验性网页与本地文件智能体,,★ 10k,GitHub API 已核实
+513,GitHub 开源项目,智能体框架与产品,智能体框架与产品,algorithmicsuperintelligence/openevolve,https://github.com/algorithmicsuperintelligence/openevolve,AlphaEvolve 的开源实现：进化式编程智能体,,★ 8k,GitHub API 已核实
+514,GitHub 开源项目,智能体框架与产品,智能体框架与产品,MineDojo/Voyager,https://github.com/MineDojo/Voyager,Voyager：在 Minecraft 里自主探索的 LLM 智能体,,★ 7k,GitHub API 已核实
+515,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,browser-use/browser-use,https://github.com/browser-use/browser-use,为 AI 智能体打造的浏览器自动化基础设施,,★ 124k,GitHub API 已核实
+516,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,D4Vinci/Scrapling,https://github.com/D4Vinci/Scrapling,自愈式的高性能网页抓取框架,,★ 110k,GitHub API 已核实
+517,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,unclecode/crawl4ai,https://github.com/unclecode/crawl4ai,面向 AI 智能体的开源网页抓取与提取,,★ 89k,GitHub API 已核实
+518,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,microsoft/playwright-mcp,https://github.com/microsoft/playwright-mcp,微软官方：让智能体通过 Playwright 操控浏览器,,★ 41k,GitHub API 已核实
+519,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,trycua/cua,https://github.com/trycua/cua,开源的电脑操作智能体基础设施（跨系统沙箱与驱动）,,★ 37k,GitHub API 已核实
+520,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,jackwener/OpenCLI,https://github.com/jackwener/OpenCLI,把任意网站变成命令行，让智能体操控已登录的浏览器,,★ 33k,GitHub API 已核实
+521,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,ScrapeGraphAI/Scrapegraph-ai,https://github.com/ScrapeGraphAI/Scrapegraph-ai,用自然语言描述需求的 AI 爬虫,,★ 33k,GitHub API 已核实
+522,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,Skyvern-AI/skyvern,https://github.com/Skyvern-AI/skyvern,用大模型自动完成浏览器端的工作流,,★ 23k,GitHub API 已核实
+523,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,screenpipe/screenpipe,https://github.com/screenpipe/screenpipe,持续录制屏幕，让 AI 找出值得自动化的工作,,★ 22k,GitHub API 已核实
+524,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,browseros-ai/BrowserOS,https://github.com/browseros-ai/BrowserOS,为智能体打造的浏览器,,★ 14k,GitHub API 已核实
+525,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,CursorTouch/Windows-MCP,https://github.com/CursorTouch/Windows-MCP,让智能体操作 Windows 桌面的 MCP 服务器,,★ 13k,GitHub API 已核实
+526,GitHub 开源项目,浏览器与电脑操作智能体,浏览器与电脑操作智能体,TencentQQGYLab/AppAgent,https://github.com/TencentQQGYLab/AppAgent,腾讯：让多模态智能体像人一样使用手机 App,,★ 6k,GitHub API 已核实
+527,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,Graphify-Labs/graphify,https://github.com/Graphify-Labs/graphify,把代码库、文档、SQL 结构变成可查询的知识图谱,,★ 165k,GitHub API 已核实
+528,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,farion1231/cc-switch,https://github.com/farion1231/cc-switch,管理 Claude Code、Codex 等编程智能体的跨平台切换器,,★ 164k,GitHub API 已核实
+529,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,JuliusBrussee/caveman,https://github.com/JuliusBrussee/caveman,“少说话多做事”：让编程智能体省 token 的技能与代理,,★ 128k,GitHub API 已核实
+530,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,punkpeye/awesome-mcp-servers,https://github.com/punkpeye/awesome-mcp-servers,MCP 服务器大全,,★ 99k,GitHub API 已核实
+531,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,modelcontextprotocol/servers,https://github.com/modelcontextprotocol/servers,MCP 官方参考服务器合集,,★ 93k,GitHub API 已核实
+532,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,rtk-ai/rtk,https://github.com/rtk-ai/rtk,命令行代理层，削减 60-90% 的常见开发命令 token 消耗,,★ 91k,GitHub API 已核实
+533,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,headroomlabs-ai/headroom,https://github.com/headroomlabs-ai/headroom,在工具输出进入大模型前先压缩，显著节省 token,,★ 82k,GitHub API 已核实
+534,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,hindsightai/hindsight,https://github.com/hindsightai/hindsight,会学习成长的智能体记忆系统,,★ 76k,GitHub API 已核实
+535,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,upstash/context7,https://github.com/upstash/context7,为 AI 编程智能体提供最新文档的 MCP 服务,,★ 66k,GitHub API 已核实
+536,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,ChromeDevTools/chrome-devtools-mcp,https://github.com/ChromeDevTools/chrome-devtools-mcp,让编程智能体操控 Chrome DevTools,,★ 64k,GitHub API 已核实
+537,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,MemPalace/mempalace,https://github.com/MemPalace/mempalace,基准测试领先的开放式 AI 记忆系统,,★ 61k,GitHub API 已核实
+538,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,anthropics/claude-plugins-official,https://github.com/anthropics/claude-plugins-official,Anthropic 官方维护的 Claude Code 插件目录,,★ 50k,GitHub API 已核实
+539,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,DeusData/codebase-memory-mcp,https://github.com/DeusData/codebase-memory-mcp,本地代码智能：连接代码、文档与基础设施,,★ 50k,GitHub API 已核实
+540,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,ahujasid/mcp-for-blender,https://github.com/ahujasid/mcp-for-blender,用大模型操控 Blender 做 3D 的社区插件,,★ 41k,GitHub API 已核实
+541,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,github/github-mcp-server,https://github.com/github/github-mcp-server,GitHub 官方 MCP 服务器,,★ 35k,GitHub API 已核实
+542,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,oraios/serena,https://github.com/oraios/serena,为编程提供语义检索与编辑能力的 MCP 工具包,,★ 32k,GitHub API 已核实
+543,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,GLips/Figma-Context-MCP,https://github.com/GLips/Figma-Context-MCP,把 Figma 设计稿布局信息喂给编程智能体,,★ 16k,GitHub API 已核实
+544,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,wonderwhy-er/DesktopCommanderMCP,https://github.com/wonderwhy-er/DesktopCommanderMCP,让 Claude 掌控终端与文件系统的 MCP 服务器,,★ 10k,GitHub API 已核实
+545,GitHub 开源项目,MCP 与智能体工具链,MCP 与智能体工具链,idosal/git-mcp,https://github.com/idosal/git-mcp,把任意 GitHub 仓库变成对智能体友好的文档站,,★ 8k,GitHub API 已核实
+546,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,f/prompts.chat,https://github.com/f/prompts.chat,原 Awesome ChatGPT Prompts：最大的提示词分享社区,,★ 181k,GitHub API 已核实
+547,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,langchain-ai/langchain,https://github.com/langchain-ai/langchain,最流行的 LLM 应用开发框架与智能体工程平台,,★ 151k,GitHub API 已核实
+548,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,dair-ai/Prompt-Engineering-Guide,https://github.com/dair-ai/Prompt-Engineering-Guide,提示词工程指南：教程、论文与笔记本,,★ 81k,GitHub API 已核实
+549,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,BerriAI/litellm,https://github.com/BerriAI/litellm,用统一接口调用 100 多家大模型 API 的网关,,★ 66k,GitHub API 已核实
+550,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,QuantumNous/new-api,https://github.com/QuantumNous/new-api,开源 AI 网关：自托管的大模型统一接入,,★ 54k,GitHub API 已核实
+551,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,run-llama/llama_index,https://github.com/run-llama/llama_index,LlamaIndex：面向 LLM 的数据接入与文档处理框架,,★ 53k,GitHub API 已核实
+552,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,langchain-ai/langgraph,https://github.com/langchain-ai/langgraph,用图结构构建有状态、可控智能体的框架,,★ 46k,GitHub API 已核实
+553,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,songquanpeng/one-api,https://github.com/songquanpeng/one-api,国产开源 LLM API 管理与分发系统,,★ 37k,GitHub API 已核实
+554,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,openai/openai-python,https://github.com/openai/openai-python,OpenAI 官方 Python SDK,,★ 32k,GitHub API 已核实
+555,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,langchain-ai/deepagents,https://github.com/langchain-ai/deepagents,LangChain 出品：自带文件系统与子智能体的智能体框架,,★ 32k,GitHub API 已核实
+556,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,microsoft/semantic-kernel,https://github.com/microsoft/semantic-kernel,微软出品：把大模型能力集成进应用的 SDK,,★ 28k,GitHub API 已核实
+557,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,vercel/ai,https://github.com/vercel/ai,Vercel 的 TypeScript AI SDK，前端集成大模型的首选,,★ 28k,GitHub API 已核实
+558,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,humanlayer/12-factor-agents,https://github.com/humanlayer/12-factor-agents,构建可靠 LLM 软件的 12 条原则,,★ 27k,GitHub API 已核实
+559,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,dottxt-ai/outlines,https://github.com/dottxt-ai/outlines,保证大模型输出符合结构化格式的库,,★ 16k,GitHub API 已核实
+560,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,567-labs/instructor,https://github.com/567-labs/instructor,让大模型稳定输出结构化数据的 Python 库,,★ 14k,GitHub API 已核实
+561,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,langchain4j/langchain4j,https://github.com/langchain4j/langchain4j,LangChain 的 Java 实现,,★ 13k,GitHub API 已核实
+562,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,microsoft/promptflow,https://github.com/microsoft/promptflow,微软的 LLM 应用开发、测试与部署工具,,★ 11k,GitHub API 已核实
+563,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,tmc/langchaingo,https://github.com/tmc/langchaingo,LangChain 的 Go 实现,,★ 9k,GitHub API 已核实
+564,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,spring-projects/spring-ai,https://github.com/spring-projects/spring-ai,Java 与 Spring 生态的 AI 工程框架,,★ 9k,GitHub API 已核实
+565,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,BoundaryML/baml,https://github.com/BoundaryML/baml,为智能体设计的编程语言,,★ 9k,GitHub API 已核实
+566,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,0xPlaygrounds/rig,https://github.com/0xPlaygrounds/rig,用 Rust 构建可扩展 LLM 应用的框架,,★ 9k,GitHub API 已核实
+567,GitHub 开源项目,开发框架与 SDK,开发框架与 SDK,NirDiamant/Prompt_Engineering,https://github.com/NirDiamant/Prompt_Engineering,22 种提示词技术的实战笔记本教程,,★ 7k,GitHub API 已核实
+568,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,microsoft/markitdown,https://github.com/microsoft/markitdown,微软出品：把各类文件与 Office 文档转成 Markdown,,★ 204k,GitHub API 已核实
+569,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,infiniflow/ragflow,https://github.com/infiniflow/ragflow,RAGFlow：基于深度文档理解的开源 RAG 引擎,,★ 95k,GitHub API 已核实
+570,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,docling-project/docling,https://github.com/docling-project/docling,IBM 开源的文档解析与结构化工具,,★ 72k,GitHub API 已核实
+571,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,mem0ai/mem0,https://github.com/mem0ai/mem0,智能体的记忆层：开箱即用的记忆基础设施,,★ 71k,GitHub API 已核实
+572,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,meilisearch/meilisearch,https://github.com/meilisearch/meilisearch,轻快易用的开源搜索引擎（混合搜索）,,★ 60k,GitHub API 已核实
+573,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,milvus-io/milvus,https://github.com/milvus-io/milvus,高性能、云原生的开源向量数据库,,★ 46k,GitHub API 已核实
+574,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,volcengine/OpenViking,https://github.com/volcengine/OpenViking,火山引擎开源：面向智能体的自进化上下文数据库,,★ 44k,GitHub API 已核实
+575,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,facebookresearch/faiss,https://github.com/facebookresearch/faiss,Meta 的高性能向量相似度搜索库,,★ 42k,GitHub API 已核实
+576,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,VectifyAI/PageIndex,https://github.com/VectifyAI/PageIndex,不依赖向量、基于推理的文档索引 RAG,,★ 41k,GitHub API 已核实
+577,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,HKUDS/LightRAG,https://github.com/HKUDS/LightRAG,简单快速的轻量级图 RAG,,★ 41k,GitHub API 已核实
+578,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,Tencent/WeKnora,https://github.com/Tencent/WeKnora,腾讯开源的企业级大模型知识库平台,,★ 40k,GitHub API 已核实
+579,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,chatchat-space/Langchain-Chatchat,https://github.com/chatchat-space/Langchain-Chatchat,原 Langchain-ChatGLM：基于本地知识的问答库,,★ 38k,GitHub API 已核实
+580,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,microsoft/graphrag,https://github.com/microsoft/graphrag,微软的图结构 RAG 系统,,★ 37k,GitHub API 已核实
+581,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,qdrant/qdrant,https://github.com/qdrant/qdrant,Rust 编写的高性能向量数据库,,★ 36k,GitHub API 已核实
+582,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,topoteretes/cognee,https://github.com/topoteretes/cognee,开源的智能体记忆与知识图谱引擎,,★ 34k,GitHub API 已核实
+583,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,getzep/graphiti,https://github.com/getzep/graphiti,为智能体构建实时知识图谱,,★ 33k,GitHub API 已核实
+584,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,stanford-oval/storm,https://github.com/stanford-oval/storm,斯坦福出品：多智能体协作写出带引用的百科式长文,,★ 32k,GitHub API 已核实
+585,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,NirDiamant/RAG_Techniques,https://github.com/NirDiamant/RAG_Techniques,RAG 高级技术全景示例集,,★ 30k,GitHub API 已核实
+586,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,chroma-core/chroma,https://github.com/chroma-core/chroma,开发者友好的 AI 向量数据库,,★ 29k,GitHub API 已核实
+587,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,typesense/typesense,https://github.com/typesense/typesense,即装即用的开源搜索引擎（向量加关键词）,,★ 27k,GitHub API 已核实
+588,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,Cinnamon/kotaemon,https://github.com/Cinnamon/kotaemon,开源的文档对话工具，界面优雅,,★ 25k,GitHub API 已核实
+589,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,HKUDS/RAG-Anything,https://github.com/HKUDS/RAG-Anything,全模态 RAG 框架,,★ 25k,GitHub API 已核实
+590,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,letta-ai/letta,https://github.com/letta-ai/letta,Letta（原 MemGPT）：拥有长期记忆的智能体,,★ 25k,GitHub API 已核实
+591,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,pgvector/pgvector,https://github.com/pgvector/pgvector,PostgreSQL 的向量检索扩展,,★ 24k,GitHub API 已核实
+592,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,eosphoros-ai/DB-GPT,https://github.com/eosphoros-ai/DB-GPT,数据领域的智能体框架（ChatDB）,,★ 20k,GitHub API 已核实
+593,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,Canner/WrenAI,https://github.com/Canner/WrenAI,用自然语言问数据库的 Text-to-SQL 智能体,,★ 18k,GitHub API 已核实
+594,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,arc53/DocsGPT,https://github.com/arc53/DocsGPT,可私有化部署的文档问答与智能体平台,,★ 18k,GitHub API 已核实
+595,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,weaviate/weaviate,https://github.com/weaviate/weaviate,开源向量数据库，同时存储对象与向量,,★ 17k,GitHub API 已核实
+596,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,Unstructured-IO/unstructured,https://github.com/Unstructured-IO/unstructured,文档 ETL：把非结构化文档转成结构化数据,,★ 16k,GitHub API 已核实
+597,GitHub 开源项目,RAG、知识库与检索,RAG、知识库与检索,StarTrail-org/LEANN,https://github.com/StarTrail-org/LEANN,在一切数据上做 RAG，存储占用极低,,★ 13k,GitHub API 已核实
+598,GitHub 开源项目,图像生成与创作,图像生成与创作,AUTOMATIC1111/stable-diffusion-webui,https://github.com/AUTOMATIC1111/stable-diffusion-webui,Stable Diffusion WebUI：让 AI 绘画走向大众的功臣,,★ 165k,GitHub API 已核实
+599,GitHub 开源项目,图像生成与创作,图像生成与创作,Comfy-Org/ComfyUI,https://github.com/Comfy-Org/ComfyUI,节点式工作流：最强大的模块化扩散模型界面,,★ 153k,GitHub API 已核实
+600,GitHub 开源项目,图像生成与创作,图像生成与创作,nexu-io/open-design,https://github.com/nexu-io/open-design,开源的协作式 AI 设计智能体工作区,,★ 113k,GitHub API 已核实
+601,GitHub 开源项目,图像生成与创作,图像生成与创作,upscayl/upscayl,https://github.com/upscayl/upscayl,免费开源的 AI 图像放大桌面应用,,★ 54k,GitHub API 已核实
+602,GitHub 开源项目,图像生成与创作,图像生成与创作,xinntao/Real-ESRGAN,https://github.com/xinntao/Real-ESRGAN,实用的图像与视频超分辨率修复算法,,★ 38k,GitHub API 已核实
+603,GitHub 开源项目,图像生成与创作,图像生成与创作,TencentARC/GFPGAN,https://github.com/TencentARC/GFPGAN,真实场景下人脸修复的经典之作,,★ 37k,GitHub API 已核实
+604,GitHub 开源项目,图像生成与创作,图像生成与创作,XingangPan/DragGAN,https://github.com/XingangPan/DragGAN,DragGAN：拖一拖就能编辑图片的生成模型,,★ 35k,GitHub API 已核实
+605,GitHub 开源项目,图像生成与创作,图像生成与创作,huggingface/diffusers,https://github.com/huggingface/diffusers,HF 官方：图像、视频、音频扩散模型的首选库,,★ 35k,GitHub API 已核实
+606,GitHub 开源项目,图像生成与创作,图像生成与创作,lllyasviel/ControlNet,https://github.com/lllyasviel/ControlNet,给扩散模型加上空间控制的里程碑工作,,★ 34k,GitHub API 已核实
+607,GitHub 开源项目,图像生成与创作,图像生成与创作,invoke-ai/InvokeAI,https://github.com/invoke-ai/InvokeAI,专业级的图像生成创意引擎（含画布与工作流）,,★ 29k,GitHub API 已核实
+608,GitHub 开源项目,图像生成与创作,图像生成与创作,danielgatis/rembg,https://github.com/danielgatis/rembg,好用的开源去背景工具,,★ 26k,GitHub API 已核实
+609,GitHub 开源项目,图像生成与创作,图像生成与创作,junyanz/pytorch-CycleGAN-and-pix2pix,https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix,图像风格迁移的经典教程实现,,★ 25k,GitHub API 已核实
+610,GitHub 开源项目,图像生成与创作,图像生成与创作,IDEA-Research/Grounded-Segment-Anything,https://github.com/IDEA-Research/Grounded-Segment-Anything,Grounded SAM：检测、分割、生成的组合拳,,★ 17k,GitHub API 已核实
+611,GitHub 开源项目,图像生成与创作,图像生成与创作,modelscope/DiffSynth-Studio,https://github.com/modelscope/DiffSynth-Studio,魔搭 DiffSynth：扩散模型创作工作室,,★ 13k,GitHub API 已核实
+612,GitHub 开源项目,图像生成与创作,图像生成与创作,lllyasviel/stable-diffusion-webui-forge,https://github.com/lllyasviel/stable-diffusion-webui-forge,WebUI Forge：更省显存、更快的 SD WebUI 分支,,★ 13k,GitHub API 已核实
+613,GitHub 开源项目,图像生成与创作,图像生成与创作,bmaltais/kohya_ss,https://github.com/bmaltais/kohya_ss,kohya 微调工具的图形界面,,★ 12k,GitHub API 已核实
+614,GitHub 开源项目,图像生成与创作,图像生成与创作,instantX-research/InstantID,https://github.com/instantX-research/InstantID,一张照片即可保持身份的零样本人像生成,,★ 11k,GitHub API 已核实
+615,GitHub 开源项目,图像生成与创作,图像生成与创作,Acly/krita-ai-diffusion,https://github.com/Acly/krita-ai-diffusion,在 Krita 里用 AI 生成、扩图与重绘,,★ 11k,GitHub API 已核实
+616,GitHub 开源项目,图像生成与创作,图像生成与创作,lucidrains/denoising-diffusion-pytorch,https://github.com/lucidrains/denoising-diffusion-pytorch,扩散模型的最小 PyTorch 实现,,★ 10k,GitHub API 已核实
+617,GitHub 开源项目,图像生成与创作,图像生成与创作,NVlabs/Sana,https://github.com/NVlabs/Sana,英伟达的高效生成模型与全栈训练推理引擎,,★ 10k,GitHub API 已核实
+618,GitHub 开源项目,图像生成与创作,图像生成与创作,QwenLM/Qwen-Image,https://github.com/QwenLM/Qwen-Image,阿里 Qwen-Image：擅长中文文字渲染的图像生成模型,,★ 8k,GitHub API 已核实
+619,GitHub 开源项目,图像生成与创作,图像生成与创作,leejet/stable-diffusion.cpp,https://github.com/leejet/stable-diffusion.cpp,纯 C/C++ 的扩散模型推理，低显存也能跑,,★ 8k,GitHub API 已核实
+620,GitHub 开源项目,图像生成与创作,图像生成与创作,civitai/civitai,https://github.com/civitai/civitai,Civitai：全球最大的 AI 绘画模型分享社区,,★ 7k,GitHub API 已核实
+621,GitHub 开源项目,图像生成与创作,图像生成与创作,Akegarasu/lora-scripts,https://github.com/Akegarasu/lora-scripts,SD 训练器：LoRA 与 DreamBooth 训练脚本和界面,,★ 6k,GitHub API 已核实
+622,GitHub 开源项目,图像生成与创作,图像生成与创作,lxfater/inpaint-web,https://github.com/lxfater/inpaint-web,纯网页端的 AI 修图（消除笔）与图片放大,,★ 6k,GitHub API 已核实
+623,GitHub 开源项目,图像生成与创作,图像生成与创作,Fanghua-Yu/SUPIR,https://github.com/Fanghua-Yu/SUPIR,照片级真实感的图像修复与放大,,★ 5k,GitHub API 已核实
+624,GitHub 开源项目,图像生成与创作,图像生成与创作,Tencent-Hunyuan/HunyuanDiT,https://github.com/Tencent-Hunyuan/HunyuanDiT,腾讯混元文生图大模型（DiT 架构）,,★ 4k,GitHub API 已核实
+625,GitHub 开源项目,图像生成与创作,图像生成与创作,TencentARC/T2I-Adapter,https://github.com/TencentARC/T2I-Adapter,腾讯：用草图、深度图等精准控制文生图,,★ 3k,GitHub API 已核实
+626,GitHub 开源项目,视频生成与创作,视频生成与创作,harry0703/MoneyPrinterTurbo,https://github.com/harry0703/MoneyPrinterTurbo,一键用 AI 生成高清短视频的开源工具,,★ 150k,GitHub API 已核实
+627,GitHub 开源项目,视频生成与创作,视频生成与创作,heygen-com/hyperframes,https://github.com/heygen-com/hyperframes,HeyGen 开源的 AI 视频编辑器,,★ 114k,GitHub API 已核实
+628,GitHub 开源项目,视频生成与创作,视频生成与创作,OpenMontageInc/OpenMontage,https://github.com/OpenMontageInc/OpenMontage,用 AI 智能体创建与剪辑视频,,★ 91k,GitHub API 已核实
+629,GitHub 开源项目,视频生成与创作,视频生成与创作,jub0t/Concat,https://github.com/jub0t/Concat,开源的 CapCut 替代品（带 MCP）,,★ 29k,GitHub API 已核实
+630,GitHub 开源项目,视频生成与创作,视频生成与创作,HBAI-Ltd/Toonflow-app,https://github.com/HBAI-Ltd/Toonflow-app,短剧、漫剧制作工具 Toonflow,,★ 25k,GitHub API 已核实
+631,GitHub 开源项目,视频生成与创作,视频生成与创作,Wan-Video/Wan2.2,https://github.com/Wan-Video/Wan2.2,阿里万相视频生成模型官方仓库,,★ 20k,GitHub API 已核实
+632,GitHub 开源项目,视频生成与创作,视频生成与创作,KlingAIResearch/LivePortrait,https://github.com/KlingAIResearch/LivePortrait,快手可图：让静态肖像“动起来”,,★ 19k,GitHub API 已核实
+633,GitHub 开源项目,视频生成与创作,视频生成与创作,duixcom/Duix-Avatar,https://github.com/duixcom/Duix-Avatar,开源的离线数字人工具包,,★ 16k,GitHub API 已核实
+634,GitHub 开源项目,视频生成与创作,视频生成与创作,waooAI/waoowaoo,https://github.com/waooAI/waoowaoo,工业级全流程 AI 影视生产平台,,★ 15k,GitHub API 已核实
+635,GitHub 开源项目,视频生成与创作,视频生成与创作,HKUDS/ViMax,https://github.com/HKUDS/ViMax,智能体视频生成：导演、编剧、制片与生成一体,,★ 13k,GitHub API 已核实
+636,GitHub 开源项目,视频生成与创作,视频生成与创作,zai-org/CogVideo,https://github.com/zai-org/CogVideo,智谱 CogVideoX：文本与图像生成视频,,★ 13k,GitHub API 已核实
+637,GitHub 开源项目,视频生成与创作,视频生成与创作,Tencent-Hunyuan/HunyuanVideo,https://github.com/Tencent-Hunyuan/HunyuanVideo,腾讯混元视频生成模型,,★ 12k,GitHub API 已核实
+638,GitHub 开源项目,视频生成与创作,视频生成与创作,guoyww/AnimateDiff,https://github.com/guoyww/AnimateDiff,给 SD 加上时序层，让动画生成成为可能,,★ 12k,GitHub API 已核实
+639,GitHub 开源项目,视频生成与创作,视频生成与创作,Lightricks/LTX-Video,https://github.com/Lightricks/LTX-Video,LTX：可与实时播放媲美的开源视频生成模型,,★ 11k,GitHub API 已核实
+640,GitHub 开源项目,视频生成与创作,视频生成与创作,Lightricks/LTX-2,https://github.com/Lightricks/LTX-2,LTX-2 音视频联合生成模型官方库,,★ 10k,GitHub API 已核实
+641,GitHub 开源项目,视频生成与创作,视频生成与创作,ArcReel/ArcReel,https://github.com/ArcReel/ArcReel,智能体驱动的 AI 视频创作工作台,,★ 7k,GitHub API 已核实
+642,GitHub 开源项目,视频生成与创作,视频生成与创作,FlashML-org/FreeVideo,https://github.com/FlashML-org/FreeVideo,在自己的电脑上用 MiniMax H3 生成视频,,★ 6k,GitHub API 已核实
+643,GitHub 开源项目,视频生成与创作,视频生成与创作,bytedance/LatentSync,https://github.com/bytedance/LatentSync,字节：给 Stable Diffusion 加上唇形同步,,★ 6k,GitHub API 已核实
+644,GitHub 开源项目,视频生成与创作,视频生成与创作,AILab-CVC/VideoCrafter,https://github.com/AILab-CVC/VideoCrafter,腾讯 AI Lab 的高质量视频扩散模型,,★ 5k,GitHub API 已核实
+645,GitHub 开源项目,视频生成与创作,视频生成与创作,SandAI-org/MAGI-1,https://github.com/SandAI-org/MAGI-1,昆仑万维：大规模自回归视频生成,,★ 3k,GitHub API 已核实
+646,GitHub 开源项目,3D 与空间计算,3D 与空间计算,earthtojake/text-to-cad,https://github.com/earthtojake/text-to-cad,用 AI 设计实体产品：文本转 CAD,,★ 29k,GitHub API 已核实
+647,GitHub 开源项目,3D 与空间计算,3D 与空间计算,graphdeco-inria/gaussian-splatting,https://github.com/graphdeco-inria/gaussian-splatting,3D 高斯泼溅：实时辐射场渲染的革命,,★ 24k,GitHub API 已核实
+648,GitHub 开源项目,3D 与空间计算,3D 与空间计算,NVlabs/instant-ngp,https://github.com/NVlabs/instant-ngp,Instant-NGP：闪电般快速的 NeRF,,★ 17k,GitHub API 已核实
+649,GitHub 开源项目,3D 与空间计算,3D 与空间计算,Tencent-Hunyuan/Hunyuan3D-2,https://github.com/Tencent-Hunyuan/Hunyuan3D-2,腾讯混元 3D：高分辨率 3D 资产生成,,★ 16k,GitHub API 已核实
+650,GitHub 开源项目,3D 与空间计算,3D 与空间计算,microsoft/TRELLIS,https://github.com/microsoft/TRELLIS,微软：可扩展、多类型的 3D 生成,,★ 14k,GitHub API 已核实
+651,GitHub 开源项目,3D 与空间计算,3D 与空间计算,colmap/colmap,https://github.com/colmap/colmap,COLMAP：运动恢复结构与多视图立体的标准工具,,★ 13k,GitHub API 已核实
+652,GitHub 开源项目,3D 与空间计算,3D 与空间计算,nerfstudio-project/nerfstudio,https://github.com/nerfstudio-project/nerfstudio,协作友好的 NeRF 工作室,,★ 12k,GitHub API 已核实
+653,GitHub 开源项目,3D 与空间计算,3D 与空间计算,ashawkey/stable-dreamfusion,https://github.com/ashawkey/stable-dreamfusion,文本与图片转 3D（NeRF 加扩散）,,★ 8k,GitHub API 已核实
+654,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,debpalash/VoiceStudio,https://github.com/debpalash/VoiceStudio,完全本地运行的 ElevenLabs 开源替代品,,★ 135k,GitHub API 已核实
+655,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,openai/whisper,https://github.com/openai/whisper,Whisper 官方仓库：多语种语音识别,,★ 115k,GitHub API 已核实
+656,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,bilibili/GPT-SoVITS,https://github.com/bilibili/GPT-SoVITS,B 站开源：1 分钟样本即可训练的少样本语音克隆,,★ 65k,GitHub API 已核实
+657,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,jamiepine/voicebox,https://github.com/jamiepine/voicebox,开源 AI 语音工作室：克隆、听写、创作,,★ 63k,GitHub API 已核实
+658,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,CorentinJ/Real-Time-Voice-Cloning,https://github.com/CorentinJ/Real-Time-Voice-Cloning,5 秒克隆声音并实时生成任意语音,,★ 60k,GitHub API 已核实
+659,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,ggml-org/whisper.cpp,https://github.com/ggml-org/whisper.cpp,Whisper 的 C/C++ 移植版，可在本地设备运行,,★ 56k,GitHub API 已核实
+660,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,coqui-ai/TTS,https://github.com/coqui-ai/TTS,Coqui 的深度学习 TTS 工具包,,★ 46k,GitHub API 已核实
+661,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,OpenBMB/VoxCPM,https://github.com/OpenBMB/VoxCPM,面壁智能：无需 Tokenizer 的多语种 TTS,,★ 44k,GitHub API 已核实
+662,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,2noise/ChatTTS,https://github.com/2noise/ChatTTS,面向日常对话的生成式语音模型,,★ 40k,GitHub API 已核实
+663,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,RVC-Project/Retrieval-based-Voice-Conversion-WebUI,https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI,RVC：10 分钟数据训练声音转换模型,,★ 39k,GitHub API 已核实
+664,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,myshell-ai/OpenVoice,https://github.com/myshell-ai/OpenVoice,MIT 与 MyShell：即时声音克隆,,★ 38k,GitHub API 已核实
+665,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,fishaudio/fish-speech,https://github.com/fishaudio/fish-speech,Fish Audio 的开源顶级 TTS,,★ 34k,GitHub API 已核实
+666,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,Zackriya-Solutions/meetily,https://github.com/Zackriya-Solutions/meetily,隐私优先的本地 AI 会议记录助手,,★ 33k,GitHub API 已核实
+667,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,SYSTRAN/faster-whisper,https://github.com/SYSTRAN/faster-whisper,用 CTranslate2 加速的 Whisper 转录,,★ 27k,GitHub API 已核实
+668,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,m-bain/whisperX,https://github.com/m-bain/whisperX,带词级时间戳与说话人分离的 Whisper,,★ 27k,GitHub API 已核实
+669,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,index-tts/index-tts,https://github.com/index-tts/index-tts,B 站：工业级可控的零样本 TTS,,★ 25k,GitHub API 已核实
+670,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,QwenAudio/CosyVoice,https://github.com/QwenAudio/CosyVoice,阿里通义：多语种大型语音生成模型,,★ 24k,GitHub API 已核实
+671,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,modelscope/FunASR,https://github.com/modelscope/FunASR,魔搭：功能齐全的开源语音识别工具包,,★ 21k,GitHub API 已核实
+672,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,DrewThomasson/ebook2audiobook,https://github.com/DrewThomasson/ebook2audiobook,把电子书转成有声书（50 多种 TTS 引擎）,,★ 20k,GitHub API 已核实
+673,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,jianchang512/pyvideotrans,https://github.com/jianchang512/pyvideotrans,视频翻译配音工具：一字一句翻译并配音,,★ 20k,GitHub API 已核实
+674,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,Huanshere/VideoLingo,https://github.com/Huanshere/VideoLingo,Netflix 级字幕切分、翻译、对齐与配音,,★ 19k,GitHub API 已核实
+675,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,nari-labs/dia,https://github.com/nari-labs/dia,Nari Labs：一次生成超逼真对话语音的 TTS,,★ 19k,GitHub API 已核实
+676,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,k2-fsa/sherpa-onnx,https://github.com/k2-fsa/sherpa-onnx,端到端语音：离线 ASR、TTS 与说话人分离,,★ 16k,GitHub API 已核实
+677,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,WEIFENG2333/VideoCaptioner,https://github.com/WEIFENG2333/VideoCaptioner,卡卡字幕助手：基于 LLM 的字幕生成、校正与翻译,,★ 16k,GitHub API 已核实
+678,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,krillinai/OpenCreator,https://github.com/krillinai/OpenCreator,视频翻译与配音工具，一键让视频出海,,★ 15k,GitHub API 已核实
+679,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,multimodal-art-projection/YuE,https://github.com/multimodal-art-projection/YuE,YuE：港科大开源的歌曲生成模型,,★ 14k,GitHub API 已核实
+680,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,speechbrain/speechbrain,https://github.com/speechbrain/speechbrain,基于 PyTorch 的语音工具包,,★ 12k,GitHub API 已核实
+681,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,moonshine-ai/moonshine,https://github.com/moonshine-ai/moonshine,超低延迟的边缘端语音识别,,★ 11k,GitHub API 已核实
+682,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,QuentinFuxa/WhisperLiveKit,https://github.com/QuentinFuxa/WhisperLiveKit,实时本地语音转写、说话人分离与翻译,,★ 11k,GitHub API 已核实
+683,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,espnet/espnet,https://github.com/espnet/espnet,端到端语音处理工具包,,★ 10k,GitHub API 已核实
+684,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,QwenAudio/SenseVoice,https://github.com/QwenAudio/SenseVoice,高精度多语种语音与情感识别,,★ 10k,GitHub API 已核实
+685,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,voicepaw/so-vits-svc-fork,https://github.com/voicepaw/so-vits-svc-fork,so-vits-svc：歌声转换神器,,★ 9k,GitHub API 已核实
+686,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,netease-youdao/EmotiVoice,https://github.com/netease-youdao/EmotiVoice,网易有道：多音色、可提示控制的 TTS,,★ 8k,GitHub API 已核实
+687,GitHub 开源项目,音频、语音与音乐,音频、语音与音乐,ACE-Music/ACE-Step,https://github.com/ACE-Music/ACE-Step,ACE-Step：开源音乐生成模型,,★ 5k,GitHub API 已核实
+688,GitHub 开源项目,AI 编程,AI 编程,morluto/rea,https://github.com/morluto/rea,逆向工程工具：从应用行为到底层实现皆可逆向,,★ 511k,GitHub API 已核实
+689,GitHub 开源项目,AI 编程,AI 编程,anomalyco/opencode,https://github.com/anomalyco/opencode,终端优先的开源 AI 编程智能体,,★ 236k,GitHub API 已核实
+690,GitHub 开源项目,AI 编程,AI 编程,nextlevelbuilder/ui-ux-pro-max-skill,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,为编程智能体提供专业 UI/UX 设计智能,,★ 172k,GitHub API 已核实
+691,GitHub 开源项目,AI 编程,AI 编程,github/spec-kit,https://github.com/github/spec-kit,GitHub 官方：规范驱动开发（SDD）工具包,,★ 157k,GitHub API 已核实
+692,GitHub 开源项目,AI 编程,AI 编程,garrytan/gstack,https://github.com/garrytan/gstack,让智能体写的代码可信赖：审查、QA 与危险命令防护,,★ 145k,GitHub API 已核实
+693,GitHub 开源项目,AI 编程,AI 编程,openai/codex,https://github.com/openai/codex,OpenAI Codex：终端里的编程智能体,,★ 140k,GitHub API 已核实
+694,GitHub 开源项目,AI 编程,AI 编程,pbakaus/impeccable,https://github.com/pbakaus/impeccable,编程智能体的“设计词汇表”，让 AI 做出更有品位的界面,,★ 131k,GitHub API 已核实
+695,GitHub 开源项目,AI 编程,AI 编程,pingdotgg/t3code,https://github.com/pingdotgg/t3code,用手机或任意电脑遥控 Claude Code 等编程智能体,,★ 112k,GitHub API 已核实
+696,GitHub 开源项目,AI 编程,AI 编程,KnowifyLab/Understand-Anything,https://github.com/KnowifyLab/Understand-Anything,把任意代码变成交互式知识图谱,,★ 97k,GitHub API 已核实
+697,GitHub 开源项目,AI 编程,AI 编程,OpenHands/OpenHands,https://github.com/OpenHands/OpenHands,原 OpenDevin：开源的 AI 软件工程智能体平台,,★ 96k,GitHub API 已核实
+698,GitHub 开源项目,AI 编程,AI 编程,Fission-AI/OpenSpec,https://github.com/Fission-AI/OpenSpec,面向 AI 编程助手的规范驱动开发框架,,★ 77k,GitHub API 已核实
+699,GitHub 开源项目,AI 编程,AI 编程,openinterpreter/openinterpreter,https://github.com/openinterpreter/openinterpreter,Open Interpreter：让大模型在你的电脑上运行代码,,★ 69k,GitHub API 已核实
+700,GitHub 开源项目,AI 编程,AI 编程,alibaba/open-code-review,https://github.com/alibaba/open-code-review,阿里开源的代码审查工具,,★ 61k,GitHub API 已核实
+701,GitHub 开源项目,AI 编程,AI 编程,bmad-code-org/BMAD-METHOD,https://github.com/bmad-code-org/BMAD-METHOD,敏捷驱动的 AI 软件开发方法论,,★ 57k,GitHub API 已核实
+702,GitHub 开源项目,AI 编程,AI 编程,QwenLM/qwen-code,https://github.com/QwenLM/qwen-code,通义千问代码模型的命令行智能体,,★ 31k,GitHub API 已核实
+703,GitHub 开源项目,AI 编程,AI 编程,charmbracelet/crush,https://github.com/charmbracelet/crush,Charm 出品：终端里的魅力编程智能体,,★ 29k,GitHub API 已核实
+704,GitHub 开源项目,AI 编程,AI 编程,BloopAI/vibe-kanban,https://github.com/BloopAI/vibe-kanban,看板式并行管理多个编程智能体,,★ 29k,GitHub API 已核实
+705,GitHub 开源项目,AI 编程,AI 编程,getpaseo/paseo,https://github.com/getpaseo/paseo,从桌面与手机编排多个编程智能体,,★ 28k,GitHub API 已核实
+706,GitHub 开源项目,AI 编程,AI 编程,voideditor/void,https://github.com/voideditor/void,开源的 Cursor 替代编辑器,,★ 28k,GitHub API 已核实
+707,GitHub 开源项目,AI 编程,AI 编程,Kilo-Org/kilocode,https://github.com/Kilo-Org/kilocode,Kilo：开源的智能体工程平台,,★ 28k,GitHub API 已核实
+708,GitHub 开源项目,AI 编程,AI 编程,wandb/openui,https://github.com/wandb/openui,描述你想象的界面，实时渲染成代码,,★ 23k,GitHub API 已核实
+709,GitHub 开源项目,AI 编程,AI 编程,winfunc/opcode,https://github.com/winfunc/opcode,Claude Code 的图形界面与工具包,,★ 22k,GitHub API 已核实
+710,GitHub 开源项目,AI 编程,AI 编程,SWE-agent/SWE-agent,https://github.com/SWE-agent/SWE-agent,让大模型像程序员一样修复 GitHub issue 的智能体,,★ 21k,GitHub API 已核实
+711,GitHub 开源项目,AI 编程,AI 编程,ahmedkhaleel2004/gitdiagram,https://github.com/ahmedkhaleel2004/gitdiagram,一键把 GitHub 代码库变成架构图,,★ 20k,GitHub API 已核实
+712,GitHub 开源项目,AI 编程,AI 编程,lidge-jun/opencodex,https://github.com/lidge-jun/opencodex,通用代理：让 Codex 与 Claude Code 使用任意大模型,,★ 19k,GitHub API 已核实
+713,GitHub 开源项目,AI 编程,AI 编程,The-PR-Agent/pr-agent,https://github.com/The-PR-Agent/pr-agent,开源的 PR 审查机器人,,★ 17k,GitHub API 已核实
+714,GitHub 开源项目,AI 编程,AI 编程,plandex-ai/plandex,https://github.com/plandex-ai/plandex,为大型项目设计的开源 AI 编程智能体,,★ 15k,GitHub API 已核实
+715,GitHub 开源项目,AI 编程,AI 编程,siteboon/claudecodeui,https://github.com/siteboon/claudecodeui,在手机与网页上使用 Claude Code 等 CLI 智能体,,★ 15k,GitHub API 已核实
+716,GitHub 开源项目,AI 编程,AI 编程,SawyerHood/draw-a-ui,https://github.com/SawyerHood/draw-a-ui,画个草图，生成对应网页,,★ 13k,GitHub API 已核实
+717,GitHub 开源项目,训练、框架与模型,训练、框架与模型,tensorflow/tensorflow,https://github.com/tensorflow/tensorflow,TensorFlow：谷歌开源的端到端机器学习平台,,★ 200k,GitHub API 已核实
+718,GitHub 开源项目,训练、框架与模型,训练、框架与模型,huggingface/transformers,https://github.com/huggingface/transformers,Transformers：最主流的机器学习模型定义框架,,★ 170k,GitHub API 已核实
+719,GitHub 开源项目,训练、框架与模型,训练、框架与模型,rasbt/LLMs-from-scratch,https://github.com/rasbt/LLMs-from-scratch,从零用 PyTorch 手写一个类 ChatGPT 大模型,,★ 110k,GitHub API 已核实
+720,GitHub 开源项目,训练、框架与模型,训练、框架与模型,pytorch/pytorch,https://github.com/pytorch/pytorch,PyTorch：最流行的深度学习框架,,★ 106k,GitHub API 已核实
+721,GitHub 开源项目,训练、框架与模型,训练、框架与模型,unslothai/unsloth,https://github.com/unslothai/unsloth,大模型与扩散模型的高速微调库，显存占用低,,★ 85k,GitHub API 已核实
+722,GitHub 开源项目,训练、框架与模型,训练、框架与模型,jingyaogong/minimind,https://github.com/jingyaogong/minimind,两小时从 0 训练出 64M 参数的迷你大模型,,★ 77k,GitHub API 已核实
+723,GitHub 开源项目,训练、框架与模型,训练、框架与模型,hiyouga/LlamaFactory,https://github.com/hiyouga/LlamaFactory,100 多个大模型与多模态模型的高效统一微调,,★ 76k,GitHub API 已核实
+724,GitHub 开源项目,训练、框架与模型,训练、框架与模型,scikit-learn/scikit-learn,https://github.com/scikit-learn/scikit-learn,scikit-learn：最经典的机器学习库,,★ 68k,GitHub API 已核实
+725,GitHub 开源项目,训练、框架与模型,训练、框架与模型,karpathy/nanoGPT,https://github.com/karpathy/nanoGPT,Karpathy 的极简 GPT 训练脚本,,★ 65k,GitHub API 已核实
+726,GitHub 开源项目,训练、框架与模型,训练、框架与模型,keras-team/keras,https://github.com/keras-team/keras,Keras：为人类而非机器设计的深度学习 API,,★ 64k,GitHub API 已核实
+727,GitHub 开源项目,训练、框架与模型,训练、框架与模型,karpathy/nanochat,https://github.com/karpathy/nanochat,Karpathy：从零训练一个聊天模型的全流程,,★ 61k,GitHub API 已核实
+728,GitHub 开源项目,训练、框架与模型,训练、框架与模型,deepspeedai/DeepSpeed,https://github.com/deepspeedai/DeepSpeed,微软：超大规模模型训练的分布式优化库,,★ 43k,GitHub API 已核实
+729,GitHub 开源项目,训练、框架与模型,训练、框架与模型,hpcaitech/ColossalAI,https://github.com/hpcaitech/ColossalAI,潞晨：高效的大模型并行训练系统,,★ 41k,GitHub API 已核实
+730,GitHub 开源项目,训练、框架与模型,训练、框架与模型,jax-ml/jax,https://github.com/jax-ml/jax,JAX：可组合函数变换的高性能数值计算,,★ 36k,GitHub API 已核实
+731,GitHub 开源项目,训练、框架与模型,训练、框架与模型,karpathy/llm.c,https://github.com/karpathy/llm.c,用纯 C/C++ 训练 GPT-2,,★ 31k,GitHub API 已核实
+732,GitHub 开源项目,训练、框架与模型,训练、框架与模型,Lightning-AI/pytorch-lightning,https://github.com/Lightning-AI/pytorch-lightning,PyTorch Lightning：去掉样板代码的训练框架,,★ 31k,GitHub API 已核实
+733,GitHub 开源项目,训练、框架与模型,训练、框架与模型,QwenLM/Qwen3,https://github.com/QwenLM/Qwen3,阿里 Qwen3 系列大模型仓库,,★ 27k,GitHub API 已核实
+734,GitHub 开源项目,训练、框架与模型,训练、框架与模型,Dao-AILab/flash-attention,https://github.com/Dao-AILab/flash-attention,FlashAttention：高效注意力机制的实现,,★ 25k,GitHub API 已核实
+735,GitHub 开源项目,训练、框架与模型,训练、框架与模型,verl-project/verl,https://github.com/verl-project/verl,字节 Seed 的强化学习训练框架,,★ 24k,GitHub API 已核实
+736,GitHub 开源项目,训练、框架与模型,训练、框架与模型,huggingface/datasets,https://github.com/huggingface/datasets,HF 数据集中心：最大的即用型数据集托管平台,,★ 22k,GitHub API 已核实
+737,GitHub 开源项目,训练、框架与模型,训练、框架与模型,microsoft/unilm,https://github.com/microsoft/unilm,微软：跨任务、语言与模态的大规模自监督预训练,,★ 22k,GitHub API 已核实
+738,GitHub 开源项目,训练、框架与模型,训练、框架与模型,openai/gpt-oss,https://github.com/openai/gpt-oss,OpenAI 开放权重推理模型 gpt-oss 官方仓库,,★ 20k,GitHub API 已核实
+739,GitHub 开源项目,训练、框架与模型,训练、框架与模型,karpathy/micrograd,https://github.com/karpathy/micrograd,百行代码写出自动求导引擎,,★ 19k,GitHub API 已核实
+740,GitHub 开源项目,训练、框架与模型,训练、框架与模型,state-spaces/mamba,https://github.com/state-spaces/mamba,Mamba：线性复杂度的状态空间模型,,★ 19k,GitHub API 已核实
+741,GitHub 开源项目,训练、框架与模型,训练、框架与模型,NVIDIA/Megatron-LM,https://github.com/NVIDIA/Megatron-LM,英伟达的大规模分布式预训练框架,,★ 18k,GitHub API 已核实
+742,GitHub 开源项目,训练、框架与模型,训练、框架与模型,modelscope/ms-swift,https://github.com/modelscope/ms-swift,魔搭：支持 1000 多个模型微调与后训练的框架,,★ 16k,GitHub API 已核实
+743,GitHub 开源项目,训练、框架与模型,训练、框架与模型,BlinkDL/RWKV-LM,https://github.com/BlinkDL/RWKV-LM,RWKV：以纯 RNN 挑战 Transformer 的架构,,★ 14k,GitHub API 已核实
+744,GitHub 开源项目,训练、框架与模型,训练、框架与模型,DLR-RM/stable-baselines3,https://github.com/DLR-RM/stable-baselines3,PyTorch 的可靠强化学习算法实现,,★ 14k,GitHub API 已核实
+745,GitHub 开源项目,训练、框架与模型,训练、框架与模型,MoonshotAI/Kimi-K2,https://github.com/MoonshotAI/Kimi-K2,月之暗面开源的 Kimi K2 智能体模型,,★ 11k,GitHub API 已核实
+746,GitHub 开源项目,训练、框架与模型,训练、框架与模型,huggingface/accelerate,https://github.com/huggingface/accelerate,HF Accelerate：多 GPU 与混合精度训练的统一封装,,★ 9k,GitHub API 已核实
+747,GitHub 开源项目,训练、框架与模型,训练、框架与模型,meta-llama/llama-models,https://github.com/meta-llama/llama-models,Meta Llama 大模型官方仓库,,★ 7k,GitHub API 已核实
+748,GitHub 开源项目,训练、框架与模型,训练、框架与模型,datajuicer/data-juicer,https://github.com/datajuicer/data-juicer,阿里：面向大模型的数据处理工具,,★ 7k,GitHub API 已核实
+749,GitHub 开源项目,训练、框架与模型,训练、框架与模型,thu-ml/SageAttention,https://github.com/thu-ml/SageAttention,清华：量化注意力带来数倍推理加速,,★ 4k,GitHub API 已核实
+750,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,PaddlePaddle/PaddleOCR,https://github.com/PaddlePaddle/PaddleOCR,百度：轻量强大的 OCR 与文档结构化工具包,,★ 95k,GitHub API 已核实
+751,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,opencv/opencv,https://github.com/opencv/opencv,OpenCV：开源计算机视觉库,,★ 92k,GitHub API 已核实
+752,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,opendatalab/MinerU,https://github.com/opendatalab/MinerU,上海 AI Lab：把 PDF 精准转成 Markdown 与 JSON,,★ 85k,GitHub API 已核实
+753,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,tesseract-ocr/tesseract,https://github.com/tesseract-ocr/tesseract,Tesseract：经典开源 OCR 引擎,,★ 78k,GitHub API 已核实
+754,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,ultralytics/ultralytics,https://github.com/ultralytics/ultralytics,Ultralytics YOLO：目标检测、分割、姿态估计的标准,,★ 64k,GitHub API 已核实
+755,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,ultralytics/yolov5,https://github.com/ultralytics/yolov5,YOLOv5：最流行的目标检测实现之一,,★ 58k,GitHub API 已核实
+756,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,facebookresearch/segment-anything,https://github.com/facebookresearch/segment-anything,SAM：分割一切的里程碑,,★ 55k,GitHub API 已核实
+757,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,roboflow/supervision,https://github.com/roboflow/supervision,计算机视觉的实用工具库,,★ 52k,GitHub API 已核实
+758,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,hiroi-sora/Umi-OCR,https://github.com/hiroi-sora/Umi-OCR,免费离线的 OCR 软件，开箱即用,,★ 49k,GitHub API 已核实
+759,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,datalab-to/marker,https://github.com/datalab-to/marker,高精度 PDF 转 Markdown,,★ 41k,GitHub API 已核实
+760,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,naptha/tesseract.js,https://github.com/naptha/tesseract.js,纯 JavaScript 的浏览器端 OCR,,★ 38k,GitHub API 已核实
+761,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,google-ai-edge/mediapipe,https://github.com/google-ai-edge/mediapipe,谷歌跨平台的实时流媒体机器学习方案,,★ 38k,GitHub API 已核实
+762,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,huggingface/pytorch-image-models,https://github.com/huggingface/pytorch-image-models,timm：最大的 PyTorch 图像模型 backbone 合集,,★ 37k,GitHub API 已核实
+763,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,ocrmypdf/OCRmyPDF,https://github.com/ocrmypdf/OCRmyPDF,给扫描 PDF 添加可搜索的 OCR 文本层,,★ 35k,GitHub API 已核实
+764,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,CMU-Perceptual-Computing-Lab/openpose,https://github.com/CMU-Perceptual-Computing-Lab/openpose,OpenPose：实时多人关键点检测,,★ 34k,GitHub API 已核实
+765,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,open-mmlab/mmdetection,https://github.com/open-mmlab/mmdetection,OpenMMLab 目标检测工具箱与基准,,★ 33k,GitHub API 已核实
+766,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,JaidedAI/EasyOCR,https://github.com/JaidedAI/EasyOCR,支持 80 多种语言的即用型 OCR,,★ 30k,GitHub API 已核实
+767,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,HumanSignal/label-studio,https://github.com/HumanSignal/label-studio,Label Studio：多类型数据标注工具,,★ 28k,GitHub API 已核实
+768,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,OpenBMB/MiniCPM-o,https://github.com/OpenBMB/MiniCPM-o,面壁 MiniCPM-o：手机上可跑的全模态大模型,,★ 27k,GitHub API 已核实
+769,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,lucidrains/vit-pytorch,https://github.com/lucidrains/vit-pytorch,Vision Transformer 的简洁 PyTorch 实现,,★ 25k,GitHub API 已核实
+770,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,haotian-liu/LLaVA,https://github.com/haotian-liu/LLaVA,LLaVA：视觉指令微调的开创性工作,,★ 25k,GitHub API 已核实
+771,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,datalab-to/surya,https://github.com/datalab-to/surya,90 多种语言的 OCR、版面分析与表格识别,,★ 21k,GitHub API 已核实
+772,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,facebookresearch/sam2,https://github.com/facebookresearch/sam2,SAM 2：分割图片与视频中的一切,,★ 20k,GitHub API 已核实
+773,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,QwenLM/Qwen3-VL,https://github.com/QwenLM/Qwen3-VL,阿里 Qwen3-VL 视觉语言模型官方仓库,,★ 20k,GitHub API 已核实
+774,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,deepseek-ai/Janus,https://github.com/deepseek-ai/Janus,DeepSeek：统一多模态理解与生成的系列模型,,★ 17k,GitHub API 已核实
+775,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,lukas-blecher/LaTeX-OCR,https://github.com/lukas-blecher/LaTeX-OCR,把公式图片转成 LaTeX,,★ 16k,GitHub API 已核实
+776,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,sml2h3/ddddocr,https://github.com/sml2h3/ddddocr,带带弟弟 OCR：通用的验证码识别,,★ 15k,GitHub API 已核实
+777,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,IDEA-Research/GroundingDINO,https://github.com/IDEA-Research/GroundingDINO,IDEA 研究院：用文字定位物体的开集检测模型,,★ 10k,GitHub API 已核实
+778,GitHub 开源项目,视觉、多模态与 OCR,视觉、多模态与 OCR,OpenGVLab/InternVL,https://github.com/OpenGVLab/InternVL,上海 AI Lab 的开源多模态对话模型,,★ 10k,GitHub API 已核实
+779,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,comet-ml/opik,https://github.com/comet-ml/opik,Comet：LLM 应用的调试、评测与监控,,★ 23k,GitHub API 已核实
+780,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,confident-ai/deepeval,https://github.com/confident-ai/deepeval,DeepEval：LLM 评测框架（Pytest 风格）,,★ 20k,GitHub API 已核实
+781,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,openai/evals,https://github.com/openai/evals,OpenAI 的 LLM 评测框架,,★ 20k,GitHub API 已核实
+782,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,vibrantlabsai/ragas,https://github.com/vibrantlabsai/ragas,RAGAS：RAG 应用的评测框架,,★ 16k,GitHub API 已核实
+783,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,EleutherAI/lm-evaluation-harness,https://github.com/EleutherAI/lm-evaluation-harness,最常用的 LLM 学术评测工具,,★ 14k,GitHub API 已核实
+784,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,NVIDIA/garak,https://github.com/NVIDIA/garak,英伟达：大模型漏洞扫描器,,★ 13k,GitHub API 已核实
+785,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,Arize-ai/phoenix,https://github.com/Arize-ai/phoenix,开源的 LLM 可观测与评估工具,,★ 12k,GitHub API 已核实
+786,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,evidentlyai/evidently,https://github.com/evidentlyai/evidently,机器学习与 LLM 的可观测和测试框架,,★ 8k,GitHub API 已核实
+787,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,NVIDIA-NeMo/Guardrails,https://github.com/NVIDIA-NeMo/Guardrails,NeMo Guardrails：为大模型加上可编程的安全护栏,,★ 7k,GitHub API 已核实
+788,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,open-compass/opencompass,https://github.com/open-compass/opencompass,司南：大模型评测体系,,★ 7k,GitHub API 已核实
+789,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,traceloop/openllmetry,https://github.com/traceloop/openllmetry,基于 OpenTelemetry 的 LLM 可观测性,,★ 7k,GitHub API 已核实
+790,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,SWE-bench/SWE-bench,https://github.com/SWE-bench/SWE-bench,在真实 issue 上评测软件工程智能体的基准,,★ 6k,GitHub API 已核实
+791,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,microsoft/PyRIT,https://github.com/microsoft/PyRIT,微软开源的 AI 红队测试工具,,★ 5k,GitHub API 已核实
+792,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,openai/simple-evals,https://github.com/openai/simple-evals,OpenAI 的轻量模型评测脚本,,★ 4k,GitHub API 已核实
+793,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,pydantic/logfire,https://github.com/pydantic/logfire,Pydantic 出品的 AI 可观测性平台,,★ 4k,GitHub API 已核实
+794,GitHub 开源项目,评测、安全与可观测,评测、安全与可观测,stanford-crfm/helm,https://github.com/stanford-crfm/helm,斯坦福 CRFM 的整体语言模型评测框架,,★ 2k,GitHub API 已核实
+795,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,anthropics/skills,https://github.com/anthropics/skills,Anthropic 官方的 Agent Skills 合集,,★ 212k,GitHub API 已核实
+796,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,Shubhamsaboo/awesome-llm-apps,https://github.com/Shubhamsaboo/awesome-llm-apps,100 多个基于 LLM 的智能体与 RAG 应用示例,,★ 149k,GitHub API 已核实
+797,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,x1xhlol/system-prompts-and-models-of-ai-tools,https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools,各大 AI 工具的系统提示词与模型信息合集,,★ 145k,GitHub API 已核实
+798,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,microsoft/generative-ai-for-beginners,https://github.com/microsoft/generative-ai-for-beginners,微软：21 课入门生成式 AI,,★ 126k,GitHub API 已核实
+799,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,microsoft/ML-For-Beginners,https://github.com/microsoft/ML-For-Beginners,微软：机器学习入门课程,,★ 93k,GitHub API 已核实
+800,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,datawhalechina/hello-agents,https://github.com/datawhalechina/hello-agents,Datawhale：《从零开始构建智能体》,,★ 91k,GitHub API 已核实
+801,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,rohitg00/ai-engineering-from-scratch,https://github.com/rohitg00/ai-engineering-from-scratch,从零学 AI 工程：Learn it. Build it. Ship it.,,★ 84k,GitHub API 已核实
+802,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,d2l-ai/d2l-zh,https://github.com/d2l-ai/d2l-zh,《动手学深度学习》：李沐等出品，可运行可讨论,,★ 83k,GitHub API 已核实
+803,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,microsoft/AI-For-Beginners,https://github.com/microsoft/AI-For-Beginners,微软：12 周 24 课，人人可学的 AI 入门,,★ 72k,GitHub API 已核实
+804,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,labmlai/annotated_deep_learning_paper_implementations,https://github.com/labmlai/annotated_deep_learning_paper_implementations,60 多篇深度学习论文的带注释实现,,★ 67k,GitHub API 已核实
+805,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,bojieli/ai-agent-book,https://github.com/bojieli/ai-agent-book,李博杰：《深入理解 AI Agent》开源书,,★ 62k,GitHub API 已核实
+806,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,K-Dense-AI/scientific-agent-skills,https://github.com/K-Dense-AI/scientific-agent-skills,把任意 AI 智能体变成“AI 科学家”的技能库,,★ 61k,GitHub API 已核实
+807,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,patchy631/ai-engineering-hub,https://github.com/patchy631/ai-engineering-hub,LLM、RAG 与智能体应用的深度教程,,★ 42k,GitHub API 已核实
+808,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,huggingface/agents-course,https://github.com/huggingface/agents-course,Hugging Face 官方智能体课程,,★ 37k,GitHub API 已核实
+809,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,datawhalechina/happy-llm,https://github.com/datawhalechina/happy-llm,Datawhale：从零开始构建大模型,,★ 35k,GitHub API 已核实
+810,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,datawhalechina/self-llm,https://github.com/datawhalechina/self-llm,《开源大模型食用指南》：开源模型微调与部署教程,,★ 33k,GitHub API 已核实
+811,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,HandsOnLLM/Hands-On-Large-Language-Models,https://github.com/HandsOnLLM/Hands-On-Large-Language-Models,O'Reilly 畅销书配套代码：动手学大语言模型,,★ 30k,GitHub API 已核实
+812,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,harvard-edge/cs249r_book,https://github.com/harvard-edge/cs249r_book,《Machine Learning Systems》：哈佛教材，免费在线,,★ 30k,GitHub API 已核实
+813,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,d2l-ai/d2l-en,https://github.com/d2l-ai/d2l-en,Dive into Deep Learning（英文版）,,★ 30k,GitHub API 已核实
+814,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,liguodongiot/llm-action,https://github.com/liguodongiot/llm-action,大模型技术原理与实战经验分享,,★ 25k,GitHub API 已核实
+815,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,datawhalechina/llm-cookbook,https://github.com/datawhalechina/llm-cookbook,吴恩达大模型系列课程的中文版,,★ 25k,GitHub API 已核实
+816,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,NirDiamant/agents-towards-production,https://github.com/NirDiamant/agents-towards-production,从原型到生产级智能体的端到端教程,,★ 22k,GitHub API 已核实
+817,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,datawhalechina/easy-vibe,https://github.com/datawhalechina/easy-vibe,Datawhale：Vibe Coding 101,,★ 20k,GitHub API 已核实
+818,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,stas00/ml-engineering,https://github.com/stas00/ml-engineering,《Machine Learning Engineering》开放书籍,,★ 19k,GitHub API 已核实
+819,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,google-gemini/cookbook,https://github.com/google-gemini/cookbook,Gemini API 官方示例与指南,,★ 18k,GitHub API 已核实
+820,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,datawhalechina/llm-universe,https://github.com/datawhalechina/llm-universe,Datawhale：面向小白的大模型应用开发教程,,★ 14k,GitHub API 已核实
+821,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,datawhalechina/all-in-rag,https://github.com/datawhalechina/all-in-rag,Datawhale：RAG 技术全栈指南,,★ 13k,GitHub API 已核实
+822,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,mengxi-ream/read-frog,https://github.com/mengxi-ream/read-frog,Read Frog：开源的 AI 语言学习与闪卡工具,,★ 10k,GitHub API 已核实
+823,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,chiphuyen/machine-learning-systems-design,https://github.com/chiphuyen/machine-learning-systems-design,Chip Huyen：机器学习系统设计手册,,★ 10k,GitHub API 已核实
+824,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,poloclub/transformer-explainer,https://github.com/poloclub/transformer-explainer,交互式可视化理解 Transformer 的工作原理,,★ 9k,GitHub API 已核实
+825,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,bojieli/ai-infra-book,https://github.com/bojieli/ai-infra-book,李博杰：《深入理解 AI Infra》开源书,,★ 9k,GitHub API 已核实
+826,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,MITDeepLearning/introtodeeplearning,https://github.com/MITDeepLearning/introtodeeplearning,MIT 6.S191 深度学习入门课程,,★ 8k,GitHub API 已核实
+827,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,aimacode/aima-python,https://github.com/aimacode/aima-python,《人工智能：一种现代方法》算法的 Python 实现,,★ 8k,GitHub API 已核实
+828,GitHub 开源项目,教程、课程与书籍,教程、课程与书籍,princeton-nlp/tree-of-thought-llm,https://github.com/princeton-nlp/tree-of-thought-llm,Tree of Thoughts：让大模型“深思熟虑”的经典实现,,★ 6k,GitHub API 已核实
+829,GitHub 开源项目,NLP 工具库,NLP 工具库,hankcs/HanLP,https://github.com/hankcs/HanLP,HanLP：面向生产环境的中文自然语言处理库,,★ 36k,GitHub API 已核实
+830,GitHub 开源项目,NLP 工具库,NLP 工具库,fxsjy/jieba,https://github.com/fxsjy/jieba,结巴分词：经典的中文分词库,,★ 35k,GitHub API 已核实
+831,GitHub 开源项目,NLP 工具库,NLP 工具库,explosion/spaCy,https://github.com/explosion/spaCy,spaCy：工业级自然语言处理库,,★ 34k,GitHub API 已核实
+832,GitHub 开源项目,NLP 工具库,NLP 工具库,huggingface/tokenizers,https://github.com/huggingface/tokenizers,HF 出品的高性能分词库,,★ 11k,GitHub API 已核实
+833,GitHub 开源项目,特色应用,特色应用,TauricResearch/TradingAgents,https://github.com/TauricResearch/TradingAgents,多智能体协作的金融研究团队,,★ 127k,GitHub API 已核实
+834,GitHub 开源项目,特色应用,特色应用,tt-a1i/archify,https://github.com/tt-a1i/archify,把想法、计划或代码库变成交互式图表,,★ 114k,GitHub API 已核实
+835,GitHub 开源项目,特色应用,特色应用,666ghj/MiroFish,https://github.com/666ghj/MiroFish,简洁通用的群体智能引擎：预测一切,,★ 88k,GitHub API 已核实
+836,GitHub 开源项目,特色应用,特色应用,blader/humanizer,https://github.com/blader/humanizer,去除 AI 写作痕迹的智能体技能,,★ 84k,GitHub API 已核实
+837,GitHub 开源项目,特色应用,特色应用,binary-husky/gpt_academic,https://github.com/binary-husky/gpt_academic,大模型实用交互界面，特别适合论文阅读与润色,,★ 71k,GitHub API 已核实
+838,GitHub 开源项目,特色应用,特色应用,RSSNext/Folo,https://github.com/RSSNext/Folo,Folo：AI 时代的 RSS 阅读器,,★ 39k,GitHub API 已核实
+839,GitHub 开源项目,特色应用,特色应用,SillyTavern/SillyTavern,https://github.com/SillyTavern/SillyTavern,面向高级用户的 LLM 前端（角色扮演）,,★ 37k,GitHub API 已核实
+840,GitHub 开源项目,特色应用,特色应用,iOfficeAI/OfficeCLI,https://github.com/iOfficeAI/OfficeCLI,专为 AI 智能体打造的 Office 套件读写工具,,★ 34k,GitHub API 已核实
+841,GitHub 开源项目,特色应用,特色应用,AI4Finance-Foundation/FinGPT,https://github.com/AI4Finance-Foundation/FinGPT,开源金融大模型,,★ 21k,GitHub API 已核实
+842,GitHub 开源项目,特色应用,特色应用,dzhng/deep-research,https://github.com/dzhng/deep-research,迭代式深度研究的 AI 研究助手,,★ 20k,GitHub API 已核实
+843,GitHub 开源项目,特色应用,特色应用,xming521/WeClone,https://github.com/xming521/WeClone,开源的“AI 分身”基础设施,,★ 18k,GitHub API 已核实
+844,GitHub 开源项目,特色应用,特色应用,Anionex/banana-slides,https://github.com/Anionex/banana-slides,一站式原生 AI PPT 生成应用,,★ 16k,GitHub API 已核实
+845,GitHub 开源项目,特色应用,特色应用,tisfeng/Easydict,https://github.com/tisfeng/Easydict,macOS 上简洁优雅的词典与翻译应用（支持划词、OCR、大模型）,,★ 15k,GitHub API 已核实
+846,GitHub 开源项目,特色应用,特色应用,BasedHardware/omi,https://github.com/BasedHardware/omi,omi：开源 AI 可穿戴设备,,★ 14k,GitHub API 已核实
+847,GitHub 开源项目,特色应用,特色应用,xszyou/Fay,https://github.com/xszyou/Fay,Fay：帮数字人连通业务系统的开源智能体框架,,★ 13k,GitHub API 已核实
+848,GitHub 开源项目,特色应用,特色应用,AAswordman/Operit,https://github.com/AAswordman/Operit,Operit：安卓上功能强大的 AI 智能体,,★ 10k,GitHub API 已核实
+849,GitHub 开源项目,特色应用,特色应用,ArvinLovegood/go-stock,https://github.com/ArvinLovegood/go-stock,基于大模型的桌面级行情分析工作台,,★ 8k,GitHub API 已核实
+850,GitHub 开源项目,特色应用,特色应用,yihong0618/xiaogpt,https://github.com/yihong0618/xiaogpt,让小米音箱接入 ChatGPT 等大模型,,★ 7k,GitHub API 已核实
+851,Hugging Face 热门模型,语言模型,语言模型,Qwen/Qwen3.8-27B,https://huggingface.co/Qwen/Qwen3.8-27B,阿里 Qwen3.8 系列的 27B 稠密多模态模型，可理解图像与视频,,♥ 21k,Hugging Face API 已核实
+852,Hugging Face 热门模型,语言模型,语言模型,deepseek-ai/DeepSeek-R1,https://huggingface.co/deepseek-ai/DeepSeek-R1,DeepSeek 的推理模型，用强化学习激发长思维链，掀起开源推理浪潮,,♥ 13k,Hugging Face API 已核实
+853,Hugging Face 热门模型,语言模型,语言模型,moonshotai/Kimi-K3,https://huggingface.co/moonshotai/Kimi-K3,月之暗面 2.8T 参数开源多模态智能体模型，支持 100 万 token 上下文,,♥ 11k,Hugging Face API 已核实
+854,Hugging Face 热门模型,语言模型,语言模型,Qwen/Qwen4-35B-A3B,https://huggingface.co/Qwen/Qwen4-35B-A3B,阿里 Qwen4 系列 MoE 模型，35B 总参数、3B 激活，侧重长程智能体任务,,♥ 11k,Hugging Face API 已核实
+855,Hugging Face 热门模型,语言模型,语言模型,meta-llama/Llama-3.1-8B-Instruct,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct,Meta Llama 3.1 指令微调版 8B 模型，开源生态最常用的基座之一,,♥ 8k,Hugging Face API 已核实
+856,Hugging Face 热门模型,语言模型,语言模型,deepseek-ai/DeepSeek-V4-Pro,https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro,DeepSeek 面向百万 token 上下文的高效旗舰模型,,♥ 5k,Hugging Face API 已核实
+857,Hugging Face 热门模型,语言模型,语言模型,openai/gpt-oss-120b,https://huggingface.co/openai/gpt-oss-120b,OpenAI 首个开放权重的推理模型（1170 亿参数 MoE），单张 80GB 显卡可跑,,♥ 5k,Hugging Face API 已核实
+858,Hugging Face 热门模型,语言模型,语言模型,deepseek-ai/DeepSeek-V4.1-Flash,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash,552B 多模态 MoE 模型，主打 KV 缓存压缩与百万上下文,,♥ 5k,Hugging Face API 已核实
+859,Hugging Face 热门模型,语言模型,语言模型,zai-org/GLM-5.2,https://huggingface.co/zai-org/GLM-5.2,智谱面向长程任务的旗舰模型，具备 100 万 token 上下文,,♥ 5k,Hugging Face API 已核实
+860,Hugging Face 热门模型,语言模型,语言模型,bigscience/bloom,https://huggingface.co/bigscience/bloom,BigScience 多国协作训练的 176B 多语言开放模型，覆盖 46 种语言,,♥ 5k,Hugging Face API 已核实
+861,Hugging Face 热门模型,语言模型,语言模型,mistralai/Mixtral-8x7B-Instruct-v0.1,https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1,Mistral 的稀疏专家混合（MoE）模型，8 个专家每步只激活 2 个,,♥ 4k,Hugging Face API 已核实
+862,Hugging Face 热门模型,语言模型,语言模型,google/gemma-4-31B-it,https://huggingface.co/google/gemma-4-31B-it,Google DeepMind Gemma 4 开放模型，支持图文输入与可配置思考模式,,♥ 4k,Hugging Face API 已核实
+863,Hugging Face 热门模型,语言模型,语言模型,mistralai/Mistral-7B-v0.1,https://huggingface.co/mistralai/Mistral-7B-v0.1,Mistral 发布的首个 7B 基座模型，以小胜大超越 Llama 2 13B,,♥ 4k,Hugging Face API 已核实
+864,Hugging Face 热门模型,语言模型,语言模型,deepseek-ai/DeepSeek-V3,https://huggingface.co/deepseek-ai/DeepSeek-V3,DeepSeek 的 671B MoE 通用大模型，以极低训练成本比肩闭源旗舰,,♥ 4k,Hugging Face API 已核实
+865,Hugging Face 热门模型,语言模型,语言模型,openai-community/gpt2,https://huggingface.co/openai-community/gpt2,OpenAI GPT-2（2019）：里程碑式的自回归语言模型,,♥ 3k,Hugging Face API 已核实
+866,Hugging Face 热门模型,语言模型,语言模型,meta-llama/Llama-3.3-70B-Instruct,https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct,Meta Llama 3.3 的 70B 指令模型，性能对标 405B 且更省算力,,♥ 3k,Hugging Face API 已核实
+867,Hugging Face 热门模型,语言模型,语言模型,bigcode/starcoder,https://huggingface.co/bigcode/starcoder,BigCode 社区训练的代码大模型 StarCoder，支持 80 多种编程语言,,♥ 2k,Hugging Face API 已核实
+868,Hugging Face 热门模型,语言模型,语言模型,zai-org/chatglm-6b,https://huggingface.co/zai-org/chatglm-6b,2023 年开源的中英双语对话模型 ChatGLM-6B，可在消费级显卡运行,,♥ 2k,Hugging Face API 已核实
+869,Hugging Face 热门模型,语言模型,语言模型,xai-org/grok-1,https://huggingface.co/xai-org/grok-1,xAI 开放权重的 314B MoE 模型 Grok-1 基座,,♥ 2k,Hugging Face API 已核实
+870,Hugging Face 热门模型,语言模型,语言模型,microsoft/phi-4,https://huggingface.co/microsoft/phi-4,微软 14B 小参数精品模型，擅长数学与推理,,♥ 2k,Hugging Face API 已核实
+871,Hugging Face 热门模型,语言模型,语言模型,thinkingmachines/Inkling,https://huggingface.co/thinkingmachines/Inkling,Thinking Machines 开源的多模态 MoE 模型，接受文本、图像与音频输入,,♥ 1k,Hugging Face API 已核实
+872,Hugging Face 热门模型,语言模型,语言模型,CohereLabs/c4ai-command-r-plus,https://huggingface.co/CohereLabs/c4ai-command-r-plus,Cohere Command R+：擅长检索增强（RAG）与工具调用的大模型,,♥ 1k,Hugging Face API 已核实
+873,Hugging Face 热门模型,语言模型,语言模型,moonshotai/Kimi-K2-Thinking,https://huggingface.co/moonshotai/Kimi-K2-Thinking,月之暗面开源的 1T 参数 MoE 推理模型，专注智能体与长程任务,,♥ 1k,Hugging Face API 已核实
+874,Hugging Face 热门模型,语言模型,语言模型,mistralai/Mistral-Large-4-1T-A52B,https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B,Mistral 史上最大模型：1T 参数原生多模态 MoE，每 token 激活 49B,,♥ 1k,Hugging Face API 已核实
+875,Hugging Face 热门模型,语言模型,语言模型,microsoft/bitnet-b1.58-2B-4T,https://huggingface.co/microsoft/bitnet-b1.58-2B-4T,微软首个原生 1-bit 大语言模型，权重仅三值，极其省内存,,♥ 1k,Hugging Face API 已核实
+876,Hugging Face 热门模型,语言模型,语言模型,MiniMaxAI/MiniMax-M2,https://huggingface.co/MiniMaxAI/MiniMax-M2,MiniMax 的 230B MoE 模型（激活 10B），为智能体与编码任务优化,,♥ 1k,Hugging Face API 已核实
+877,Hugging Face 热门模型,语言模型,语言模型,zai-org/GLM-4.5,https://huggingface.co/zai-org/GLM-4.5,智谱 GLM-4.5：355B 总参数的 MoE 模型，融合推理、编码与智能体能力,,♥ 1k,Hugging Face API 已核实
+878,Hugging Face 热门模型,语言模型,语言模型,Qwen/Qwen3.8-2.4T-A95B,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B,Qwen3.8 的 2.4T 参数超大 MoE 版本，即 Qwen3.8-Max 的开源权重,,♥ 1k,Hugging Face API 已核实
+879,Hugging Face 热门模型,语言模型,语言模型,Qwen/Qwen3-Coder-480B-A35B-Instruct,https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct,Qwen3-Coder 旗舰版：480B MoE 代码模型，擅长智能体编程,,♥ 1k,Hugging Face API 已核实
+880,Hugging Face 热门模型,多模态与视觉,多模态与视觉,facebook/sam3,https://huggingface.co/facebook/sam3,Meta SAM 3：按文字概念分割并命名图中万物的“分割一切”升级版,,♥ 9k,Hugging Face API 已核实
+881,Hugging Face 热门模型,多模态与视觉,多模态与视觉,baidu/Unlimited-OCR,https://huggingface.co/baidu/Unlimited-OCR,百度开源的 OCR 文档解析模型，小激活参数即可精确还原版面,,♥ 4k,Hugging Face API 已核实
+882,Hugging Face 热门模型,多模态与视觉,多模态与视觉,facebook/dinov3-vitl16-pretrain-lvd1689m,https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m,Meta DINOv3 自监督视觉基础模型（ViT-L 版），擅长提取通用视觉特征,,♥ 3k,Hugging Face API 已核实
+883,Hugging Face 热门模型,多模态与视觉,多模态与视觉,deepseek-ai/DeepSeek-OCR,https://huggingface.co/deepseek-ai/DeepSeek-OCR,DeepSeek 开源 OCR：把图片“压缩”成少量 token 再还原为文字与版面,,♥ 3k,Hugging Face API 已核实
+884,Hugging Face 热门模型,多模态与视觉,多模态与视觉,openai/clip-vit-large-patch14,https://huggingface.co/openai/clip-vit-large-patch14,OpenAI CLIP：用自然语言监督学习图像表示，开启多模态零样本分类,,♥ 2k,Hugging Face API 已核实
+885,Hugging Face 热门模型,多模态与视觉,多模态与视觉,Qwen/Qwen2.5-Omni-7B,https://huggingface.co/Qwen/Qwen2.5-Omni-7B,Qwen2.5-Omni：文本/图像/音频/视频全输入，并流式输出语音与文字,,♥ 1k,Hugging Face API 已核实
+886,Hugging Face 热门模型,多模态与视觉,多模态与视觉,microsoft/Florence-2-large,https://huggingface.co/microsoft/Florence-2-large,微软 Florence-2 统一视觉基础模型，一个模型完成字幕、检测、分割等任务,,♥ 1k,Hugging Face API 已核实
+887,Hugging Face 热门模型,多模态与视觉,多模态与视觉,Qwen/Qwen2.5-VL-7B-Instruct,https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct,Qwen2.5 视觉语言模型：读图、读文档、定位物体甚至操作电脑界面,,♥ 1k,Hugging Face API 已核实
+888,Hugging Face 热门模型,多模态与视觉,多模态与视觉,microsoft/OmniParser,https://huggingface.co/microsoft/OmniParser,微软 OmniParser：把界面截图解析成结构化元素，让智能体“看懂”屏幕,,♥ 1k,Hugging Face API 已核实
+889,Hugging Face 热门模型,多模态与视觉,多模态与视觉,meta-llama/Llama-3.2-11B-Vision-Instruct,https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct,Meta Llama 3.2 多模态版 11B：看图对话的视觉语言模型,,♥ 1k,Hugging Face API 已核实
+890,Hugging Face 热门模型,多模态与视觉,多模态与视觉,docling-project/SmolDocling-256M-preview,https://huggingface.co/docling-project/SmolDocling-256M-preview,IBM 开源 SmolDocling：仅 256M 参数却能把文档转成结构化 Markdown,,♥ 1k,Hugging Face API 已核实
+891,Hugging Face 热门模型,多模态与视觉,多模态与视觉,Salesforce/blip-image-captioning-large,https://huggingface.co/Salesforce/blip-image-captioning-large,Salesforce BLIP 图像字幕模型，为图片生成文字描述,,♥ 1k,Hugging Face API 已核实
+892,Hugging Face 热门模型,多模态与视觉,多模态与视觉,vikhyatk/moondream2,https://huggingface.co/vikhyatk/moondream2,Moondream：约 20 亿参数的小型视觉问答模型，适合边缘设备,,♥ 1k,Hugging Face API 已核实
+893,Hugging Face 热门模型,多模态与视觉,多模态与视觉,google/medgemma-4b-it,https://huggingface.co/google/medgemma-4b-it,Google 开源的医疗视觉语言模型 MedGemma，可解读医学影像与文本,,♥ 1k,Hugging Face API 已核实
+894,Hugging Face 热门模型,多模态与视觉,多模态与视觉,Qwen/Qwen3-VL-8B-Instruct,https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct,Qwen3-VL 8B：开放权重的视觉语言模型，可读图、定位与理解视频,,♥ 1k,Hugging Face API 已核实
+895,Hugging Face 热门模型,多模态与视觉,多模态与视觉,ByteDance-Seed/BAGEL-7B-MoT,https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT,字节 Seed 的统一多模态模型，理解与生成（文生图/图编辑）合一,,♥ 1k,Hugging Face API 已核实
+896,Hugging Face 热门模型,图像生成,图像生成,black-forest-labs/FLUX.1-dev,https://huggingface.co/black-forest-labs/FLUX.1-dev,Black Forest Labs 的 FLUX.1 [dev]：开源界最强的文生图模型之一,,♥ 16k,Hugging Face API 已核实
+897,Hugging Face 热门模型,图像生成,图像生成,stabilityai/stable-diffusion-xl-base-1.0,https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0,Stability AI 的 SDXL：开源文生图的里程碑，原生 1024 分辨率出图,,♥ 8k,Hugging Face API 已核实
+898,Hugging Face 热门模型,图像生成,图像生成,black-forest-labs/FLUX.1-schnell,https://huggingface.co/black-forest-labs/FLUX.1-schnell,FLUX.1 [schnell]：Apache 2.0 许可、1 到 4 步即可出图的极速文生图模型,,♥ 7k,Hugging Face API 已核实
+899,Hugging Face 热门模型,图像生成,图像生成,CompVis/stable-diffusion-v1-4,https://huggingface.co/CompVis/stable-diffusion-v1-4,Stable Diffusion v1.4：掀起 AI 绘画浪潮的潜在扩散模型初始公开版,,♥ 7k,Hugging Face API 已核实
+900,Hugging Face 热门模型,图像生成,图像生成,Tongyi-MAI/Z-Image-Turbo,https://huggingface.co/Tongyi-MAI/Z-Image-Turbo,阿里通义 Z-Image Turbo：6B 单流扩散 Transformer，消费级显卡秒级出图,,♥ 5k,Hugging Face API 已核实
+901,Hugging Face 热门模型,图像生成,图像生成,stabilityai/stable-diffusion-3.5-large,https://huggingface.co/stabilityai/stable-diffusion-3.5-large,Stability AI SD3.5 Large：8B 参数的文生图模型,,♥ 3k,Hugging Face API 已核实
+902,Hugging Face 热门模型,图像生成,图像生成,deepseek-ai/Janus-Pro-7B,https://huggingface.co/deepseek-ai/Janus-Pro-7B,DeepSeek Janus-Pro：统一多模态理解与生成的自回归框架,,♥ 3k,Hugging Face API 已核实
+903,Hugging Face 热门模型,图像生成,图像生成,black-forest-labs/FLUX.1-Kontext-dev,https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev,FLUX.1 Kontext：通过文字指令编辑图像并保持角色一致性,,♥ 3k,Hugging Face API 已核实
+904,Hugging Face 热门模型,图像生成,图像生成,black-forest-labs/FLUX.2-dev,https://huggingface.co/black-forest-labs/FLUX.2-dev,FLUX.2 [dev]：Black Forest Labs 的新一代图像生成与编辑模型,,♥ 2k,Hugging Face API 已核实
+905,Hugging Face 热门模型,图像生成,图像生成,Qwen/Qwen-Image,https://huggingface.co/Qwen/Qwen-Image,Qwen-Image 20B 文生图模型，擅长中文文字渲染与精确编辑,,♥ 2k,Hugging Face API 已核实
+906,Hugging Face 热门模型,图像生成,图像生成,Qwen/Qwen-Image-Edit,https://huggingface.co/Qwen/Qwen-Image-Edit,Qwen-Image 编辑版：按语义增删改元素，还能保持字体风格修改图中文字,,♥ 2k,Hugging Face API 已核实
+907,Hugging Face 热门模型,图像生成,图像生成,krea/Krea-2-Turbo,https://huggingface.co/krea/Krea-2-Turbo,Krea 开放的 130 亿参数文生图模型 Krea 2 Turbo,,♥ 2k,Hugging Face API 已核实
+908,Hugging Face 热门模型,图像生成,图像生成,ByteDance/SDXL-Lightning,https://huggingface.co/ByteDance/SDXL-Lightning,字节 SDXL-Lightning：蒸馏加速，几步即可生成 1024px 图像,,♥ 2k,Hugging Face API 已核实
+909,Hugging Face 热门模型,图像生成,图像生成,ideogram-ai/Ideogram-4.6-dev,https://huggingface.co/ideogram-ai/Ideogram-4.6-dev,Ideogram 开放的 9B 图像生成与编辑模型（非商用许可）,,♥ 1k,Hugging Face API 已核实
+910,Hugging Face 热门模型,图像生成,图像生成,stable-diffusion-v1-5/stable-diffusion-v1-5,https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5,Stable Diffusion v1.5：生态最庞大、微调模型最多的经典版本,,♥ 1k,Hugging Face API 已核实
+911,Hugging Face 热门模型,图像生成,图像生成,timbrooks/instruct-pix2pix,https://huggingface.co/timbrooks/instruct-pix2pix,InstructPix2Pix：按文字指令编辑图片的扩散模型,,♥ 1k,Hugging Face API 已核实
+912,Hugging Face 热门模型,视频生成,视频生成,Lightricks/LTX-2.5,https://huggingface.co/Lightricks/LTX-2.5,Lightricks LTX-2.5：支持文生视频、音视频同步生成的开源视频模型,,♥ 17k,Hugging Face API 已核实
+913,Hugging Face 热门模型,视频生成,视频生成,MiniMaxAI/MiniMax-H3,https://huggingface.co/MiniMaxAI/MiniMax-H3,MiniMax H3 全模态生成系统：理解文/图/视频/音频并生成带立体声的 2K 视频,,♥ 7k,Hugging Face API 已核实
+914,Hugging Face 热门模型,视频生成,视频生成,stabilityai/stable-video-diffusion-img2vid-xt,https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt,Stability AI 的图生视频模型 SVD，把静态图片变成短视频,,♥ 3k,Hugging Face API 已核实
+915,Hugging Face 热门模型,视频生成,视频生成,tencent/HunyuanVideo,https://huggingface.co/tencent/HunyuanVideo,腾讯混元视频生成模型：开源的 13B 文生视频大模型,,♥ 2k,Hugging Face API 已核实
+916,Hugging Face 热门模型,视频生成,视频生成,Wan-AI/Wan2.1-T2V-14B,https://huggingface.co/Wan-AI/Wan2.1-T2V-14B,阿里万相 Wan2.1 文生视频（14B），开源视频生成代表作之一,,♥ 1k,Hugging Face API 已核实
+917,Hugging Face 热门模型,3D 生成,3D 生成,stabilityai/stable-fast-3d,https://huggingface.co/stabilityai/stable-fast-3d,Stable Fast 3D：从单张图片约 0.5 秒生成 3D 网格,,♥ 1k,Hugging Face API 已核实
+918,Hugging Face 热门模型,3D 生成,3D 生成,tencent/Hunyuan3D-2,https://huggingface.co/tencent/Hunyuan3D-2,腾讯混元 3D 2.0：文生 3D 与图生 3D 生成系统,,♥ 1k,Hugging Face API 已核实
+919,Hugging Face 热门模型,音频与语音,音频与语音,hexgrad/Kokoro-82M,https://huggingface.co/hexgrad/Kokoro-82M,Kokoro：仅 82M 参数的轻量 TTS，音质媲美大模型且 Apache 许可,,♥ 7k,Hugging Face API 已核实
+920,Hugging Face 热门模型,音频与语音,音频与语音,openai/whisper-large-v3,https://huggingface.co/openai/whisper-large-v3,OpenAI Whisper large-v3：多语种语音识别与翻译的事实标准,,♥ 6k,Hugging Face API 已核实
+921,Hugging Face 热门模型,音频与语音,音频与语音,pyannote/speaker-diarization-3.1,https://huggingface.co/pyannote/speaker-diarization-3.1,pyannote 说话人分离：识别“谁在什么时候说话”的开源标准方案,,♥ 6k,Hugging Face API 已核实
+922,Hugging Face 热门模型,音频与语音,音频与语音,coqui/XTTS-v2,https://huggingface.co/coqui/XTTS-v2,Coqui XTTS v2：6 秒音频即可跨语言克隆声音,,♥ 3k,Hugging Face API 已核实
+923,Hugging Face 热门模型,音频与语音,音频与语音,nari-labs/Dia-1.6B,https://huggingface.co/nari-labs/Dia-1.6B,Nari Labs Dia：根据剧本生成逼真多人对话的 1.6B TTS 模型,,♥ 2k,Hugging Face API 已核实
+924,Hugging Face 热门模型,音频与语音,音频与语音,sesame/csm-1b,https://huggingface.co/sesame/csm-1b,Sesame CSM：10 亿参数的对话式语音生成模型，语音自然细腻,,♥ 2k,Hugging Face API 已核实
+925,Hugging Face 热门模型,音频与语音,音频与语音,microsoft/VibeVoice-1.5B,https://huggingface.co/microsoft/VibeVoice-1.5B,微软 VibeVoice：最长 90 分钟、4 位说话者的长文本多角色播客式 TTS,,♥ 2k,Hugging Face API 已核实
+926,Hugging Face 热门模型,音频与语音,音频与语音,Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,Qwen3-TTS 1.7B：流式延迟低至 97ms，可用指令控制音色与情感,,♥ 2k,Hugging Face API 已核实
+927,Hugging Face 热门模型,音频与语音,音频与语音,stabilityai/stable-audio-open-1.0,https://huggingface.co/stabilityai/stable-audio-open-1.0,Stability AI 的开放音乐/音效生成模型，可生成最长 47 秒音频,,♥ 2k,Hugging Face API 已核实
+928,Hugging Face 热门模型,音频与语音,音频与语音,2Noise/ChatTTS,https://huggingface.co/2Noise/ChatTTS,ChatTTS：专为对话场景设计的中文/英文语音生成模型,,♥ 1k,Hugging Face API 已核实
+929,Hugging Face 热门模型,音频与语音,音频与语音,nvidia/parakeet-tdt-0.6b-v2,https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2,英伟达 Parakeet：0.6B 的超快英文语音识别模型,,♥ 1k,Hugging Face API 已核实
+930,Hugging Face 热门模型,音频与语音,音频与语音,suno/bark,https://huggingface.co/suno/bark,Suno Bark：能生成笑声、叹气等多风格语音与简单音效的模型,,♥ 1k,Hugging Face API 已核实
+931,Hugging Face 热门模型,音频与语音,音频与语音,SWivid/F5-TTS,https://huggingface.co/SWivid/F5-TTS,F5-TTS：基于流匹配的零样本声音克隆与语音合成,,♥ 1k,Hugging Face API 已核实
+932,Hugging Face 热门模型,音频与语音,音频与语音,ACE-Music/Ace-Step1.5,https://huggingface.co/ACE-Music/Ace-Step1.5,ACE-Step 1.5：开源音乐生成模型，支持歌曲与纯音乐创作,,♥ 1k,Hugging Face API 已核实
+933,Hugging Face 热门模型,嵌入与表征,嵌入与表征,sentence-transformers/all-MiniLM-L6-v2,https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2,最流行的句向量模型：把句子映射为 384 维向量，用于语义搜索,,♥ 5k,Hugging Face API 已核实
+934,Hugging Face 热门模型,嵌入与表征,嵌入与表征,BAAI/bge-m3,https://huggingface.co/BAAI/bge-m3,智源 BGE-M3：稠密/稀疏/多向量三合一的多语言检索嵌入模型,,♥ 3k,Hugging Face API 已核实
+935,Hugging Face 热门模型,嵌入与表征,嵌入与表征,google-bert/bert-base-uncased,https://huggingface.co/google-bert/bert-base-uncased,Google BERT：2018 年改变 NLP 格局的掩码语言模型,,♥ 2k,Hugging Face API 已核实
+936,Hugging Face 热门模型,嵌入与表征,嵌入与表征,Qwen/Qwen3-Embedding-0.6B,https://huggingface.co/Qwen/Qwen3-Embedding-0.6B,Qwen3 嵌入模型 0.6B：多语言文本嵌入与排序,,♥ 1k,Hugging Face API 已核实
+937,Hugging Face 热门模型,嵌入与表征,嵌入与表征,google/flan-t5-xxl,https://huggingface.co/google/flan-t5-xxl,Google Flan-T5 XXL：指令微调后的 Seq2Seq 经典模型,,♥ 1k,Hugging Face API 已核实
+938,Hugging Face 热门模型,嵌入与表征,嵌入与表征,intfloat/multilingual-e5-large,https://huggingface.co/intfloat/multilingual-e5-large,多语言文本嵌入模型 E5，检索、分类、聚类通用,,♥ 1k,Hugging Face API 已核实
+939,Hugging Face 热门模型,嵌入与表征,嵌入与表征,answerdotai/ModernBERT-base,https://huggingface.co/answerdotai/ModernBERT-base,ModernBERT：更快、支持长上下文的 BERT 现代替代品,,♥ 1k,Hugging Face API 已核实
+940,Hugging Face 热门模型,嵌入与表征,嵌入与表征,google/timesfm-3.0-pytorch,https://huggingface.co/google/timesfm-3.0-pytorch,Google 时间序列基础模型 TimesFM：零样本预测时序数据,,♥ 1k,Hugging Face API 已核实
+941,Hugging Face 在线 Demo（Spaces）,编程与应用生成,编程与应用生成,enzostvs/deepsite,https://huggingface.co/spaces/enzostvs/deepsite,DeepSite v4：用自然语言“氛围编程”，直接生成并可部署网页应用,,♥ 16k,在线运行中
+942,Hugging Face 在线 Demo（Spaces）,编程与应用生成,编程与应用生成,akhaliq/anycoder,https://huggingface.co/spaces/akhaliq/anycoder,AnyCoder：多模型可选的 AI 代码生成器，可一键部署到 HF Spaces,,♥ 3k,在线运行中
+943,Hugging Face 在线 Demo（Spaces）,编程与应用生成,编程与应用生成,huggingchat/chat-ui,https://huggingface.co/spaces/huggingchat/chat-ui,HuggingChat 同款开源聊天界面 chat-ui 演示,,♥ 1k,在线运行中
+944,Hugging Face 在线 Demo（Spaces）,编程与应用生成,编程与应用生成,Qwen/Qwen3-Coder-WebDev,https://huggingface.co/spaces/Qwen/Qwen3-Coder-WebDev,Qwen3-Coder WebDev：让智能体现场写出并预览网页,,♥ 1k,在线运行中
+945,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,jbilcke-hf/ai-comic-factory,https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory,AI 漫画工厂：一句话生成带分镜和台词的漫画,,♥ 11k,在线运行中
+946,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,Kwai-Kolors/Kolors-Virtual-Try-On,https://huggingface.co/spaces/Kwai-Kolors/Kolors-Virtual-Try-On,快手可灵虚拟试穿：上传人物与服装图即可在线换装,,♥ 10k,在线运行中
+947,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,dalle-mini/dalle-mini,https://huggingface.co/spaces/dalle-mini/dalle-mini,DALL·E mini：2022 年爆火、人人可玩的迷你文生图,,♥ 5k,在线运行中
+948,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,AP123/IllusionDiffusion,https://huggingface.co/spaces/AP123/IllusionDiffusion,IllusionDiffusion：把隐藏图案藏进画面的错觉艺术生成器,,♥ 5k,在线运行中
+949,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,InstantX/InstantID,https://huggingface.co/spaces/InstantX/InstantID,InstantID：只用一张照片就能保持身份的零样本人像生成,,♥ 3k,在线运行中
+950,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,selfit-camera/Omni-Image-Editor,https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor,Omni 图像编辑器：修图、放大、去水印一站式完成,,♥ 3k,在线运行中
+951,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,not-lain/background-removal,https://huggingface.co/spaces/not-lain/background-removal,一键抠图：上传图片即可去除背景,,♥ 3k,在线运行中
+952,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,HumanAIGC/OutfitAnyone,https://huggingface.co/spaces/HumanAIGC/OutfitAnyone,OutfitAnyone：阿里提出的宽松版虚拟试衣演示,,♥ 2k,在线运行中
+953,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,multimodalart/qwen-image-multiple-angles-3d-camera,https://huggingface.co/spaces/multimodalart/qwen-image-multiple-angles-3d-camera,把单张图片变成多角度 3D 运镜效果,,♥ 2k,在线运行中
+954,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,fffiloni/diffusers-image-outpaint,https://huggingface.co/spaces/fffiloni/diffusers-image-outpaint,Diffusers 图像扩图：向外扩展画面边界,,♥ 2k,在线运行中
+955,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,sczhou/CodeFormer,https://huggingface.co/spaces/sczhou/CodeFormer,CodeFormer：老旧、模糊人脸照片的修复,,♥ 2k,在线运行中
+956,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,AI4Editing/MagicQuill,https://huggingface.co/spaces/AI4Editing/MagicQuill,MagicQuill：涂一涂、写一句就能智能修图的“魔法画笔”,,♥ 2k,在线运行中
+957,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,linoyts/Qwen-Image-Edit-Angles,https://huggingface.co/spaces/linoyts/Qwen-Image-Edit-Angles,Qwen-Image-Edit 相机控制：改变拍摄角度的图像编辑,,♥ 2k,在线运行中
+958,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,finegrain/finegrain-image-enhancer,https://huggingface.co/spaces/finegrain/finegrain-image-enhancer,Finegrain 图像增强：老照片变清晰、放大提质,,♥ 2k,在线运行中
+959,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,yisol/IDM-VTON,https://huggingface.co/spaces/yisol/IDM-VTON,IDM-VTON：高保真虚拟试穿,,♥ 2k,在线运行中
+960,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,yanze/PuLID-FLUX,https://huggingface.co/spaces/yanze/PuLID-FLUX,PuLID-FLUX：在 FLUX 上保持人脸身份的文生图,,♥ 2k,在线运行中
+961,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,huggingface-projects/QR-code-AI-art-generator,https://huggingface.co/spaces/huggingface-projects/QR-code-AI-art-generator,AI 艺术二维码：把二维码与 AI 艺术画融为一体,,♥ 2k,在线运行中
+962,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,TencentARC/PhotoMaker,https://huggingface.co/spaces/TencentARC/PhotoMaker,腾讯 PhotoMaker：堆叠 ID 嵌入，定制你专属的人像,,♥ 1k,在线运行中
+963,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,jasperai/Flux.1-dev-Controlnet-Upscaler,https://huggingface.co/spaces/jasperai/Flux.1-dev-Controlnet-Upscaler,FLUX.1 图像放大：ControlNet 超分辨率,,♥ 1k,在线运行中
+964,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,multimodalart/stable-cascade,https://huggingface.co/spaces/multimodalart/stable-cascade,Stable Cascade 在线演示：高效的级联式文生图,,♥ 1k,在线运行中
+965,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,fffiloni/expression-editor,https://huggingface.co/spaces/fffiloni/expression-editor,表情编辑器：快速改变照片中人脸的表情,,♥ 1k,在线运行中
+966,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,prithivMLmods/FireRed-Image-Edit-1.0-Fast,https://huggingface.co/spaces/prithivMLmods/FireRed-Image-Edit-1.0-Fast,FireRed-Image-Edit 1.0 快速版：指令式图像编辑演示,,♥ 1k,在线运行中
+967,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,multimodalart/flux-lora-the-explorer,https://huggingface.co/spaces/multimodalart/flux-lora-the-explorer,FLUX LoRA 浏览器：挑选 LoRA 风格并实时出图,,♥ 1k,在线运行中
+968,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,hugging-apps/bfs-best-face-swap,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap,BFS 换脸：基于 Qwen-Image 的人头替换,,♥ 1k,在线运行中
+969,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,jamesliu1217/EasyControl_Ghibli,https://huggingface.co/spaces/jamesliu1217/EasyControl_Ghibli,EasyControl 吉卜力风：把照片变成吉卜力动画,,♥ 1k,在线运行中
+970,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,Asahina2K/animagine-xl-3.1,https://huggingface.co/spaces/Asahina2K/animagine-xl-3.1,Animagine XL 3.1：热门的动漫风 SDXL 模型演示,,♥ 1k,在线运行中
+971,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,lllyasviel/IC-Light,https://huggingface.co/spaces/lllyasviel/IC-Light,IC-Light：为照片重新打光,,♥ 1k,在线运行中
+972,Hugging Face 在线 Demo（Spaces）,图像编辑与生成,图像编辑与生成,akhaliq/AnimeGANv2,https://huggingface.co/spaces/akhaliq/AnimeGANv2,AnimeGANv2：把照片变成动漫、新海诚风格,,♥ 1k,在线运行中
+973,Hugging Face 在线 Demo（Spaces）,视频生成,视频生成,zerogpu-aoti/wan2-2-fp8da-aoti-faster,https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster,Wan2.2 14B 图生视频加速版：上传图片加提示词生成视频,,♥ 4k,在线运行中
+974,Hugging Face 在线 Demo（Spaces）,视频生成,视频生成,mediasynthesismuseum/stable-video-diffusion,https://huggingface.co/spaces/mediasynthesismuseum/stable-video-diffusion,Stable Video Diffusion 1.1 官方演示：让静态图片动起来,,♥ 2k,在线运行中
+975,Hugging Face 在线 Demo（Spaces）,视频生成,视频生成,Lightricks/ltx-video-distilled,https://huggingface.co/spaces/Lightricks/ltx-video-distilled,LTX Video Fast：超快速开源视频生成的在线演示,,♥ 1k,在线运行中
+976,Hugging Face 在线 Demo（Spaces）,视频生成,视频生成,multimodalart/wan2-1-fast,https://huggingface.co/spaces/multimodalart/wan2-1-fast,Wan2.1 快速版：文生视频、图生视频在线体验,,♥ 1k,在线运行中
+977,Hugging Face 在线 Demo（Spaces）,视频生成,视频生成,Doubiiu/tooncrafter,https://huggingface.co/spaces/Doubiiu/tooncrafter,ToonCrafter：给卡通关键帧做插值，自动生成流畅动画,,♥ 1k,在线运行中
+978,Hugging Face 在线 Demo（Spaces）,3D 生成,3D 生成,microsoft/TRELLIS.2,https://huggingface.co/spaces/microsoft/TRELLIS.2,微软 TRELLIS.2 演示：由图片生成高保真 3D 模型,,♥ 2k,在线运行中
+979,Hugging Face 在线 Demo（Spaces）,3D 生成,3D 生成,ilcve21/Sparc3D,https://huggingface.co/spaces/ilcve21/Sparc3D,Sparc3D：新一代高分辨率 3D 模型生成,,♥ 1k,在线运行中
+980,Hugging Face 在线 Demo（Spaces）,3D 生成,3D 生成,TencentARC/InstantMesh,https://huggingface.co/spaces/TencentARC/InstantMesh,InstantMesh：10 秒从一张图片生成 3D 模型,,♥ 1k,在线运行中
+981,Hugging Face 在线 Demo（Spaces）,语音与音乐,语音与音乐,facebook/MusicGen,https://huggingface.co/spaces/facebook/MusicGen,Meta MusicGen 在线演示：输入文字或旋律生成音乐,,♥ 5k,在线运行中
+982,Hugging Face 在线 Demo（Spaces）,语音与音乐,语音与音乐,tonyassi/voice-clone,https://huggingface.co/spaces/tonyassi/voice-clone,Voice Clone：上传几秒语音即可克隆音色,,♥ 2k,在线运行中
+983,Hugging Face 在线 Demo（Spaces）,语音与音乐,语音与音乐,ResembleAI/Chatterbox,https://huggingface.co/spaces/ResembleAI/Chatterbox,Chatterbox TTS：Resemble AI 富有表现力的零样本语音合成,,♥ 1k,在线运行中
+984,Hugging Face 在线 Demo（Spaces）,语音与音乐,语音与音乐,k2-fsa/OmniVoice,https://huggingface.co/spaces/k2-fsa/OmniVoice,OmniVoice：支持 600 多种语言的声音克隆 TTS,,♥ 1k,在线运行中
+985,Hugging Face 在线 Demo（Spaces）,语音与音乐,语音与音乐,Xenova/whisper-web,https://huggingface.co/spaces/Xenova/whisper-web,Whisper Web：完全在浏览器里（WebGPU）运行的语音转文字,,♥ 1k,在线运行中
+986,Hugging Face 在线 Demo（Spaces）,语音与音乐,语音与音乐,hkchengrex/MMAudio,https://huggingface.co/spaces/hkchengrex/MMAudio,MMAudio：为视频或文字生成同步音效,,♥ 1k,在线运行中
+987,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,open-llm-leaderboard/open_llm_leaderboard,https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard,开源大模型排行榜：跟踪、排名并评测各类开源 LLM,,♥ 14k,在线运行中
+988,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,mteb/leaderboard,https://huggingface.co/spaces/mteb/leaderboard,MTEB 文本嵌入模型排行榜,,♥ 7k,在线运行中
+989,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,pharmapsychotic/CLIP-Interrogator,https://huggingface.co/spaces/pharmapsychotic/CLIP-Interrogator,CLIP Interrogator：反推一张图对应的提示词,,♥ 2k,在线运行中
+990,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,ggml-org/gguf-my-repo,https://huggingface.co/spaces/ggml-org/gguf-my-repo,GGUF My Repo：在线把 HF 模型仓库转换成 GGUF 格式,,♥ 2k,在线运行中
+991,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,fancyfeast/joy-caption-alpha-two,https://huggingface.co/spaces/fancyfeast/joy-caption-alpha-two,JoyCaption：为图片生成详细描述或反推提示词,,♥ 1k,在线运行中
+992,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,hf-audio/open_asr_leaderboard,https://huggingface.co/spaces/hf-audio/open_asr_leaderboard,开源语音识别（ASR）模型排行榜,,♥ 1k,在线运行中
+993,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,bigcode/bigcode-models-leaderboard,https://huggingface.co/spaces/bigcode/bigcode-models-leaderboard,Big Code 代码模型排行榜,,♥ 1k,在线运行中
+994,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,gokaygokay/FLUX-Prompt-Generator,https://huggingface.co/spaces/gokaygokay/FLUX-Prompt-Generator,FLUX 提示词生成器：自动写出丰富的文生图提示词,,♥ 1k,在线运行中
+995,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,merve/ChatGPT-prompt-generator,https://huggingface.co/spaces/merve/ChatGPT-prompt-generator,ChatGPT 提示词生成器：帮你写好 Prompt,,♥ 1k,在线运行中
+996,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,Vokturz/can-it-run-llm,https://huggingface.co/spaces/Vokturz/can-it-run-llm,Can It Run LLM：算一算你的显卡能否跑得动某个模型,,♥ 1k,在线运行中
+997,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,hf-accelerate/model-memory-usage,https://huggingface.co/spaces/hf-accelerate/model-memory-usage,模型显存计算器：估算训练、微调大模型所需的显存,,♥ 1k,在线运行中
+998,Hugging Face 在线 Demo（Spaces）,榜单与实用工具,榜单与实用工具,TTS-AGI/TTS-Arena-V2,https://huggingface.co/spaces/TTS-AGI/TTS-Arena-V2,TTS Arena V2：盲听投票的语音合成竞技场,,♥ 997,在线运行中
+999,Hugging Face 在线 Demo（Spaces）,互动教程,互动教程,nanotron/ultrascale-playbook,https://huggingface.co/spaces/nanotron/ultrascale-playbook,《超大规模训练手册》：互动式讲解如何在多 GPU 集群上训练大模型,,♥ 4k,在线运行中
+1000,Hugging Face 在线 Demo（Spaces）,互动教程,互动教程,HuggingFaceTB/smol-training-playbook,https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook,《Smol 训练手册》：Hugging Face 公开的小模型训练经验,,♥ 3k,在线运行中
